@@ -1,4 +1,4 @@
-**Lista de Valores**: 30-Noviembre-2025 :TradeIcon:
+**Lista de Valores**: 31-Noviembre-2025 :TradeIcon:
 
 **Barcos**:
 :hydro_tank: - Hydro Tank: Suministro de Raro a Escaso
@@ -26,4 +26,5 @@
 :christmas_fireplace: - Christmas Fireplace: Demanda de Muy Baja (C) a Extremadamente Baja (C) :RedDownArrow:
 
 **Skins de Barco**:
+
 :covid: - Covid: Demanda de Muy Baja (C) a Extremadamente Baja (C) :RedDownArrow:
