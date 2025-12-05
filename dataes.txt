@@ -1,0 +1,313 @@
+HMHS Britannic - 16500000 - Alta - Edición limitada - hmhs_britannic.png - Bote - Limitado - Mítico - Cambio constante
+HMS Olympic - 4000000 - Media - Edición limitada - hms_olympic.png - Bote - Limitado - Raro - Declinante
+RGB Turret Sleigh - 3000000 - Sobre el promedio - Existen 3,000 en total - rgb_turret_sleigh.png - Bote - Limitado - Épico - Cambio constante
+Arctic Assault Boat - 1225000 - Bajo el promedio - Edición limitada - arctic_assault_boat.png - Bote - Limitado - Raro - Cambio constante
+Hydro Tank - 500000 - Media - Edición limitada - hydro_tank.png - Bote - Limitado - Escaso - Cambio constante
+Bunny Tank - 320000 - Bajo el promedio - Edición limitada - bunny_tank.png - Bote - Limitado - Raro - Cambio constante
+Red Snowmobile - 315000 - Bajo el promedio - Edición limitada - red_snowmobile.png - Bote - Limitado - Épico - Cambio constante
+Blue Snowmobile - 315000 - Bajo el promedio - Edición limitada - blue_snowmobile.png - Bote - Limitado - Épico - Estable
+Eggcelerator - 240000 - Media - Edición limitada - eggocelerator.png - Bote - Limitado - Épico - Estable
+Magic Wand Boat - 190000 - Media - Edición limitada - magic_wand_boat.png - Bote - Limitado - Raro - Estable
+Green Snowmobile - 175000 - Bajo el promedio - Edición limitada - green_snowmobile.png - Bote - Limitado - Raro - Cambio constante
+Gingerbread Steam Boat - 135000 - Media - Edición limitada - gingerbread_steam_boat.png - Bote - Limitado - Raro - Estable
+The Golden Ducky - 90000 - Bajo el promedio - Total de 87,138 existen - the_golden_ducky.png - Bote - Limitado - Raro - Estable
+Festive Galleon - 65000 - Muy baja - Edición limitada - festive_galleon.png - Bote - Limitado - Moderado - Estable
+Ferris Wheel Boat - 40000 - Baja - Edición limitada - ferris_wheel_boat.png - Bote - Limitado - Moderado - Estable
+Broomstick - 30000 - Bajo el promedio - Edición limitada - broomstick.png - Bote - Limitado - Moderado - Estable
+Hover-Heart - 25000 - Muy baja - Edición limitada - hover_heart.png - Bote - Limitado - Común - Estable
+Athletic Ducky - 25000 - Muy baja - Edición limitada - athletic_ducky.png - Bote - Limitado - Común - Estable
+Coffin Boat - 10000 - Muy baja - Edición limitada - coffin_boat.png - Bote - Limitado - Abundante - Cambio constante
+Games Galleon - 18000 - Bajo el promedio - Total de 405,770 existen - games_galleon.png - Bote - Limitado - Abundante - Cambio constante
+Sleigh 2022 - 18000 - Muy baja - Edición limitada - sleigh_2022.png - Bote - Limitado - Abundante - Estable
+GingerBoatMan - 15000 - Muy baja - Edición limitada - gingerboatman.png - Bote - Limitado - Común - Estable
+Christmas Tree Speed Boat - 12500 - Baja - Edición limitada - christmas_tree_speed_boat.png - Bote - Limitado - Abundante - Estable
+Sleigh 2023 - 8000 - Muy baja - Edición limitada - sleigh_2023.png - Bote - Limitado - Abundante - Estable
+Sleigh 2024 - 5500 - Muy baja - Edición limitada - sleigh_2024.png - Bote - Limitado - Abundante - Estable
+Duckling Boat - 3000 - Muy baja - Edición limitada - duckling_boat.png - Bote - Limitado - Abundante - Estable
+
+Eggsplatter Lock-On - 815000 - Sobre el promedio - Edición limitada - eggsplatter_lock_on.png - Armería - Limitado
+Golden Bunny Sniper - 125000 - Media - Abierto del Huevo Dorado - golden_bunny_sniper.png - Armería - Limitado
+Ice Sniper - 90000 - Media - Edición limitada - ice_sniper.png - Armería - Limitado
+EggPG - 50000 - Baja - Edición limitada - eggpg.png - Armería - Limitado
+Water Pistol - 4000 - Muy baja - Edición limitada - water_pistol.png - Armería - Limitado
+
+Chocolate Shark - 20000 - Baja - Edición limitada - chocolate_shark.png - Tiburón - Limitado
+Nimona Shark - 8000 - Extremadamente baja - Edición limitada - nimona_shark.png - Tiburón - Limitado
+Christmas Shark - 4000 - Extremadamente baja - Edición limitada - christmas_shark.png - Tiburón - Limitado
+Anniversary Shark - 5000 - Extremadamente baja - Edición limitada - anniversary_shark.png - Tiburón - Limitado
+Bunny Shark - 3000 - Extremadamente baja - Edición limitada - bunny_shark.png - Tiburón - Limitado
+
+Mosasaurus RGB Skin - 1700000 - Media (c) - Sin notas - mosasaurus_rgb_skin.png - Skins - Limitado
+Shortfin Mako RGB Skin - 900000 - Media (c) - Sin notas - shortfin_mako_rgb_skin.png - Skins - Limitado
+Megalodon RGB Skin - 575000 - Media (c) - Sin notas - megalodon_rgb_skin.png - Skins - Limitado
+Killer Whale Orca RGB Skin - 325000 - Bajo el promedio (c) - Sin notas - killer_whale_orca_rgb_skin.png - Skins - Limitado
+Great Hammerhead RGB Skin - 230000 - Baja (c) - Sin notas - great_hammerhead_rgb_skin.png - Skins - Limitado
+Goblin Shark RGB Skin - 215000 - Baja (c) - Sin notas - goblin_shark_rgb_skin.png - Skins - Limitado
+Great White RGB Skin - 175000 - Baja (c) - Sin notas - great_white_rgb_skin.png - Skins - Limitado
+Bull Shark RGB Skin - 130000 - Baja (c) - Sin notas - bull_shark_rgb_skin.png - Skins - Limitado
+Mosasaurus Golden Skin - 50000 - Muy baja - Sin notas - mosasaurus_golden_skin.png - Skins - Limitado
+Megalodon Golden Skin - 30000 - Muy baja - Sin notas - megalodon_golden_skin.png - Skins - Limitado
+Shortfin Mako Golden Skin - 25000 - Muy baja - Sin notas - shortfin_mako_golden_skin.png - Skins - Limitado
+Killer Whale Orca Golden Skin - 20000 - Muy baja - Sin notas - killer_whale_orca_golden_skin.png - Skins - Limitado
+Goblin Shark Golden Skin - 17500 - Muy baja - Sin notas - goblin_shark_golden_skin.png - Skins - Limitado
+Great Hammerhead Golden Skin - 15000 - Muy baja - Sin notas - great_hammerhead_golden_skin.png - Skins - Limitado
+Great White Golden Skin - 12500 - Muy baja - Sin notas - great_white_golden_skin.png - Skins - Limitado
+Bull Shark Golden Skin - 10000 - Muy baja - Sin notas - bull_shark_golden_skin.png - Skins - Limitado
+Mosasaurus Magma Skin - 2500 - Sin demanda - Sin notas - mosasaurus_magma_skin.png - Skins - Limitado
+Mosasaurus Amethyst Skin - 2500 - Sin demanda - Sin notas - mosasaurus_amethyst_skin.png - Skins - Limitado
+Mosasaurus Aquamarine Skin - 2500 - Sin demanda - Sin notas - mosasaurus_aquamarine_skin.png - Skins - Limitado
+Great White Molten Skin - 2000 - Sin demanda - Sin notas - great_white_molten_skin.png - Skins - Limitado
+Great White Amethyst Skin - 2000 - Sin demanda - Sin notas - great_white_amethyst_skin.png - Skins - Limitado
+Bull Shark Sapphire Skin - 2000 - Sin demanda - Sin notas - bull_shark_sapphire_skin.png - Skins - Limitado
+Bull Shark Magma Skin - 2000 - Sin demanda - Sin notas - bull_shark_magma_skin.png - Skins - Limitado
+Great Hammerhead Mecha Skin - 2000 - Sin demanda - Sin notas - great_hammerhead_mecha_skin.png - Skins - Limitado
+Great Hammerhead Ruby Skin - 2000 - Sin demanda - Sin notas - great_hammerhead_ruby_skin.png - Skins - Limitado
+Shortfin Mako Aquamarine Skin - 2000 - Sin demanda - Sin notas - shortfin_mako_aquamarine_skin.png - Skins - Limitado
+Shortfin Mako Emerald Skin - 2000 - Sin demanda - Sin notas - shortfin_mako_emerald_skin.png - Skins - Limitado
+Killer Whale Orca Pearl Skin - 2000 - Sin demanda - Sin notas - killer_whale_orca_pearl_skin.png - Skins - Limitado
+Killer Whale Orca Lapis Lazuli Skin - 2000 - Sin demanda - Sin notas - killer_whale_orca_lapis_lazuli_skin.png - Skins - Limitado
+Mosasaurus Torus Skin - 500 - Sin demanda - Sin notas - mosasaurus_torus_skin.png - Skins - Limitado
+Mosasaurus Salamander Skin - 500 - Sin demanda - Sin notas - mosasaurus_salamander_skin.png - Skins - Limitado
+Great White Stonks Skin - 500 - Sin demanda - Sin notas - great_white_stonks_skin.png - Skins - Limitado
+Great White Donut Skin - 500 - Sin demanda - Sin noats - great_white_donut_skin.png - Skins - Limitado
+Bull Shark Chameleon Skin - 500 - Sin demanda - Sin notas - bull_shark_chameleon_skin.png - Skins - Limitado
+Bull Shark Python Skin - 500 - Sin demanda - Sin notas - bull_shark_python_skin.png - Skins - Limitado
+Great Hammerhead Alien Skin - 500 - Sin demanda - Sin notas - great_hammerhead_alien_skin.png - Skins - Limitado
+Great Hammerhead Leopard Skin - 500 - Sin demanda - Sin notas - great_hammerhead_leopard_skin.png - Skins - Limitado
+Shortfin Mako Ice Cream Skin - 500 - Sin demanda - Sin notas - shortfin_mako_ice_cream_skin.png - Skins - Limitado
+Shortfin Mako Scaley Skin - 500 - Sin demanda - Sin notas - shortfin_mako_scaley_skin.png - Skins - Limitado
+Shortfin Mako Cheesey Skin - 500 - Sin demanda - Sin notas - shortfin_mako_cheesey_skin.png - Skins - Limitado
+Killer Whale Orca Sequin Skin - 500 - Sin demanda - Sin notas - killer_whale_orca_sequin_skin.png - Skins - Limitado
+Killer Whale Orca Crator Skin - 500 - Sin demanda - Sin notas - killer_whale_orca_crator_skin.png - Skins - Limitado
+Mosasaurus Camo Skin - 200 - Sin demanda - Sin notas - mosasaurus_camo_skin.png - Skins - Limitado
+Mosasaurus Snake Skin - 200 - Sin demanda - Sin notas - mosasaurus_snake_skin.png - Skins - Limitado
+Great White Python Skin - 200 - Sin demanda - Sin notas - great_white_python_skin.png - Skins - Limitado
+Great White Cosmic Skin - 200 - Sin demanda - Sin notas - great_white_cosmic_skin.png - Skins - Limitado
+Bull Shark Shelled Skin - 200 - Sin demanda - Sin notas - bull_shark_shelled_skin.png - Skins - Limitado
+Bull Shark Painted Skin - 200 - Sin demanda - Sin notas - bull_shark_painted_skin.png - Skins - Limitado
+Great Hammerhead Coral Skin - 200 - Sin demanda - Sin notas - great_hammerhead_coral_skin.png - Skins - Limitado
+Great Hammerhead Hypno Skin - 200 - Sin demanda - Sin notas - great_hammerhead_hypno_skin.png - Skins - Limitado
+Shortfin Mako Bubblegum Skin - 200 - Sin demanda - Sin notas - shortfin_mako_bubblegum_skin.png - Skins - Limitado
+Shortfin Mako Red Marble Skin - 200 - Sin demanda - Sin notas - shortfin_mako_red_marble_skin.png - Skins - Limitado
+Killer Whale Orca Starry Skin - 200 - Sin demanda - Sin notas - killer_whale_orca_starry_skin.png - Skins - Limitado
+Killer Whale Orca Tank Skin - 200 - Sin demanda - Sin notas - killer_whale_orca_tank_skin.png - Skins - Limitado
+Mosasaurus Black Iron Skin - 75 - Sin demanda - Sin notas - mosasaurus_black_iron_skin.png - Skins - Limitado
+Mosasaurus Lizard Skin - 75 - Sin demanda - Sin notas - mosasaurus_lizard_skin.png - Skins - Limitado
+Mosasaurus Mars Skin - 75 - Sin demanda - Sin notas - mosasaurus_mars_skin.png - Skins - Limitado
+Great White Tiger Skin - 75 - Sin demanda - Sin notas - great_white_tiger_skin.png - Skins - Limitado
+Great White Zebra Skin - 75 - Sin demanda - Sin notas - great_white_zebra_skin.png - Skins - Limitado
+Great White Strawberry Skin - 75 - Sin demanda - Sin notas - great_white_strawberry_skin.png - Skins - Limitado
+Bull Shark Cow Patched Skin - 75 - Sin demanda - Sin notas - bull_shark_cow_patched_skin.png - Skins - Limitado
+Bull Shark Seal Fur Skin - 75 - Sin demanda - Sin notas - bull_shark_seal_fur_skin.png - Skins - Limitado
+Bull Shark Watermelon Skin - 75 - Sin demanda - Sin notas - bull_shark_watermelon_skin.png - Skins - Limitado
+Great Hammerhead Glacier Skin - 75 - Sin demanda - Sin notas - great_hammerhead_glacier_skin.png - Skins - Limitado
+Great Hammerhead Banana Skin - 75 - Sin demanda - Sin notas - great_hammerhead_banana_skin.png - Skins - Limitado
+Great Hammerhead Bacon Skin - 75 - Sin demanda - Sin notas - great_hammerhead_bacon_skin.png - Skins - Limitado
+Shortfin Mako Blueberry Skin - 75 - Sin demanda - Sin notas - shortfin_mako_blueberry_skin.png - Skins - Limitado
+Shortfin Mako Carbon Fibre Skin - 75 - Sin demanda - Sin notas - shortfin_mako_carbon_fibre_skin.png - Skins - Limitado
+Killer Whale Orca Potato Skin - 75 - Sin demanda - Sin notas - killer_whale_orca_potato_skin.png - Skins - Limitado
+Killer Whale Orca Whale Blue Skin - 75 - Sin demanda - Sin notas - killer_whale_orca_whale_blue_skin.png - Skins - Limitado
+Killer Whale Orca Red Apple Skin - 75 - Sin demanda - Sin notas - killer_whale_orca_red_apple_skin.png - Skins - Limitado
+Skele Shark: Volcanic Skin - 75 - Sin demanda - Se desbloquea en cualquier cofre - skele_shark_volcanic_skin.png - Skins - Disponible
+Skele Shark: Blue Marble Skin - 75 - Sin demanda - Se desbloquea en cualquier cofre - skele_shark_blue_marble_skin.png - Skins - Disponible
+Skele Shark: Obsidian Skin - 75 - Sin demanda - Se desbloquea en cualquier cofre - skele_shark_Obsidian_skin.png - Skins - Disponible
+Skele Shark: Toxic Skin - 200 - Sin demanda - Se desbloquea en cualquier cofre - skele_shark_toxic_skin.png - Skins - Disponible
+Skele Shark: Mecha Skin - 200 - Sin demanda - Se desbloquea en cualquier cofre - skele_shark_mecha_skin.png - Skins - Disponible
+Skele Shark: Oxidized Skin - 500 - Sin demanda - Se desbloquea en cualquier cofre - skele_shark_oxidized_skin.png - Skins - Disponible
+Skele Shark: GOOPY Skin - 500 - Sin demanda - Se desbloquea en cualquier cofre - skele_shark_goopy_skin.png - Skins - Disponible
+Skele Shark: Pearl Skin - 2500 - Sin demanda - Se desbloquea en cualquier cofre - skele_shark_pearl_skin.png - Skins - Disponible
+Skele Shark: Anodised Skin - 2500 - Sin demanda - Se desbloquea en cualquier cofre - skele_shark_anodised_skin.png - Skins - Disponible
+Skele Shark: Gold Skin - 70000 - Baja - Se desbloquea en cualquier cofre - skele_shark_gold_skin.png - Skins - Disponible - Escaso - Cambio constante
+Skele Shark: RGB Skin - 2500000 - Media (c) - Se desbloquea en Cofres legendarios o míticos - skele_shark_rgb_skin.png - Skins - Disponible
+
+Polar Rail Turret - 590000 - Bajo al promedio - Sin notas - polar_rail_turret.png - Torreta - Limitado
+Snowman Turret - 575000 - Bajo al promedio - Cada barco personalizado está limitado a una sola torreta. - snowman_turret.png - Torreta - Limitado - Escaso
+Hydro Cannon [Nerf SHRK 500 Exclusive] - 500000 - Media - Sin notas - hydro_cannon_nerf_shrk_500.png - Torreta - Limitado
+Gift Artillery Cannon - 260000 - Sobre el promedio - Sin notas - gift_artillery_cannon.png - Torreta - Limitado
+Rudolph The Red Nosed Laser Turret - 90000 - Muy Baja - Sin notas - rudolph_the_red_nosed_laser_turret.png - Torreta - Limitado
+
+RGB Toilet - 90000 - Baja (c) - Sin notas - rgb_toilet.png - Construcción - Limitado
+Trade Sign - 30000 - Extremadamente Baja (c) - Sin notas - trade_sign.png - Construcción - Limitado
+Rudolph’s Nose - 35000 - Extremadamente Baja (c) - Sin notas - rudolphs_nose.png - Construcción - Limitado
+Flaming Egg - 25000 - Muy Baja (c) - Total de 19168 existen - flaming_egg.png - Construcción - Limitado
+Christmas Fireplace - 12500 - Extremadamente Baja (c) - Sin notas - christmas_fireplace.png - Construcción - Limitado
+Large Hallowed Lights - 2500 - Extremadamente Baja (c) - Sin notas - large_hallowed_lights.png - Construcción - Limitado
+Small Hallowed Lights - 2500 - Extremadamente Baja (c) - Sin notas - small_hallowed_lights.png - Construcción - Limitado
+Neon Pumpkin - 2500 - Extremadamente Baja (c) - Sin notas - neon_pumpkin.png - Construcción - Limitado
+Bat Wing Spoiler - 2500 - Extremadamente Baja (c) - Sin notas - bat_wing_spoiler.png - Construcción - Limitado
+Comfy Couch - 9000 - Extremadamente Baja (c) - Sin notas - comfy_couch.png - Construcción - Limitado
+Shapeshifting Statue - 8000 - Extremadamente Baja (c) - Total de 352560 existen - shapeshifting_statue.png - Construcción - Limitado
+Snow Globe - 8000 - Extremadamente Baja (c) - Sin notas - snow_globe.png - Construcción - Limitado
+Right Antler - 7500 - Extremadamente Baja (c) - Sin notas - right_antler.png - Construcción - Limitado
+Left Antler - 7500 - Extremadamente Baja (c) - Sin notas - left_antler.png - Construcción - Limitado
+Skull Grave - 2500 - Extremadamente Baja (c) - Sin notas - skull_grave.png - Construcción - Limitado
+Cross Grave - 2500 - Extremadamente Baja (c) - Sin notas - cross_grave.png - Construcción - Limitado
+Bat Grave - 2500 - Extremadamente Baja (c) - Sin notas - bat_grave.png - Construcción - Limitado
+Hallowed Hands - 2500 - Extremadamente Baja (c) - Sin notas - hallowed_hands.png - Construcción - Limitado
+Snowman - 7000 - Extremadamente Baja (c) - Esto es una decoración, no una torreta. - snowman.png - Construcción - Limitado
+Christmas Tree - 7000 - Extremadamente Baja (c) - Sin notas - christmas_tree.png - Construcción - Limitado
+Nutcracker - 6000 - Extremadamente Baja (c) - Sin notas - nutcracker.png - Construcción - Limitado
+Snowy Rug - 6000 - Extremadamente Baja (c) - Sin notas - snowy_rug.png - Construcción - Limitado
+Red Round Rug - 6000 - Extremadamente Baja (c) - Sin notas - red_round_rug.png - Construcción - Limitado
+Snowy Pine Tree - 6000 - Extremadamente Baja (c) - Sin notas - snowy_pine_tree.png - Construcción - Limitado
+Christmas Lights Long - 6000 - Extremadamente Baja (c) - Sin notas - christmas_lights_long.png - Construcción - Limitado
+Christmas Lights Short - 6000 - Extremadamente Baja (c) - Sin notas - christmas_lights_short.png - Construcción - Limitado
+The Golden Toilet - 5000 - Sin Demanda - Sin notas - the_golden_toilet.png - Construcción - Limitado
+Gingerbread Man - 3500 - Extremadamente Baja (c) - Sin notas - gingerbread_man.png - Construcción - Limitado
+Gingerbread Tree - 3500 - Extremadamente Baja (c) - Sin notas - gingerbread_tree.png - Construcción - Limitado
+Candy Cane - 3500 - Extremadamente Baja (c) - Sin notas - candy_cane.png - Construcción - Limitado
+Coffee Table - 3500 - Extremadamente Baja (c) - Sin notas - coffee_table.png - Construcción - Limitado
+TOILET BEAM - 2500 - Sin Demanda - Sin notas - toilet_beam.png - Construcción - Limitado
+Logs - 2000 - Sin Demanda - Sin notas - logs.png - Construcción - Limitado
+Anniversary Sign - 1000 - Sin Demanda - Sin notas - anniversary_sign.png - Construcción - Limitado
+Neon Egg Sign - 1000 - Sin Demanda - Solo se permite uno por barco - neon_egg_sign.png - Construcción - Limitado
+Gold Shark Statue - 500 - Sin Demanda - Sin notas - gold_shark_statue.png - Construcción - Limitado
+Large Deck Pool - 500 - Sin Demanda - Sin notas - large_deck_pool.png - Construcción - Limitado
+Left Bunny Ear - 500 - Sin Demanda - Sin notas - left_bunny_ear.png - Construcción - Limitado
+Right Bunny Ear - 500 - Sin Demanda - Sin notas - right_bunny_ear.png - Construcción - Limitado
+Kraken Tentacle - 250 - Sin Demanda - Sin notas - kraken_tentacle.png - Construcción - Limitado
+SharkBite Arcade Machine - 250 - Sin Demanda - Sin notas - sharkbite_arcade_machine.png - Construcción - Limitado
+Jimbo - 125 - Sin Demanda - Sin notas - jimbo.png - Construcción - Limitado
+Umbrella Table - 125 - Sin Demanda - Sin notas - umbrella_table.png - Construcción - Limitado
+TV - 125 - Sin Demanda - Sin notas - tv.png - Construcción - Limitado
+Inflatable Pool - 125 - Sin Demanda - Sin notas - inflatable_pool.png - Construcción - Limitado
+Blue Vending Machine - 125 - Sin Demanda - Sin notas - blue_vending_machine.png - Construcción - Limitado
+Pink Vending Machine - 125 - Sin Demanda - Sin notas - pink_vending_machine.png - Construcción - Limitado
+Washing Machine - 125 - Sin Demanda - Sin notas - washing_machine.png - Construcción - Limitado
+Water Slide - 75 - Sin Demanda - Sin notas - water_slide.png - Construcción - Limitado
+Red Fridge - 75 - Sin Demanda - Sin notas - red_fridge.png - Construcción - Limitado
+White Fridge - 75 - Sin Demanda - Sin notas - white_fridge.png - Construcción - Limitado
+Blue Fridge - 75 - Sin Demanda - Sin notas - blue_fridge.png - Construcción - Limitado
+Large Birch Tree - 75 - Sin Demanda - Sin notas - large_birch_tree.png - Construcción - Limitado
+Large Pink Birch Tree - 75 - Sin Demanda - Sin notas - large_pink_birch_tree.png - Construcción - Limitado
+Potted Palm Tree - 75 - Sin Demanda - Solo se permite uno por barco - potted_palm_tree.png - Construcción - Limitado
+Hammock - 75 - Sin Demanda - Sin notas - hammock.png - Construcción - Limitado
+Red Oven - 75 - Sin Demanda - Sin notas - red_oven.png - Construcción - Limitado
+White Oven - 75 - Sin Demanda - Sin notas - white_oven.png - Construcción - Limitado
+Blue Oven - 75 - Sin Demanda - Sin notas - blue_oven.png - Construcción - Limitado
+Bench - 75 - Sin Demanda - Sin notas - bench.png - Construcción - Limitado
+Blue Umbrella Stand - 75 - Sin Demanda - Sin notas - blue_umbrella_stand.png - Construcción - Limitado
+Red Umbrella Stand - 75 - Sin Demanda - Sin notas - red_umbrella_stand.png - Construcción - Limitado
+Fish Tank Tableset - 50 - Sin Demanda - Sin notas - fish_tank_tableset.png - Construcción - Limitado
+Red Kitchen Table - 50 - Sin Demanda - Sin notas - red_kitchen_table.png - Construcción - Limitado
+White Kitchen Table - 50 - Sin Demanda - Sin notas - white_kitchen_table.png - Construcción - Limitado
+Blue Kitchen Table - 50 - Sin Demanda - Sin notas - blue_kitchen_table.png - Construcción - Limitado
+Fish Lamp White - 50 - Sin Demanda - Sin notas - fish_lamp_white.png - Construcción - Limitado
+Fish Lamp Black - 50 - Sin Demanda - Sin notas - fish_lamp_black.png - Construcción - Limitado
+Archway White - 50 - Sin Demanda - Sin notas - archway_white.png - Construcción - Limitado
+Archway Oak - 50 - Sin Demanda - Sin notas - archway_oak.png - Construcción - Limitado
+Shell Lamp - 50 - Sin Demanda - Sin notas - shell_lamp.png - Construcción - Limitado
+Blue SharkBite Flag - 50 - Sin Demanda - Sin notas - blue_sharkbite_flag.png - Construcción - Limitado
+Black SharkBite Flag - 50 - Sin Demanda - Sin notas - black_sharkbite_flag.png - Construcción - Limitado
+Large Pirate Flag - 50 - Sin Demanda - Sin notas - large_pirate_flag.png - Construcción - Limitado
+Large UK Flag - 50 - Sin Demanda - Sin notas - large_uk_flag.png - Construcción - Limitado
+Large Noob Flag - 50 - Sin Demanda - Sin notas - large_noob_flag.png - Construcción - Limitado
+Large USA Flag - 50 - Sin Demanda - Sin notas - large_usa_flag.png - Construcción - Limitado
+Red Sofa - 50 - Sin Demanda - Sin notas - red_sofa.png - Construcción - Limitado
+Green Sofa - 50 - Sin Demanda - Sin notas - green_sofa.png - Construcción - Limitado
+Blue Sofa - 50 - Sin Demanda - Sin notas - blue_sofa.png - Construcción - Limitado
+Purple Sofa - 50 - Sin Demanda - Sin notas - purple_sofa.png - Construcción - Limitado
+Pink Sofa - 50 - Sin Demanda - Sin notas - pink_sofa.png - Construcción - Limitado
+Grey Sofa - 50 - Sin Demanda - Sin notas - grey_sofa.png - Construcción - Limitado
+Potted Birch Tree Pink - 50 - Sin Demanda - Sin notas - potted_birch_tree_pink.png - Construcción - Limitado
+Pine Pot - 50 - Sin Demanda - Sin notas - pine_pot.png - Construcción - Limitado
+Potted Tropical Plant - 50 - Sin Demanda - Sin notas - potted_tropical_plant.png - Construcción - Limitado
+Potted Birch Tree - 50 - Sin Demanda - Sin notas - potted_birch_tree.png - Construcción - Limitado
+Wooden Lantern Post - 50 - Sin Demanda - Sin notas - wooden_lantern_post.png - Construcción - Limitado
+Large Fairy Lights - 50 - Sin Demanda - Sin notas - large_fairy_lights.png - Construcción - Limitado
+Boat Wheel Table - 50 - Sin Demanda - Sin notas - boat_wheel_table.png - Construcción - Limitado
+Cactus Pot - 25 - Sin Demanda - Sin notas - cactus_pot.png - Construcción - Limitado
+Floral Surfboard Stand - 25 - Sin Demanda - Sin notas - floral_surfboard_stand.png - Construcción - Limitado
+Kayak Display - 25 - Sin Demanda - Sin notas - kayak_display.png - Construcción - Limitado
+Epic Gamer Toilet - 25 - Sin Demanda - Sin notas - epic_gamer_toilet.png - Construcción - Limitado
+Wooden Surfboard Stand - 25 - Sin Demanda - Sin notas - wooden_surfboard_stand.png - Construcción - Limitado
+Small Fairy Lights - 25 - Sin Demanda - Sin notas - small_fairy_lights.png - Construcción - Limitado
+Sport Chair - 25 - Sin Demanda - Sin notas - sport_chair.png - Construcción - Limitado
+Sport Chair Black - 25 - Sin Demanda - Sin notas - sport_chair_black.png - Construcción - Limitado
+Glasstop Table - 25 - Sin Demanda - Sin notas - glasstop_table.png - Construcción - Limitado
+Street Light White - 25 - Sin Demanda - Sin notas - street_light_white.png - Construcción - Limitado
+Street Light Black - 25 - Sin Demanda - Sin notas - street_light_black.png - Construcción - Limitado
+Jellyfish Lantern Small - 25 - Sin Demanda - Sin notas - jellyfish_lantern_small.png - Construcción - Limitado
+Red Sun Bed - 25 - Sin Demanda - Sin notas - red_sun_bed.png - Construcción - Limitado
+Blue Sun Bed - 25 - Sin Demanda - Sin notas - blue_sun_bed.png - Construcción - Limitado
+Wooden Sun Bed - 25 - Sin Demanda - Sin notas - wooden_sun_bed.png - Construcción - Limitado
+Double Boat Seat Green - 25 - Sin Demanda - Sin notas - double_boat_seat_green.png - Construcción - Limitado
+Treasure Chest - 25 - Sin Demanda - Sin notas - treasure_chest.png - Construcción - Limitado
+Double Black Boat Seat - 25 - Sin Demanda - Sin notas - double_black_boat_seat.png - Construcción - Limitado
+Double White Boat Seat - 25 - Sin Demanda - Sin notas - double_white_boat_seat.png - Construcción - Limitado
+Double Red Boat Seat - 25 - Sin Demanda - Sin notas - double_red_boat_seat.png - Construcción - Limitado
+Barrel Chair - 10 - Sin Demanda - Sin notas - barrel_chair.png - Construcción - Limitado
+Shell Seat - 10 - Sin Demanda - Sin notas - shell_seat.png - Construcción - Limitado
+Circular SB Table - 10 - Sin Demanda - Sin notas - circular_sb_table.png - Construcción - Limitado
+Blue Deck Chair - 10 - Sin Demanda - Sin notas - blue_deck_chair.png - Construcción - Limitado
+Red Deck Chair - 10 - Sin Demanda - Sin notas - red_deck_chair.png - Construcción - Limitado
+Pirate Lantern Small - 10 - Sin Demanda - Sin notas - pirate_lantern_small.png - Construcción - Limitado
+Old Surfboard Bench - 10 - Sin Demanda - Sin notas - old_surfboard_bench.png - Construcción - Limitado
+Potted Plant - 10 - Sin Demanda - Sin notas - potted_plant.png - Construcción - Limitado
+Black Boat Seat - 10 - Sin Demanda - Sin notas - black_boat_seat.png - Construcción - Limitado
+Red Boat Seat - 10 - Sin Demanda - Sin notas - red_boat_seat.png - Construcción - Limitado
+White Boat Seat - 10 - Sin Demanda - Sin notas - white_boat_seat.png - Construcción - Limitado
+Green Boat Seat - 10 - Sin Demanda - Sin notas - green_boat_seat.png - Construcción - Limitado
+Picket Fence - 10 - Sin Demanda - Sin notas - picket_fence.png - Construcción - Limitado
+Oak Fence - 10 - Sin Demanda - Sin notas - oak_fence.png - Construcción - Limitado
+Floor Light - 10 - Sin Demanda - Sin notas - floor_light.png - Construcción - Limitado
+Box - 10 - Sin Demanda - Sin notas - box.png - Construcción - Limitado
+Valentines Heart - Valor pendiente - Sin Demanda - Sin notas - valentines_heart.png - Construcción - Limitado
+Two Year Anniversary - Valor pendiente - Sin Demanda - Sin notas - two_year_anniversary.png - Construcción - Limitado
+
+Easter Vibes - 1225000 - Extremadamente Baja (c) - La demanda y el valor han sido inflados. - easter_vibes.png - Pinturas - Limitado - Legendario - Estable
+Covid - 950000 - Extremadamente Baja (c) - Sin notas - covid.png - Pinturas - Limitado
+Easter Royale - 210000 - Extremadamente Baja (c) - Sin notas - easter_royale.png - Pinturas - Limitado
+Easter Zigzag - 150000 - Extremadamente Baja (c) - Sin notas - easter_zigzag.png - Pinturas - Limitado
+Webbed - 110000 - Extremadamente Baja (c) - Sin notas - webbed.png - Pinturas - Limitado
+Reindeer Jumper - 80000 - Extremadamente Baja (c) - Sin notas - reindeer_jumper.png - Pinturas - Limitado
+Valentines '24 - 30000 - Extremadamente Baja (c) - Sin notas - valentines_24.png - Pinturas - Limitado
+Cold Ice Camo - 25000 - Extremadamente Baja (c) - Sin notas - cold_ice_camo.png - Pinturas - Limitado
+Christmas Knitted - 22500 - Extremadamente Baja (c) - Sin notas - christmas_knitted.png - Pinturas - Limitado
+Snowflake - 15000 - Extremadamente Baja (c) - Sin notas - snowflake.png - Pinturas - Limitado
+Rare Tree Camo - 15000 - Sin Demanda - Sin notas - rare_tree_camo.png - Pinturas - Limitado
+Royal Diamond - 10000 - Sin Demanda - Sin notas - royal_diamond.png - Pinturas - Limitado
+Nimona Pink - 7500 - Sin Demanda - Sin notas - nimona_pink.png - Pinturas - Limitado
+Christmas 2022 - 6000 - Sin Demanda - Sin notas - christmas_2022.png - Pinturas - Limitado
+Flames - 5000 - Sin Demanda - Sin notas - flames.png - Pinturas - Limitado
+Astra - 5000 - Sin Demanda - Sin notas - astra.png - Pinturas - Limitado
+Gold Guilded Christmas - 4000 - Sin demanda - Sin notas - gold_guilded_christmas.png - Pinturas - Limitado
+Magma - 4000 - Sin Demanda - Sin notas - magma.png - Pinturas - Limitado
+Warpy - 4000 - Sin Demanda - Sin notas - warpy.png - Pinturas - Limitado
+Radioactive - 4000 - Sin Demanda - Sin notas - radioactive.png - Pinturas - Limitado
+Easter Eggs 2023 - 2500 - Sin Demanda - Sin notas - easter_eggs_2023.png - Pinturas - Limitado
+Red Tartan - 2500 - Sin Demanda - Sin notas - red_tartan.png - Pinturas - Limitado
+Candyswirl - 2500 - Sin Demanda - Sin notas - candyswirl.png - Pinturas - Limitado
+Midnight Snow - 2000 - Sin Demanda - Sin notas - midnight_snow.png - Pinturas - Limitado
+Blue Christmas Wrap - 1000 - Sin Demanda - Sin notas - blue_christmas_wrap.png - Pinturas - Limitado
+Pastel Palette - 1000 - Sin Demanda - Sin notas - pastel_palette.png - Pinturas - Limitado
+Egg Rain - 500 - Sin Demanda - Sin notas - egg_rain.png - Pinturas - Limitado
+Strawberry Skin - 500 - Sin Demanda - Sin notas - strawberry_skin.png - Pinturas - Limitado
+Sprinkles - 500 - Sin Demanda - Sin notas - sprinkles.png - Pinturas - Limitado
+Cheesey - 500 - Sin Demanda - Sin notas - cheesey.png - Pinturas - Limitado
+Groovy - 500 - Sin Demanda - Sin notas - groovy.png - Pinturas - Limitado
+Pink Swirl - 500 - Sin Demanda - Sin notas - pink_swirl.png - Pinturas - Limitado
+Red Matrix - 200 - Sin Demanda - Sin notas - red_matrix.png - Pinturas - Limitado
+Blue Matrix - 200 - Sin Demanda - Sin notas - blue_matrix.png - Pinturas - Limitado
+Red Grind - 175 - Sin Demanda - Sin notas - red_grind.png - Pinturas - Limitado
+Black Camo - 125 - Sin Demanda - Sin notas - black_camo.png - Pinturas - Limitado
+Blue Camo - 125 - Sin Demanda - Sin notas - blue_camo.png - Pinturas - Limitado
+Pink Camo - 125 - Sin Demanda - Sin notas - pink_camo.png - Pinturas - Limitado
+Snow Camo - 125 - Sin Demanda - Sin notas - snow_camo.png - Pinturas - Limitado
+Giraffe - 75 - Sin Demanda - Sin notas - giraffe.png - Pinturas - Limitado
+Flower Power - 75 - Sin Demanda - Sin notas - flower_power.png - Pinturas - Limitado
+Tiger - 50 - Sin Demanda - Sin notas - tiger.png - Pinturas - Limitado
+Zebra - 50 - Sin Demanda - Sin notas - zebra.png - Pinturas - Limitado
+Cow Patches - 50 - Sin Demanda - Sin notas - cow_patches.png - Pinturas - Limitado
+Red Hex - 25 - Sin Demanda - Sin notas - red_hex.png - Pinturas - Limitado
+Green Hex - 25 - Sin Demanda - Sin notas - green_hex.png - Pinturas - Limitado
+Blue Hex - 25 - Sin Demanda - Sin notas - blue_hex.png - Pinturas - Limitado
+Snow Hex - 25 - Sin Demanda - Sin notas - snow_hex.png - Pinturas - Limitado
+Red - 5 - Sin Demanda - Sin notas - red.png - Pinturas - Limitado
+Orange - 5 - Sin Demanda - Sin notas - orange.png - Pinturas - Limitado
+Yellow - 5 - Sin Demanda - Sin notas - yellow.png - Pinturas - Limitado
+Green - 5 - Sin Demanda - Sin notas - green.png - Pinturas - Limitado
+Cyan - 5 - Sin Demanda - Sin notas - cyan.png - Pinturas - Limitado
+Pink - 5 - Sin Demanda - Sin notas - pink.png - Pinturas - Limitado
+Black - 5 - Sin Demanda - Sin notas - black.png - Pinturas - Limitado
+Valentines '25 - Valor pendiente - Valor Pendiente - Sin notas - valentines_25.png - Pinturas - Limitado
