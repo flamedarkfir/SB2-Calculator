@@ -1,4 +1,4 @@
-**Value List:** 30-November-2025 :TradeIcon:
+**Value List:** 31-November-2025 :TradeIcon:
 
 **Boats:**
 :hydro_tank: - Hydro Tank: Supply from Rare to Scarce
@@ -26,4 +26,5 @@
 :christmas_fireplace: - Christmas Fireplace: Demand from Very Low (C) to Extremely Low (C) :RedDownArrow:
 
 **Boat Skins:**
+
 :covid: - Covid: Demand from Very Low (C) to Extremely Low (C) :RedDownArrow:
