@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="8cBecdoenie3AFZ1jj0BZOUSyeKFcCCjvrcEUk6Wq5c" />
   <title>SB2 Calculator</title>
-  <meta name="description" content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly and make smarter trading decisions.">
-  <meta name="keywords" content="SharkBite 2, Sharkbite 2 calculator, calculadora sharkbite 2, sharkbite 2 trade calculator, calculadora de tradeos, roblox sharkbite 2, sharkbite 2 trading, sharkbite 2 values, sharkbite 2 value list, sb2 calculator">
+  <meta name="description"
+    content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly and make smarter trading decisions.">
+  <meta name="keywords"
+    content="SharkBite 2, Sharkbite 2 calculator, calculadora sharkbite 2, sharkbite 2 trade calculator, calculadora de tradeos, roblox sharkbite 2, sharkbite 2 trading, sharkbite 2 values, sharkbite 2 value list, sb2 calculator">
   <meta name="author" content="SharkBite 2 Community">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <link rel="canonical" href="https://sharkbite2calculator.netlify.app/">
@@ -15,7 +18,8 @@
   <meta property="og:url" content="https://sharkbite2calculator.netlify.app/">
   <meta property="og:site_name" content="SB2 Calculator">
   <meta property="og:title" content="SB2 Calculator">
-  <meta property="og:description" content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
+  <meta property="og:description"
+    content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
   <meta property="og:image" content="https://sharkbite2calculator.netlify.app/images/logo.webp">
   <meta property="og:image:secure_url" content="https://sharkbite2calculator.netlify.app/images/logo.webp">
   <meta property="og:image:type" content="image/webp">
@@ -27,7 +31,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://sharkbite2calculator.netlify.app/">
   <meta name="twitter:title" content="SB2 Calculator ">
-  <meta name="twitter:description" content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
+  <meta name="twitter:description"
+    content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
   <meta name="twitter:image" content="https://sharkbite2calculator.netlify.app/images/logo.webp">
   <meta name="twitter:image:alt" content="SB2 Calculator Logo">
   <link rel="icon" type="image/x-icon" href="images/favicon.ico">
@@ -190,9 +195,15 @@
 
     .main-layout {
       display: grid;
-      grid-template-columns: 1fr 380px;
+      grid-template-columns: 1fr;
       gap: 24px;
       align-items: start;
+    }
+
+    @media (min-width: 768px) {
+      .main-layout {
+        grid-template-columns: 1fr 380px;
+      }
     }
 
     .card {
@@ -204,8 +215,14 @@
 
     .offers-grid {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr;
       gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .offers-grid {
+        grid-template-columns: 1fr 1fr;
+      }
     }
 
     .offer-panel {
@@ -628,6 +645,7 @@
       from {
         opacity: 0;
       }
+
       to {
         opacity: 1;
       }
@@ -720,8 +738,21 @@
 
     .catalog-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
       gap: 16px;
+    }
+
+    @media (min-width: 768px) {
+      .catalog-grid {
+        grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+      }
+    }
+
+    @media (max-width: 480px) {
+      .catalog-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
     }
 
     .catalog-card {
@@ -1357,6 +1388,7 @@
       .main-layout {
         grid-template-columns: 1fr;
       }
+
       .summary-panel {
         position: relative;
         top: 0;
@@ -1367,11 +1399,13 @@
       body {
         padding: 0;
       }
+
       .container {
         padding: 10px;
         max-width: 100%;
         overflow-x: hidden;
       }
+
       header {
         flex-direction: column;
         text-align: center;
@@ -1379,73 +1413,90 @@
         gap: 12px;
         margin-bottom: 16px;
       }
+
       .header-buttons {
-        flex-direction: column;
+        flex-direction: row !important;
         width: 100%;
+        justify-content: center;
+        gap: 10px;
       }
+
       .credits-btn,
       .lang-select {
-        width: 100%;
+        width: auto !important;
+        min-width: 120px;
       }
+
       .logo {
         width: 50px;
         height: 50px;
       }
+
       h1 {
         font-size: 24px;
       }
+
       .subtitle {
         font-size: 12px;
       }
+
       .main-layout {
         grid-template-columns: 1fr;
       }
+
       .summary-panel {
         position: relative;
         top: 0;
       }
+
       .offers-grid {
         grid-template-columns: 1fr;
         gap: 16px;
       }
+
       .card {
         padding: 12px;
       }
+
       .offer-panel {
         min-height: 300px;
         padding: 12px;
       }
+
       .items-list {
         max-height: 300px;
         min-height: 300px;
       }
+
       .offer-header {
         margin-bottom: 12px;
         padding-bottom: 12px;
       }
+
       .offer-title {
         font-size: 14px;
       }
+
       .add-btn {
         width: 32px;
         height: 32px;
         font-size: 20px;
       }
+
       .item-card {
-        padding: 10px;
-        gap: 10px;
-        display: flex;
-        flex-direction: row;
+        display: flex !important;
+        /* Asegura que sea flex */
+        flex-direction: row !important;
         align-items: center;
-        background: rgba(26, 31, 58, 0.8);
-        border-radius: 8px;
-        min-height: 80px;
-        border: 1px solid rgba(148, 163, 184, 0.1);
+        padding: 8px !important;
+        gap: 8px;
       }
+
       .item-card.collector {
         background: linear-gradient(135deg, rgba(168, 85, 247, 0.1) 0%, rgba(139, 92, 246, 0.05) 100%);
         border: 1px solid rgba(168, 85, 247, 0.3);
       }
+
       .item-img-container {
         width: 48px;
         height: 48px;
@@ -1454,12 +1505,14 @@
         grid-column: unset;
         position: relative;
       }
+
       .item-img {
         width: 48px;
         height: 48px;
         object-fit: contain;
         background: rgba(0, 0, 0, 0.3);
       }
+
       .collector-badge {
         width: 18px;
         height: 18px;
@@ -1467,12 +1520,14 @@
         top: -6px;
         right: -6px;
       }
+
       .item-price {
         font-size: 12px;
         bottom: -10px;
         padding: 3px 6px;
         min-width: 50px;
       }
+
       .item-info {
         flex: 1;
         min-width: 0;
@@ -1482,6 +1537,7 @@
         flex-direction: column;
         justify-content: center;
       }
+
       .item-name {
         font-size: 12px;
         white-space: nowrap;
@@ -1490,6 +1546,7 @@
         word-wrap: normal;
         line-height: 1.3;
       }
+
       .item-demand {
         font-size: 10px;
         white-space: nowrap;
@@ -1500,34 +1557,34 @@
         line-height: 1.3;
         margin-top: 2px;
       }
+
       .qty-controls {
-        display: flex;
-        gap: 6px;
+        display: flex !important;
+        flex-direction: row !important;
         align-items: center;
-        justify-content: center;
-        margin-top: 0;
-        grid-column: unset;
-        grid-row: unset;
-        flex-shrink: 0;
+        gap: 6px;
+        margin-top: 0 !important;
+        width: auto !important;
+        justify-content: flex-start;
       }
+
       .qty-btn {
         width: 24px;
         height: 24px;
         font-size: 12px;
         background: rgba(59, 130, 246, 0.3);
       }
+
       .item-card.collector .qty-btn {
         background: rgba(168, 85, 247, 0.2);
         border: 1px solid rgba(168, 85, 247, 0.3);
         color: var(--purple);
       }
+
       .remove-btn {
-        padding: 4px 8px;
-        font-size: 12px;
-        background: rgba(239, 68, 68, 0.3);
-        margin-left: 8px;
-        flex-shrink: 0;
+        margin-left: 0 !important;
       }
+
       .offer-footer {
         font-size: 12px;
         padding-top: 12px;
@@ -1535,35 +1592,45 @@
         gap: 8px;
         align-items: flex-start;
       }
+
       .footer-value {
         padding: 4px 10px;
         font-size: 12px;
       }
+
       .summary-row {
         padding: 12px;
       }
+
       .summary-label {
         font-size: 12px;
       }
+
       .summary-value {
         font-size: 20px;
       }
+
       .analysis-box {
         padding: 12px;
       }
+
       .analysis-box h3 {
         font-size: 11px;
       }
+
       .analysis-box .value {
         font-size: 20px;
       }
+
       .analysis-box .label {
         font-size: 11px;
       }
+
       .action-btn {
         padding: 10px;
         font-size: 12px;
       }
+
       .modal-content {
         width: 90%;
         max-width: 90%;
@@ -1572,6 +1639,7 @@
         margin: 0 auto;
         overflow-x: hidden;
       }
+
       .detail-content,
       .lang-prompt-content,
       .confirm-content {
@@ -1582,6 +1650,7 @@
         margin: 0 auto;
         overflow-x: hidden;
       }
+
       .changelog-content,
       .credits-content {
         width: 90%;
@@ -1590,11 +1659,13 @@
         border-radius: 8px;
         margin: 0 auto;
       }
+
       .modal-header,
       .changelog-header,
       .credits-header {
         padding: 16px;
       }
+
       .modal-title,
       .changelog-title,
       .credits-title,
@@ -1604,25 +1675,23 @@
         font-size: 18px;
         margin-bottom: 12px;
       }
+
       .modal-controls {
-        flex-direction: row;
+        flex-direction: row !important;
         flex-wrap: wrap;
-        gap: 6px;
-        row-gap: 6px;
-        justify-content: space-between;
-        max-height: 68px;
+        gap: 8px;
+        max-height: none !important;
       }
-      .search-input {
-        flex: 1;
-        flex-basis: 48%;
-        min-width: 120px;
-        padding: 6px;
-        font-size: 12px;
-        text-overflow: ellipsis;
-        overflow: hidden;
-        white-space: nowrap;
-        border-radius: 6px;
+
+      .search-input,
+      .filter-select,
+      .sort-select,
+      .close-btn {
+        flex: 1 !important;
+        min-width: 120px !important;
+        max-width: 48% !important;
       }
+
       .filter-select {
         flex: 1;
         flex-basis: 48%;
@@ -1634,6 +1703,7 @@
         white-space: nowrap;
         border-radius: 6px;
       }
+
       .sort-select {
         flex: 1;
         flex-basis: 48%;
@@ -1645,6 +1715,7 @@
         white-space: nowrap;
         border-radius: 6px;
       }
+
       .close-btn {
         flex: 1;
         flex-basis: 48%;
@@ -1657,6 +1728,7 @@
         justify-content: center;
         border-radius: 6px;
       }
+
       .ok-btn,
       .hide-changelog-btn,
       .lang-prompt-select,
@@ -1668,104 +1740,127 @@
         font-size: 13px;
         border-radius: 6px;
       }
+
       .modal-body,
       .changelog-body,
       .credits-body {
         padding: 12px;
         overflow-x: hidden;
       }
+
       .catalog-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 8px;
       }
+
       .catalog-card {
         width: 100%;
         max-width: 100%;
         box-sizing: border-box;
         border-radius: 8px;
-        background: rgba(26, 31, 58, 0.8);
         overflow: hidden;
       }
+
       .catalog-card.collector {
         background: linear-gradient(135deg, rgba(168, 85, 247, 0.08) 0%, rgba(139, 92, 246, 0.04) 100%);
         border: 1px solid rgba(168, 85, 247, 0.3);
       }
+
       .catalog-img {
         height: 90px;
         object-fit: contain;
         background: rgba(0, 0, 0, 0.3);
       }
+
       .catalog-info {
         padding: 6px;
       }
+
       .catalog-category {
         font-size: 7px;
         padding: 2px 5px;
         background: rgba(59, 130, 246, 0.3);
       }
+
       .catalog-card.collector .catalog-category {
         background: rgba(168, 85, 247, 0.3);
       }
+
       .catalog-name {
         font-size: 10px;
         margin-bottom: 4px;
         line-height: 1.3;
         min-height: 20px;
       }
+
       .catalog-details {
         font-size: 7px;
         margin-bottom: 6px;
         line-height: 1.3;
       }
+
       .catalog-details-header {
         font-size: 9px;
       }
+
       .catalog-price {
         font-size: 11px;
         margin-bottom: 6px;
       }
+
       .catalog-card.collector .catalog-price {
         color: var(--purple);
       }
+
       .qty-display {
         padding: 4px;
         gap: 5px;
         margin-top: 6px;
         background: rgba(59, 130, 246, 0.3);
       }
+
       .catalog-card.collector .qty-display {
         background: rgba(168, 85, 247, 0.15);
       }
+
       .qty-value {
         min-width: 18px;
         font-size: 11px;
       }
+
       .changelog-lang {
         font-size: 13px;
       }
+
       .changelog-text {
         font-size: 12px;
       }
+
       .changelog-text .emoji {
         width: 14px;
         height: 14px;
       }
+
       .discord-section {
         margin-top: 16px;
         padding: 16px;
       }
+
       .discord-title {
         font-size: 14px;
         margin-bottom: 12px;
       }
+
       .discord-links {
         flex-direction: column;
         gap: 10px;
       }
+
       .discord-link {
         padding: 10px 20px;
         font-size: 12px;
       }
+
       .detail-content {
         width: 90%;
         max-width: 90%;
@@ -1773,42 +1868,73 @@
         border-radius: 8px;
         padding: 12px;
       }
+
       .detail-img {
         max-height: 100px;
         background: rgba(0, 0, 0, 0.3);
       }
+
       .detail-title {
         font-size: 16px;
       }
+
       .detail-info-header {
         font-size: 12px;
       }
+
       .detail-info {
         font-size: 11px;
       }
+
       .detail-price {
         font-size: 14px;
       }
+
       .credits-user {
         padding: 10px;
       }
+
       .credits-avatar {
         width: 40px;
         height: 40px;
       }
+
       .credits-username {
         font-size: 13px;
       }
+
       .credits-role {
         font-size: 11px;
       }
     }
+
+    @media (max-width: 480px) {
+      .catalog-card {
+        min-height: 200px;
+      }
+
+      .catalog-img {
+        height: 100px;
+      }
+
+      .item-card {
+        flex-wrap: wrap;
+      }
+
+      .qty-controls {
+        width: 100%;
+        justify-content: center;
+        margin-top: 8px;
+      }
+    }
   </style>
 </head>
+
 <body>
   <div class="lang-prompt-modal" id="langPromptModal">
     <div class="lang-prompt-content">
-      <img class="logo" id="langLogo" src="images/logo.webp" alt="SharkBite 2 Logo" loading="lazy" onerror="this.style.display='none'">
+      <img class="logo" id="langLogo" src="images/logo.webp" alt="SharkBite 2 Logo" loading="lazy"
+        onerror="this.style.display='none'">
       <div class="lang-prompt-title" id="langPromptTitle">Select Language / Seleccionar Idioma</div>
       <select id="langPromptSelect" class="lang-prompt-select">
         <option value="en">English</option>
@@ -1819,7 +1945,8 @@
   </div>
   <div class="container" id="mainContent" style="display: none;">
     <header>
-      <img class="logo" id="logo" src="images/logo.webp" alt="SharkBite 2 Logo" loading="lazy" onerror="this.style.display='none'">
+      <img class="logo" id="logo" src="images/logo.webp" alt="SharkBite 2 Logo" loading="lazy"
+        onerror="this.style.display='none'">
       <div class="header-content">
         <h1 id="mainTitle">SHARKBITE 2</h1>
         <div class="subtitle" id="mainSubtitle">CALCULADORA DE TRADEOS</div>
@@ -1877,7 +2004,8 @@
         <div class="modal-header">
           <div class="modal-title" id="modalTitle">Seleccionar Ítem</div>
           <div class="modal-controls">
-            <input type="text" id="searchInput" class="search-input" placeholder="Buscar ítems..." aria-label="Buscar ítems">
+            <input type="text" id="searchInput" class="search-input" placeholder="Buscar ítems..."
+              aria-label="Buscar ítems">
             <select id="categoryFilter" class="filter-select" aria-label="Filtrar por categoría"></select>
             <select id="sortSelect" class="sort-select" aria-label="Ordenar ítems">
               <option value="price-high">Precio: Mayor a Menor</option>
@@ -1957,7 +2085,8 @@
     <div class="confirm-modal" id="confirmModal">
       <div class="confirm-content">
         <div class="confirm-title" id="confirmTitle">Are you sure?</div>
-        <div class="confirm-message" id="confirmMessage">The changelog will no longer be displayed when you visit this site.</div>
+        <div class="confirm-message" id="confirmMessage">The changelog will no longer be displayed when you visit this
+          site.</div>
         <div class="confirm-buttons">
           <button class="confirm-yes" id="confirmYes">Yes</button>
           <button class="confirm-no" id="confirmNo">No</button>
@@ -1968,7 +2097,8 @@
       <div class="discord-title">Servers</div>
       <div class="discord-links">
         <a href="https://discord.gg/d9EQXm8" class="discord-link" target="_blank" rel="noopener">Abracadabra server</a>
-        <a href="https://discord.gg/4fx8rggKCz" class="discord-link" target="_blank" rel="noopener">Sb2 trade empire server</a>
+        <a href="https://discord.gg/4fx8rggKCz" class="discord-link" target="_blank" rel="noopener">Sb2 trade empire
+          server</a>
       </div>
     </div>
   </div>
@@ -2100,7 +2230,7 @@
       state.robloxUsersCache.set(userId, userData);
       return userData;
     }
-    
+
     async function loadCredits() {
       const developersContainer = document.getElementById('developersList');
       const testersContainer = document.getElementById('testersList');
@@ -2181,16 +2311,16 @@
           : `<div class="credits-user" style="text-decoration: none;">${content}</div>`;
       }).join('') : '<div style="text-align: center; color: var(--text-secondary); padding: 20px;">No special thanks yet</div>';
     }
-    
+
     function openCreditsModal() {
       document.getElementById('creditsModal').style.display = 'flex';
       loadCredits();
     }
-    
+
     function closeCreditsModal() {
       document.getElementById('creditsModal').style.display = 'none';
     }
-    
+
     function showLangPrompt() {
       const savedLang = localStorage.getItem('sharkbite_lang');
       if (savedLang && (savedLang === 'en' || savedLang === 'es')) {
@@ -2205,7 +2335,7 @@
         document.getElementById('langPromptTitle').textContent = translations[state.currentLang].langPromptTitle;
       }
     }
-    
+
     function confirmLanguage() {
       const langSelect = document.getElementById('langPromptSelect');
       state.currentLang = langSelect.value;
@@ -2217,7 +2347,7 @@
       loadData();
       loadChangelog();
     }
-    
+
     async function loadChangelog() {
       if (localStorage.getItem('hideChangelog') === 'true') return;
       try {
@@ -2244,34 +2374,34 @@
         console.error('Error loading changelog:', error);
       }
     }
-    
+
     function closeChangelog() {
       document.getElementById('changelogModal').style.display = 'none';
     }
-    
+
     function showConfirmHideChangelog() {
       document.getElementById('confirmModal').style.display = 'flex';
     }
-    
+
     function hideChangelog() {
       localStorage.setItem('hideChangelog', 'true');
       closeChangelog();
       closeConfirmModal();
     }
-    
+
     function closeConfirmModal() {
       document.getElementById('confirmModal').style.display = 'none';
     }
-    
+
     function saveLanguage(lang) {
       localStorage.setItem('sharkbite_lang', lang);
     }
-    
+
     function normalizeString(str) {
       const accents = { 'á': 'a', 'é': 'e', 'í': 'i', 'ó': 'o', 'ú': 'u', 'à': 'a', 'è': 'e', 'ì': 'i', 'ò': 'o', 'ù': 'u', 'ä': 'a', 'ë': 'e', 'ï': 'i', 'ö': 'o', 'ü': 'u', 'ñ': 'n', 'ç': 'c' };
       return str.toLowerCase().replace(/[áéíóúàèìòùäëïöüñç]/g, c => accents[c] || c);
     }
-    
+
     function formatNumber(num) {
       if (numberFormatCache.has(num)) return numberFormatCache.get(num);
 
@@ -2320,16 +2450,16 @@
       numberFormatCache.set(num, result);
       return result;
     }
-    
+
     function formatNumberWithCommas(num) {
       return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ',');
     }
-    
+
     function isValuePending(price) {
       const priceStr = price.toString().toLowerCase();
       return priceStr === 'valor pendiente' || priceStr === 'value pending';
     }
-    
+
     function calculateRelevanceScore(item, searchTerm) {
       if (!searchTerm) return 0;
       const normalizedName = normalizeString(item.name);
@@ -3103,4 +3233,5 @@
     });
   </script>
 </body>
+
 </html>
