@@ -93,14 +93,14 @@ border:1px solid rgba(59,130,246,.2);
 background:transparent;
 color:#e6f6ff;
 font-weight:700;
-cursor:pointer
+cursor:pointer;
+transition:all .3s ease
 }
-.btn.primary{
-background:#3b82f6;
-border:none;
-color:#fff
+.btn:hover{
+background:rgba(59,130,246,.2);
+border-color:rgba(59,130,246,.4);
+transform:translateY(-2px)
 }
-
 .credits-modal{
 display:none;
 position:fixed;
@@ -108,7 +108,8 @@ inset:0;
 background:rgba(0,0,0,.85);
 z-index:10001;
 align-items:center;
-justify-content:center
+justify-content:center;
+animation:fadeIn .3s ease-out
 }
 .credits-content{
 background:#151932;
@@ -118,53 +119,117 @@ max-width:600px;
 max-height:70vh;
 display:flex;
 flex-direction:column;
-border:1px solid rgba(59,130,246,.2)
+border:1px solid rgba(59,130,246,.2);
+box-shadow:0 4px 30px rgba(0,0,0,.3)
 }
 .credits-header{
-padding:20px;
-border-bottom:1px solid rgba(148,163,184,.1);
-text-align:center;
-color:#64ffd9;
-font-weight:800
+padding:24px;
+border-bottom:1px solid rgba(148,163,184,.1)
+}
+.credits-title{
+font-size:20px;
+font-weight:700;
+margin-bottom:16px;
+color:#06b6d4;
+text-align:center
 }
 .credits-body{
-padding:20px;
-overflow-y:auto
+padding:24px;
+overflow-y:auto;
+flex:1
+}
+.credits-body::-webkit-scrollbar{
+width:6px
+}
+.credits-body::-webkit-scrollbar-track{
+background:rgba(148,163,184,.1);
+border-radius:3px
+}
+.credits-body::-webkit-scrollbar-thumb{
+background:#3b82f6;
+border-radius:3px
 }
 .credits-section{
-margin-bottom:18px
+margin-bottom:20px
 }
 .credits-section-title{
-color:#64ffd9;
-font-weight:800;
-margin-bottom:10px;
-letter-spacing:.05em
+font-size:16px;
+font-weight:700;
+color:#06b6d4;
+margin-bottom:12px;
+text-transform:uppercase;
+letter-spacing:.5px
 }
 .credits-user{
 display:flex;
 align-items:center;
 gap:12px;
-padding:10px;
+padding:12px;
 background:#1a1f3a;
-border-radius:10px;
-margin-bottom:8px;
+border-radius:8px;
+margin-bottom:10px;
+border:1px solid rgba(59,130,246,.1);
+transition:transform .3s ease,border-color .3s ease;
 text-decoration:none;
 color:inherit
 }
+.credits-user:hover{
+transform:translateY(-2px);
+border-color:rgba(59,130,246,.3)
+}
 .credits-avatar{
-width:44px;
-height:44px;
+width:48px;
+height:48px;
 border-radius:50%;
+object-fit:cover;
 border:2px solid #3b82f6
 }
+.credits-info{
+flex:1
+}
+.credits-username{
+font-size:14px;
+font-weight:600;
+color:#f1f5f9;
+margin-bottom:2px
+}
+.credits-role{
+font-size:12px;
+color:#94a3b8
+}
 .credits-footer{
-padding:16px;
+padding:16px 24px;
 border-top:1px solid rgba(148,163,184,.1);
 text-align:center
 }
-
+.close-btn{
+background:#1a1f3a;
+border:1px solid rgba(59,130,246,.4);
+color:#f1f5f9;
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+font-size:14px;
+transition:background .3s ease,border-color .3s ease,transform .3s ease
+}
+.close-btn:hover{
+background:rgba(59,130,246,.2);
+border-color:#3b82f6;
+transform:translateY(-2px)
+}
+@keyframes fadeIn{
+from{opacity:0}
+to{opacity:1}
+}
 @media(max-width:720px){
 .timer{grid-template-columns:repeat(2,1fr)}
+.credits-content{width:90%;max-width:90%;max-height:70vh}
+.credits-header,.credits-body,.credits-footer{padding:16px}
+.credits-user{padding:10px}
+.credits-avatar{width:40px;height:40px}
+.credits-username{font-size:13px}
+.credits-role{font-size:11px}
 }
 </style>
 </head>
@@ -173,7 +238,7 @@ text-align:center
 
 <div class="overlay" id="overlay">
   <div class="box">
-    <img src="images/logo.webp" class="logo" alt="SB2 Logo" loading="eager">
+    <img src="images/logo.webp" alt="SB2 Logo" class="logo" loading="eager">
     <div class="title">SharkBite 2 Calculator</div>
     <div class="subtitle">Coming soon</div>
 
@@ -192,38 +257,191 @@ text-align:center
 
 <div class="credits-modal" id="creditsModal">
   <div class="credits-content">
-    <div class="credits-header">Credits</div>
-    <div class="credits-body">
-
+    <div class="credits-header">
+      <div class="credits-title">Credits</div>
+    </div>
+    <div class="credits-body" id="creditsBody">
       <div class="credits-section">
         <div class="credits-section-title">Developer</div>
-        <div class="credits-user">
-          <img class="credits-avatar" src="images/nooberto1902.webp">
-          <div>Bendy</div>
-        </div>
+        <div id="developersList"></div>
       </div>
-
       <div class="credits-section">
         <div class="credits-section-title">Staff Members</div>
-        <div class="credits-user"><img class="credits-avatar" src="images/vova.webp"><div>Vova_</div></div>
-        <div class="credits-user"><img class="credits-avatar" src="images/meow.webp"><div>Meow</div></div>
-        <div class="credits-user"><img class="credits-avatar" src="images/BigBeluga.webp"><div>BigBelugaW</div></div>
+        <div id="staffMembersList"></div>
       </div>
-
+      <div class="credits-section">
+        <div class="credits-section-title">Value Team</div>
+        <div id="valueTeamList"></div>
+      </div>
+      <div class="credits-section">
+        <div class="credits-section-title">Values Calculator</div>
+        <div id="valuesCalculatorList"></div>
+      </div>
+      <div class="credits-section">
+        <div class="credits-section-title">Contributors</div>
+        <div id="contributorsList"></div>
+      </div>
+      <div class="credits-section">
+        <div class="credits-section-title">QA Testers</div>
+        <div id="qaTestersList"></div>
+      </div>
     </div>
     <div class="credits-footer">
-      <button class="btn" id="closeCredits">Close</button>
+      <button class="close-btn" id="creditsCloseBtn">Close</button>
     </div>
   </div>
 </div>
 
 <script>
-document.getElementById("openCredits").onclick=()=>document.getElementById("creditsModal").style.display="flex"
-document.getElementById("closeCredits").onclick=()=>document.getElementById("creditsModal").style.display="none"
+const ROBLOX_USERS_STATIC = {
+  '2213195935': { username: 'Bendy', avatar: 'images/nooberto1902.webp', link: true },
+  '130652616': { username: 'Vova_', avatar: 'images/vova.webp', link: true },
+  '882402465': { username: 'JesusGames', avatar: 'images/jesusGamesxD0625.webp', link: true },
+  '4057539086': { username: 'Frostbyte', avatar: 'images/frostbyte.webp', link: true },
+  '1244873135': { username: 'BigBelugaW', avatar: 'images/BigBeluga.webp', link: true },
+  '': { username: 'Lord nooby', avatar: 'images/bumi.webp', link: false },
+  '1296852056': { username: 'Meow', avatar: 'images/meow.webp', link: true },
+  '3727388679': { username: 'Wintey', avatar: 'images/wintey.webp', link: true },
+};
+
+const ROBLOX_USERS = {
+  developers: ['2213195935'],
+  staffMembers: ['130652616', '1296852056', '1244873135'],
+  valueTeam: ['', '4057539086'],
+  valuesCalculator: ['1296852056'],
+  contributors: [''],
+  qaTesters: ['882402465', '3727388679', '']
+};
+
+function fetchRobloxUser(userId) {
+  return ROBLOX_USERS_STATIC[userId] || {
+    username: userId,
+    avatar: 'images/logo.webp',
+    link: false
+  };
+}
+
+function loadCredits() {
+  const developersContainer = document.getElementById('developersList');
+  const staffMembersContainer = document.getElementById('staffMembersList');
+  const valueTeamContainer = document.getElementById('valueTeamList');
+  const valuesCalculatorContainer = document.getElementById('valuesCalculatorList');
+  const contributorsContainer = document.getElementById('contributorsList');
+  const qaTestersContainer = document.getElementById('qaTestersList');
+
+  const developers = ROBLOX_USERS.developers.map(id => fetchRobloxUser(id));
+  const staffMembers = ROBLOX_USERS.staffMembers.map(id => fetchRobloxUser(id));
+  const valueTeam = ROBLOX_USERS.valueTeam.map(id => fetchRobloxUser(id));
+  const valuesCalculator = ROBLOX_USERS.valuesCalculator.map(id => fetchRobloxUser(id));
+  const contributors = ROBLOX_USERS.contributors.map(id => fetchRobloxUser(id));
+  const qaTesters = ROBLOX_USERS.qaTesters.map(id => fetchRobloxUser(id));
+
+  developersContainer.innerHTML = developers.map((user, index) => {
+    const userId = ROBLOX_USERS.developers[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">Developer</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
+      : `<div class="credits-user">${content}</div>`;
+  }).join('');
+
+  staffMembersContainer.innerHTML = staffMembers.map((user, index) => {
+    const userId = ROBLOX_USERS.staffMembers[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">Staff Member</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
+      : `<div class="credits-user">${content}</div>`;
+  }).join('');
+
+  valueTeamContainer.innerHTML = valueTeam.map((user, index) => {
+    const userId = ROBLOX_USERS.valueTeam[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">Value Team</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
+      : `<div class="credits-user">${content}</div>`;
+  }).join('');
+
+  valuesCalculatorContainer.innerHTML = valuesCalculator.map((user, index) => {
+    const userId = ROBLOX_USERS.valuesCalculator[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">Values Calculator</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
+      : `<div class="credits-user">${content}</div>`;
+  }).join('');
+
+  contributorsContainer.innerHTML = contributors.map((user, index) => {
+    const userId = ROBLOX_USERS.contributors[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">Contributor</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
+      : `<div class="credits-user">${content}</div>`;
+  }).join('');
+
+  qaTestersContainer.innerHTML = qaTesters.map((user, index) => {
+    const userId = ROBLOX_USERS.qaTesters[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">QA Tester</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
+      : `<div class="credits-user">${content}</div>`;
+  }).join('');
+}
+
+document.getElementById("openCredits").onclick = () => {
+  const modal = document.getElementById("creditsModal");
+  modal.style.display = "flex";
+  loadCredits();
+};
+
+document.getElementById("creditsCloseBtn").onclick = () => {
+  document.getElementById("creditsModal").style.display = "none";
+};
+
+document.getElementById("creditsModal").addEventListener('click', (e) => {
+  if (e.target.id === 'creditsModal') {
+    document.getElementById("creditsModal").style.display = "none";
+  }
+});
 </script>
 
 <script>
-if("serviceWorker"in navigator){navigator.serviceWorker.register("sw.js")}
+if("serviceWorker"in navigator){
+navigator.serviceWorker.register("sw.js")
+}
 </script>
 
 </body>
