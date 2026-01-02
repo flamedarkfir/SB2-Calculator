@@ -1,40 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coming Soon</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            background: #0a0e27;
-            min-height: 100vh;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            font-family: 'Segoe UI', system-ui, sans-serif;
-            position: relative;
-            overflow: hidden;
-        }
-        
-        .container {
-            text-align: center;
-            z-index: 10;
-            padding: 20px;
-        }
-        
-        .coming-soon {
-            font-size: clamp(3rem, 10vw, 6rem);
-            font-weight: 900;
-            color: #3b82f6;
-            text-transform: uppercase;
-            letter-spacing: clamp(4px, 2vw, 8px);
-            text-shadow: 0 0 20px rgba(59, 130, 246, 0.7);
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SharkBite 2 Calculator</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+
+body{
+background:#0a0e27;
+font-family:system-ui,'Segoe UI',sans-serif;
+height:100vh;
+overflow:hidden
+}
+
+iframe{
+width:100%;
+height:100%;
+border:0
+}
+
+.coming-overlay{
+position:fixed;
+inset:0;
+background:rgba(10,14,39,.96);
+z-index:9999;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px
+}
+
+.coming-box{
+max-width:900px;
+width:100%;
+display:flex;
+flex-direction:column;
+align-items:center
+}
+
+.logo{
+max-width:140px;
+width:40vw;
+margin-bottom:20px;
+filter:drop-shadow(0 0 20px rgba(59,130,246,.6))
+}
+
+.coming-title{
+font-size:clamp(2.2rem,6vw,4.5rem);
+font-weight:900;
+color:#3b82f6;
+text-transform:uppercase;
+letter-spacing:.15em;
+margin-bottom:6px;
+text-shadow:0 0 25px rgba(59,130,246,.7)
+}
+
+.coming-sub{
+font-size:clamp(.8rem,2vw,1rem);
+letter-spacing:.35em;
+color:#64ffda;
+margin-bottom:30px
+}
+
+.timer{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:20px;
+flex-wrap:wrap;
+width:100%
+}
+
+.time{
+min-width:90px;
+padding:14px;
+border-radius:14px;
+background:rgba(59,130,246,.12);
+box-shadow:0 0 18px rgba(59,130,246,.35);
+display:flex;
+flex-direction:column;
+align-items:center
+}
+
+.time span{
+font-size:2.2rem;
+font-weight:800;
+color:#64ffda;
+line-height:1
+}
+
+.time small{
+font-size:.7rem;
+letter-spacing:.15em;
+color:#3b82f6;
+margin-top:6px
+}
+
+@media(max-width:480px){
+.logo{max-width:100px}
+.time{min-width:70px}
+.time span{font-size:1.8rem}
+}
+</style>
+</head>
+
+<body>
+
+<iframe src="https://sharkbite2calculator.netlify.app"></iframe>
+
+<div class="coming-overlay">
+  <div class="coming-box">
+
+    <img src="images/logo.webp" alt="SharkBite 2 Calculator Logo" class="logo">
+
+    <div class="coming-title">SharkBite 2 Calculator</div>
+    <div class="coming-sub">PRÓXIMAMENTE</div>
+
+    <div class="timer">
+      <div class="time"><span>?</span><small>DAYS</small></div>
+      <div class="time"><span>?</span><small>HOURS</small></div>
+      <div class="time"><span>?</span><small>MINUTES</small></div>
+      <div class="time"><span>?</span><small>SECONDS</small></div>
+    </div>
+
+  </div>
+</div>
+
+<!--
+CUANDO TENGAS FECHA REAL:
+1) Borra los ? de arriba
+2) Descomenta el script
+3) Coloca la fecha aquí abajo
+
+const target=new Date("2027-01-01T00:00:00-05:00").getTime()
+-->
+
+</body>
+</html>            text-shadow: 0 0 20px rgba(59, 130, 246, 0.7);
             animation: textGlow 3s infinite alternate;
             margin-bottom: 10px;
         }
@@ -142,3 +247,4 @@
     </script>
 </body>
 </html>
+
