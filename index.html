@@ -8,24 +8,34 @@
 <link rel="preload" as="image" href="images/logo.webp">
 
 <style>
+:root {
+  --bg-primary: #0a0e27;
+  --bg-secondary: #151932;
+  --bg-card: #1a1f3a;
+  --accent-blue: #3b82f6;
+  --accent-cyan: #06b6d4;
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+}
+
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{
 height:100%;
 width:100%;
-overflow:hidden
+overflow:hidden;
+font-family:'Segoe UI',system-ui,sans-serif
 }
 body{
-background:#0a0e27;
+background:var(--bg-primary);
 display:flex;
 align-items:center;
 justify-content:center;
-font-family:system-ui,-apple-system,Segoe UI,sans-serif;
-color:#e6f6ff
+color:var(--text-primary)
 }
 .overlay{
 position:fixed;
 inset:0;
-background:#0a0e27;
+background:var(--bg-primary);
 display:flex;
 align-items:center;
 justify-content:center;
@@ -35,6 +45,612 @@ z-index:9999
 display:flex;
 flex-direction:column;
 align-items:center;
+gap:24px;
+padding:20px;
+max-width:1000px;
+width:100%;
+height:100vh;
+justify-content:center
+}
+.logo{
+width:120px;
+filter:drop-shadow(0 10px 40px rgba(59,130,246,.25));
+border-radius:12px;
+transition:transform .3s ease
+}
+.logo:hover{
+transform:scale(1.05) rotate(5deg)
+}
+.title{
+font-size:4rem;
+font-weight:800;
+letter-spacing:.04em;
+color:var(--accent-blue);
+text-align:center;
+line-height:1;
+margin:0
+}
+.subtitle{
+font-size:1rem;
+color:var(--accent-cyan);
+letter-spacing:.3em;
+text-transform:uppercase;
+font-weight:600
+}
+.timer{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+width:100%;
+max-width:650px
+}
+.time{
+background:linear-gradient(180deg,rgba(59,130,246,.08),rgba(6,182,212,.03));
+padding:24px 16px;
+border-radius:16px;
+text-align:center;
+box-shadow:0 12px 40px rgba(3,8,23,.6);
+border:1px solid rgba(59,130,246,.1)
+}
+.num{
+font-size:2.5rem;
+font-weight:800;
+color:var(--accent-cyan);
+line-height:1
+}
+.label{
+font-size:.75rem;
+letter-spacing:.15em;
+color:var(--accent-blue);
+margin-top:10px;
+font-weight:600;
+text-transform:uppercase
+}
+.controls{
+display:flex;
+gap:12px;
+margin-top:10px
+}
+.btn{
+padding:14px 28px;
+border-radius:8px;
+border:1px solid rgba(59,130,246,.3);
+background:var(--bg-card);
+color:var(--text-primary);
+font-weight:600;
+cursor:pointer;
+transition:all .3s ease;
+font-size:14px
+}
+.btn:hover{
+border-color:var(--accent-blue);
+transform:translateY(-2px)
+}
+
+.credits-modal{
+display:none;
+position:fixed;
+inset:0;
+background:rgba(0,0,0,.85);
+z-index:10001;
+align-items:center;
+justify-content:center;
+animation:fadeIn .3s ease-out
+}
+.credits-content{
+background:var(--bg-secondary);
+border-radius:16px;
+width:95%;
+max-width:600px;
+max-height:70vh;
+display:flex;
+flex-direction:column;
+border:1px solid rgba(59,130,246,.2);
+box-shadow:0 4px 30px rgba(0,0,0,.3)
+}
+.credits-header{
+padding:24px;
+border-bottom:1px solid rgba(148,163,184,.1)
+}
+.credits-title{
+font-size:20px;
+font-weight:700;
+margin-bottom:0;
+color:var(--accent-cyan);
+text-align:center
+}
+.credits-body{
+padding:24px;
+overflow-y:auto;
+flex:1
+}
+.credits-body::-webkit-scrollbar{
+width:6px
+}
+.credits-body::-webkit-scrollbar-track{
+background:rgba(148,163,184,.1);
+border-radius:3px
+}
+.credits-body::-webkit-scrollbar-thumb{
+background:var(--accent-blue);
+border-radius:3px
+}
+.credits-section{
+margin-bottom:20px
+}
+.credits-section-title{
+font-size:16px;
+font-weight:700;
+color:var(--accent-cyan);
+margin-bottom:12px;
+text-transform:uppercase;
+letter-spacing:.5px
+}
+.credits-user{
+display:flex;
+align-items:center;
+gap:12px;
+padding:12px;
+background:var(--bg-card);
+border-radius:8px;
+margin-bottom:10px;
+border:1px solid rgba(59,130,246,.1);
+transition:transform .3s ease,border-color .3s ease;
+text-decoration:none;
+color:inherit
+}
+.credits-user:hover{
+transform:translateY(-2px);
+border-color:rgba(59,130,246,.3)
+}
+.credits-avatar{
+width:48px;
+height:48px;
+border-radius:50%;
+object-fit:cover;
+border:2px solid var(--accent-blue);
+flex-shrink:0
+}
+.credits-info{
+flex:1;
+min-width:0
+}
+.credits-username{
+font-size:14px;
+font-weight:600;
+color:var(--text-primary);
+margin-bottom:2px
+}
+.credits-role{
+font-size:12px;
+color:var(--text-secondary)
+}
+.credits-footer{
+padding:16px 24px;
+border-top:1px solid rgba(148,163,184,.1);
+text-align:center
+}
+.close-btn{
+background:var(--bg-card);
+border:1px solid rgba(59,130,246,.4);
+color:var(--text-primary);
+padding:10px 20px;
+border-radius:8px;
+cursor:pointer;
+font-weight:600;
+font-size:14px;
+transition:background .3s ease,border-color .3s ease,transform .3s ease
+}
+.close-btn:hover{
+background:rgba(59,130,246,.2);
+border-color:var(--accent-blue);
+transform:translateY(-2px)
+}
+@keyframes fadeIn{
+from{opacity:0}
+to{opacity:1}
+}
+
+@media(max-width:768px){
+.box{
+gap:16px;
+padding:15px
+}
+.logo{
+width:80px
+}
+.title{
+font-size:2.5rem
+}
+.subtitle{
+font-size:.85rem;
+letter-spacing:.25em
+}
+.timer{
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+max-width:100%
+}
+.time{
+padding:16px 12px
+}
+.num{
+font-size:2rem
+}
+.label{
+font-size:.65rem;
+margin-top:6px
+}
+.btn{
+padding:12px 24px;
+font-size:14px
+}
+.credits-content{
+width:90%;
+max-width:90%;
+max-height:70vh
+}
+.credits-header{
+padding:16px
+}
+.credits-title{
+font-size:18px
+}
+.credits-body{
+padding:16px
+}
+.credits-section{
+margin-bottom:16px
+}
+.credits-section-title{
+font-size:14px
+}
+.credits-user{
+padding:10px;
+gap:10px
+}
+.credits-avatar{
+width:40px;
+height:40px
+}
+.credits-username{
+font-size:13px
+}
+.credits-role{
+font-size:11px
+}
+.credits-footer{
+padding:12px 16px
+}
+.close-btn{
+width:100%;
+padding:10px
+}
+}
+
+@media(max-width:480px){
+.box{
+gap:12px;
+padding:12px
+}
+.logo{
+width:65px
+}
+.title{
+font-size:1.8rem
+}
+.subtitle{
+font-size:.7rem;
+letter-spacing:.2em
+}
+.timer{
+gap:10px
+}
+.time{
+padding:12px 8px
+}
+.num{
+font-size:1.5rem
+}
+.label{
+font-size:.55rem;
+margin-top:5px
+}
+.btn{
+padding:10px 20px;
+font-size:13px
+}
+}
+
+@media(max-height:700px){
+.box{
+gap:12px
+}
+.logo{
+width:70px
+}
+.title{
+font-size:2.2rem
+}
+.subtitle{
+font-size:.8rem
+}
+.timer{
+gap:10px
+}
+.time{
+padding:14px 10px
+}
+.num{
+font-size:1.7rem
+}
+.label{
+font-size:.6rem;
+margin-top:5px
+}
+.btn{
+padding:10px 22px;
+font-size:13px
+}
+}
+
+@media(max-height:600px){
+.box{
+gap:10px
+}
+.logo{
+width:55px
+}
+.title{
+font-size:1.6rem
+}
+.subtitle{
+font-size:.65rem
+}
+.time{
+padding:10px 8px
+}
+.num{
+font-size:1.4rem
+}
+.label{
+font-size:.52rem;
+margin-top:4px
+}
+.btn{
+padding:8px 18px;
+font-size:12px
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="overlay" id="overlay">
+  <div class="box">
+    <img src="images/logo.webp" alt="SB2 Logo" class="logo" loading="eager">
+    <div class="title">SHARKBITE 2</div>
+    <div class="subtitle">Coming Soon</div>
+
+    <div class="timer">
+      <div class="time"><div class="num">?</div><div class="label">DAYS</div></div>
+      <div class="time"><div class="num">?</div><div class="label">HOURS</div></div>
+      <div class="time"><div class="num">?</div><div class="label">MINUTES</div></div>
+      <div class="time"><div class="num">?</div><div class="label">SECONDS</div></div>
+    </div>
+
+    <div class="controls">
+      <button class="btn" id="creditsBtn">Credits</button>
+    </div>
+  </div>
+</div>
+
+<div class="credits-modal" id="creditsModal">
+  <div class="credits-content">
+    <div class="credits-header">
+      <div class="credits-title">Credits</div>
+    </div>
+    <div class="credits-body" id="creditsBody">
+      <div class="credits-section">
+        <div class="credits-section-title">Developer</div>
+        <div id="developersList"></div>
+      </div>
+      <div class="credits-section">
+        <div class="credits-section-title">Staff Members</div>
+        <div id="staffMembersList"></div>
+      </div>
+      <div class="credits-section">
+        <div class="credits-section-title">Value Team</div>
+        <div id="valueTeamList"></div>
+      </div>
+      <div class="credits-section">
+        <div class="credits-section-title">Values Calculator</div>
+        <div id="valuesCalculatorList"></div>
+      </div>
+      <div class="credits-section">
+        <div class="credits-section-title">Contributors</div>
+        <div id="contributorsList"></div>
+      </div>
+      <div class="credits-section">
+        <div class="credits-section-title">QA Testers</div>
+        <div id="qaTestersList"></div>
+      </div>
+    </div>
+    <div class="credits-footer">
+      <button class="close-btn" id="creditsCloseBtn">Close</button>
+    </div>
+  </div>
+</div>
+
+<script>
+const ROBLOX_USERS_STATIC = {
+  '2213195935': { username: 'Bendy', avatar: 'images/nooberto1902.webp', link: true },
+  '130652616': { username: 'Vova_', avatar: 'images/vova.webp', link: true },
+  '882402465': { username: 'JesusGames', avatar: 'images/jesusGamesxD0625.webp', link: true },
+  '4057539086': { username: 'Frostbyte', avatar: 'images/frostbyte.webp', link: true },
+  '1244873135': { username: 'BigBelugaW', avatar: 'images/BigBeluga.webp', link: true },
+  '': { username: 'Lord nooby', avatar: 'images/bumi.webp', link: false },
+  '1296852056': { username: 'Meow', avatar: 'images/meow.webp', link: true },
+  '3727388679': { username: 'Wintey', avatar: 'images/wintey.webp', link: true }
+};
+
+const ROBLOX_USERS = {
+  developers: ['2213195935'],
+  staffMembers: ['130652616', '1296852056', '1244873135'],
+  valueTeam: ['', '4057539086'],
+  valuesCalculator: ['1296852056'],
+  contributors: [''],
+  qaTesters: ['882402465', '3727388679', '']
+};
+
+async function fetchRobloxUser(userId) {
+  return ROBLOX_USERS_STATIC[userId] || {
+    username: userId,
+    avatar: 'images/logo.webp',
+    link: false
+  };
+}
+
+async function loadCredits() {
+  const developersContainer = document.getElementById('developersList');
+  const staffMembersContainer = document.getElementById('staffMembersList');
+  const valueTeamContainer = document.getElementById('valueTeamList');
+  const valuesCalculatorContainer = document.getElementById('valuesCalculatorList');
+  const contributorsContainer = document.getElementById('contributorsList');
+  const qaTestersContainer = document.getElementById('qaTestersList');
+
+  const developers = await Promise.all(
+    ROBLOX_USERS.developers.map(id => fetchRobloxUser(id))
+  );
+  const staffMembers = await Promise.all(
+    ROBLOX_USERS.staffMembers.map(id => fetchRobloxUser(id))
+  );
+  const valueTeam = await Promise.all(
+    ROBLOX_USERS.valueTeam.map(id => fetchRobloxUser(id))
+  );
+  const valuesCalculator = await Promise.all(
+    ROBLOX_USERS.valuesCalculator.map(id => fetchRobloxUser(id))
+  );
+  const contributors = await Promise.all(
+    ROBLOX_USERS.contributors.map(id => fetchRobloxUser(id))
+  );
+  const qaTesters = await Promise.all(
+    ROBLOX_USERS.qaTesters.map(id => fetchRobloxUser(id))
+  );
+
+  developersContainer.innerHTML = developers.map((user, index) => {
+    const userId = ROBLOX_USERS.developers[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">Developer</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user" style="text-decoration: none;">${content}</a>`
+      : `<div class="credits-user" style="text-decoration: none;">${content}</div>`;
+  }).join('');
+
+  staffMembersContainer.innerHTML = staffMembers.map((user, index) => {
+    const userId = ROBLOX_USERS.staffMembers[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">Staff Member</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user" style="text-decoration: none;">${content}</a>`
+      : `<div class="credits-user" style="text-decoration: none;">${content}</div>`;
+  }).join('');
+
+  valueTeamContainer.innerHTML = valueTeam.map((user, index) => {
+    const userId = ROBLOX_USERS.valueTeam[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">Value Team</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user" style="text-decoration: none;">${content}</a>`
+      : `<div class="credits-user" style="text-decoration: none;">${content}</div>`;
+  }).join('');
+
+  valuesCalculatorContainer.innerHTML = valuesCalculator.map((user, index) => {
+    const userId = ROBLOX_USERS.valuesCalculator[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">Values Calculator</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user" style="text-decoration: none;">${content}</a>`
+      : `<div class="credits-user" style="text-decoration: none;">${content}</div>`;
+  }).join('');
+
+  contributorsContainer.innerHTML = contributors.map((user, index) => {
+    const userId = ROBLOX_USERS.contributors[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">Contributor</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user" style="text-decoration: none;">${content}</a>`
+      : `<div class="credits-user" style="text-decoration: none;">${content}</div>`;
+  }).join('');
+
+  qaTestersContainer.innerHTML = qaTesters.map((user, index) => {
+    const userId = ROBLOX_USERS.qaTesters[index];
+    const content = `
+      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
+      <div class="credits-info">
+        <div class="credits-username">${user.username}</div>
+        <div class="credits-role">QA Tester</div>
+      </div>
+    `;
+    return user.link
+      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user" style="text-decoration: none;">${content}</a>`
+      : `<div class="credits-user" style="text-decoration: none;">${content}</div>`;
+  }).join('');
+}
+
+function openCreditsModal() {
+  document.getElementById('creditsModal').style.display = 'flex';
+  loadCredits();
+}
+
+function closeCreditsModal() {
+  document.getElementById('creditsModal').style.display = 'none';
+}
+
+document.getElementById('creditsBtn').addEventListener('click', openCreditsModal);
+document.getElementById('creditsCloseBtn').addEventListener('click', closeCreditsModal);
+
+document.getElementById('creditsModal').addEventListener('click', (e) => {
+  if (e.target.id === 'creditsModal') {
+    closeCreditsModal();
+  }
+});
+</script>
+
+<script>
+if("serviceWorker"in navigator){
+navigator.serviceWorker.register("sw.js")
+}
+</script>
+
+</body>
+</html>align-items:center;
 gap:24px;
 padding:20px;
 max-width:1000px;
@@ -2266,6 +2882,7 @@ const target=new Date("2027-01-01T00:00:00-05:00").getTime()
     </script>
 </body>
 </html>
+
 
 
 
