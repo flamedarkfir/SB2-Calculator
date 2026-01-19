@@ -1,0 +1,307 @@
+hb - 16500000 - High - Limited - Mythic - Fluctuating
+ho - 4000000 - Medium - Limited - Rare - Declining
+rs - 3000000 - Above Average - Limited - Epic - Fluctuating
+aa - 1225000 - Below Average - Limited - Rare - Fluctuating
+ht - 500000 - Medium - Limited - Scarce - Fluctuating
+bt - 320000 - Below Average - Limited - Rare - Fluctuating
+rss - 315000 - Below Average - Limited - Epic - Fluctuating
+bss - 315000 - Below Average - Limited - Epic - Stable
+ec - 240000 - Medium - Limited - Epic - Stable
+mw - 190000 - Medium - Limited - Rare - Stable
+gss - 175000 - Below Average - Limited - Rare - Fluctuating
+gb - 135000 - Medium - Limited - Rare - Stable
+gd - 90000 - Below Average - Limited - Rare - Stable
+fg - 65000 - Very Low - Limited - Moderate - Stable
+fw - 40000 - Low - Limited - Moderate - Stable
+br - 30000 - Below Average - Limited - Moderate - Stable
+hh - 25000 - Very Low - Limited - Common - Stable
+ad - 25000 - Very Low - Limited - Common - Stable
+cb - 10000 - Very Low - Limited - Abundant - Fluctuating
+gg - 18000 - Below Average - Limited - Abundant - Fluctuating
+s22 - 18000 - Very Low - Limited - Abundant - Stable
+gbm - 15000 - Very Low - Limited - Common - Stable
+csb - 12500 - Low - Limited - Abundant - Stable
+s23 - 8000 - Very Low - Limited - Abundant - Stable
+s24 - 5500 - Very Low - Limited - Abundant - Stable
+db - 3000 - Very Low - Limited - Abundant - Stable
+elo - 815000 - Above Average - Limited - None - None
+gbs - 125000 - Medium - Limited - None - None
+is - 90000 - Medium - Limited - None - None
+epg - 50000 - Low - Limited - None - None
+wp - 4000 - Very Low - Limited - None - None
+cs - 20000 - Low - Limited - None - None
+ns - 8000 - Extremely Low - Limited - None - None
+csh - 4000 - Extremely Low - Limited - None - None
+as - 5000 - Extremely Low - Limited - None - None
+bsh - 3000 - Extremely Low - Limited - None - None
+mr - 1700000 - Medium (c) - Limited - None - None
+smr - 900000 - Medium (c) - Limited - None - None
+mgr - 575000 - Medium (c) - Limited - None - None
+kor - 325000 - Below Average (c) - Limited - None - None
+ghr - 230000 - Low (c) - Limited - None - None
+gsr - 215000 - Low (c) - Limited - None - None
+gwr - 175000 - Low (c) - Limited - None - None
+bsr - 130000 - Low (c) - Limited - None - None
+mg - 50000 - Very Low - Limited - None - None
+mgg - 30000 - Very Low - Limited - None - None
+smg - 25000 - Very Low - Limited - None - None
+kog - 20000 - Very Low - Limited - None - None
+gsg - 17500 - Very Low - Limited - None - None
+ghg - 15000 - Very Low - Limited - None - None
+gwg - 12500 - Very Low - Limited - None - None
+bsg - 10000 - Very Low - Limited - None - None
+mma - 2500 - No demand - Limited - None - None
+mam - 2500 - No demand - Limited - None - None
+maq - 2500 - No demand - Limited - None - None
+gwm - 2000 - No Demand - Limited - None - None
+gwa - 2000 - No Demand - Limited - None - None
+bssa - 2000 - No Demand - Limited - None - None
+bsm - 2000 - No Demand - Limited - None - None
+ghm - 2000 - No Demand - Limited - None - None
+ghr2 - 2000 - No Demand - Limited - None - None
+sma - 2000 - No demand - Limited - None - None
+sme - 2000 - No Demand - Limited - None - None
+kop - 2000 - No Demand - Limited - None - None
+kol - 2000 - No Demand - Limited - None - None
+mt - 500 - No Demand - Limited - None - None
+ms - 500 - No Demand - Limited - None - None
+gws - 500 - No Demand - Limited - None - None
+gwd - 500 - No demand - Limited - None - None
+bsc - 500 - No Demand - Limited - None - None
+bsp - 500 - No Demand - Limited - None - None
+gha - 500 - No Demand - Limited - None - None
+ghl - 500 - No Demand - Limited - None - None
+smi - 500 - No Demand - Limited - None - None
+sms - 500 - No Demand - Limited - None - None
+smc - 500 - No Demand - Limited - None - None
+kos - 500 - No Demand - Limited - None - None
+koc - 500 - No Demand - Limited - None - None
+mc - 200 - No Demand - Limited - None - None
+mcs - 200 - No Demand - Limited - None - None
+gwp - 200 - No Demand - Limited - None - None
+gwc - 200 - No Demand - Limited - None - None
+bss2 - 200 - No Demand - Limited - None - None
+bsp2 - 200 - No Demand - Limited - None - None
+ghco - 200 - No Demand - Limited - None - None
+ghh - 200 - No Demand - Limited - None - None
+smb - 200 - No Demand - Limited - None - None
+smrm - 200 - No Demand - Limited - None - None
+kos2 - 200 - No Demand - Limited - None - None
+kot - 200 - No Demand - Limited - None - None
+mbi - 75 - No Demand - Limited - None - None
+mlz - 75 - No Demand - Limited - None - None
+mms - 75 - No Demand - Limited - None - None
+gwt - 75 - No Demand - Limited - None - None
+gwz - 75 - No Demand - Limited - None - None
+gwsb - 75 - No Demand - Limited - None - None
+bscp - 75 - No Demand - Limited - None - None
+bssf - 75 - No Demand - Limited - None - None
+bsw - 75 - No Demand - Limited - None - None
+ghgl - 75 - No Demand - Limited - None - None
+ghba - 75 - No Demand - Limited - None - None
+ghb2 - 75 - No Demand - Limited - None - None
+smbl - 75 - No Demand - Limited - None - None
+smcf - 75 - No Demand - Limited - None - None
+kop2 - 75 - No Demand - Limited - None - None
+kow - 75 - No Demand - Limited - None - None
+kor2 - 75 - No Demand - Limited - None - None
+ssv - 75 - No Demand - Available - None - None
+ssb - 75 - No Demand - Available - None - None
+sso - 75 - No Demand - Available - None - None
+sst - 200 - No Demand - Available - None - None
+ssm - 200 - No Demand - Available - None - None
+sso2 - 500 - No Demand - Available - None - None
+ssg - 500 - No Demand - Available - None - None
+ssp - 2500 - No demand - Available - None - None
+ssa - 2500 - No demand - Available - None - None
+ssg2 - 70000 - Low - Available - Scarce - Fluctuating
+ssr - 2500000 - Above Average (c) - Available - None - None
+prt - 590000 - Below Average - Limited - None - None
+snt - 575000 - Below Average - Limited - Scarce - None
+hc - 500000 - Medium - Limited - None - None
+gac - 260000 - Above Average - Limited - None - None
+rrl - 90000 - Very Low - Limited - None - None
+rt - 90000 - Low (c) - Limited - None - None
+ts - 30000 - Extremely Low (c) - Limited - None - None
+rn - 35000 - Extremely Low (c) - Limited - None - None
+fe - 25000 - Very Low (c) - Limited - None - None
+cf - 12500 - Extremely Low (c) - Limited - None - None
+lhl - 2500 - Extremely Low (c) - Limited - None - None
+shl - 2500 - Extremely Low (c) - Limited - None - None
+np - 2500 - Extremely Low (c) - Limited - None - None
+bws - 2500 - Extremely Low (c) - Limited - None - None
+cc - 9000 - Extremely Low (c) - Limited - None - None
+ss - 8000 - Extremely Low (c) - Limited - None - None
+sg - 8000 - Extremely Low (c) - Limited - None - None
+ra - 7500 - Extremely Low (c) - Limited - None - None
+la - 7500 - Extremely Low (c) - Limited - None - None
+skg - 2500 - Extremely Low (c) - Limited - None - None
+cg - 2500 - Extremely Low (c) - Limited - None - None
+bg - 2500 - Extremely Low (c) - Limited - None - None
+hh2 - 2500 - Extremely Low (c) - Limited - None - None
+sn - 7000 - Extremely Low (c) - Limited - None - None
+ct - 7000 - Extremely Low (c) - Limited - None - None
+nu - 6000 - Extremely Low (c) - Limited - None - None
+sr - 6000 - Extremely Low (c) - Limited - None - None
+rrr - 6000 - Extremely Low (c) - Limited - None - None
+spt - 6000 - Extremely Low (c) - Limited - None - None
+cll - 6000 - Extremely Low (c) - Limited - None - None
+cls - 6000 - Extremely Low (c) - Limited - None - None
+gt - 5000 - No Demand - Limited - None - None
+gm - 3500 - Extremely Low (c) - Limited - None - None
+gt2 - 3500 - Extremely Low (c) - Limited - None - None
+cc2 - 3500 - Extremely Low (c) - Limited - None - None
+ct2 - 3500 - Extremely Low (c) - Limited - None - None
+tb - 2500 - No Demand - Limited - None - None
+lg - 2000 - No Demand - Limited - None - None
+as2 - 1000 - No Demand - Limited - None - None
+nes - 1000 - No Demand - Limited - None - None
+gss2 - 500 - No Demand - Limited - None - None
+ldp - 500 - No Demand - Limited - None - None
+lbe - 500 - No Demand - Limited - None - None
+rbe - 500 - No Demand - Limited - None - None
+kt - 250 - No Demand - Limited - None - None
+sam - 250 - No Demand - Limited - None - None
+ji - 125 - No Demand - Limited - None - None
+ut - 125 - No Demand - Limited - None - None
+tv - 125 - No Demand - Limited - None - None
+ip - 125 - No Demand - Limited - None - None
+bvm - 125 - No Demand - Limited - None - None
+pvm - 125 - No Demand - Limited - None - None
+wm - 125 - No Demand - Limited - None - None
+ws - 75 - No Demand - Limited - None - None
+rf - 75 - No Demand - Limited - None - None
+wf - 75 - No Demand - Limited - None - None
+bf - 75 - No Demand - Limited - None - None
+lbt - 75 - No Demand - Limited - None - None
+lpbt - 75 - No Demand - Limited - None - None
+ppt - 75 - No Demand - Limited - None - None
+ha - 75 - No Demand - Limited - None - None
+ro - 75 - No Demand - Limited - None - None
+wo - 75 - No Demand - Limited - None - None
+bo - 75 - No Demand - Limited - None - None
+be - 75 - No Demand - Limited - None - None
+bus - 75 - No Demand - Limited - None - None
+rus - 75 - No Demand - Limited - None - None
+ftt - 50 - No Demand - Limited - None - None
+rkt - 50 - No Demand - Limited - None - None
+wkt - 50 - No Demand - Limited - None - None
+bkt - 50 - No Demand - Limited - None - None
+flw - 50 - No Demand - Limited - None - None
+flb - 50 - No Demand - Limited - None - None
+aw - 50 - No Demand - Limited - None - None
+ao - 50 - No Demand - Limited - None - None
+sl - 50 - No Demand - Limited - None - None
+bsf - 50 - No Demand - Limited - None - None
+bsf2 - 50 - No Demand - Limited - None - None
+lpf - 50 - No Demand - Limited - None - None
+lukf - 50 - No Demand - Limited - None - None
+lnf - 50 - No Demand - Limited - None - None
+lusf - 50 - No Demand - Limited - None - None
+rsf - 50 - No Demand - Limited - None - None
+gsf - 50 - No Demand - Limited - None - None
+bsf3 - 50 - No Demand - Limited - None - None
+psf - 50 - No Demand - Limited - None - None
+pisf - 50 - No Demand - Limited - None - None
+gsf2 - 50 - No Demand - Limited - None - None
+pbtp - 50 - No Demand - Limited - None - None
+pp - 50 - No Demand - Limited - None - None
+ptp - 50 - No Demand - Limited - None - None
+pbt - 50 - No Demand - Limited - None - None
+wlp - 50 - No Demand - Limited - None - None
+lfl - 50 - No Demand - Limited - None - None
+bwt - 50 - No Demand - Limited - None - None
+cp - 25 - No Demand - Limited - None - None
+fss - 25 - No Demand - Limited - None - None
+kd - 25 - No Demand - Limited - None - None
+egt - 25 - No Demand - Limited - None - None
+wss - 25 - No Demand - Limited - None - None
+sfl - 25 - No Demand - Limited - None - None
+sc - 25 - No Demand - Limited - None - None
+scb - 25 - No Demand - Limited - None - None
+gt3 - 25 - No Demand - Limited - None - None
+slw - 25 - No Demand - Limited - None - None
+slb - 25 - No Demand - Limited - None - None
+jls - 25 - No Demand - Limited - None - None
+rsb - 25 - No Demand - Limited - None - None
+bsb - 25 - No Demand - Limited - None - None
+wsb - 25 - No Demand - Limited - None - None
+dbsg - 25 - No Demand - Limited - None - None
+tc - 25 - No Demand - Limited - None - None
+dbbs - 25 - No Demand - Limited - None - None
+dbws - 25 - No Demand - Limited - None - None
+dbrs - 25 - No Demand - Limited - None - None
+bc - 10 - No Demand - Limited - None - None
+ss2 - 10 - No Demand - Limited - None - None
+cst - 10 - No Demand - Limited - None - None
+bdc - 10 - No Demand - Limited - None - None
+rdc - 10 - No Demand - Limited - None - None
+pls - 10 - No Demand - Limited - None - None
+osb - 10 - No Demand - Limited - None - None
+pp2 - 10 - No Demand - Limited - None - None
+bbs - 10 - No Demand - Limited - None - None
+rbs - 10 - No Demand - Limited - None - None
+wbs - 10 - No Demand - Limited - None - None
+gbs2 - 10 - No Demand - Limited - None - None
+pf - 10 - No Demand - Limited - None - None
+of - 10 - No Demand - Limited - None - None
+fl - 10 - No Demand - Limited - None - None
+box - 10 - No Demand - Limited - None - None
+vh - Value pending - No Demand - Limited - None - None
+tya - Value pending - No Demand - Limited - None - None
+ev - 1225000 - Extremely Low (c) - Limited - Legendary - Stable
+cov - 950000 - Extremely Low (c) - Limited - None - None
+er - 210000 - Extremely Low (c) - Limited - None - None
+ez - 150000 - Extremely Low (c) - Limited - None - None
+web - 110000 - Extremely Low (c) - Limited - None - None
+rj - 80000 - Extremely Low (c) - Limited - None - None
+v24 - 30000 - Extremely Low (c) - Limited - None - None
+cic - 25000 - Extremely Low (c) - Limited - None - None
+ck - 22500 - Extremely Low (c) - Limited - None - None
+sf - 15000 - Extremely Low (c) - Limited - None - None
+rtc - 15000 - No Demand - Limited - None - None
+rd2 - 10000 - No Demand - Limited - None - None
+np2 - 7500 - No Demand - Limited - None - None
+c22 - 6000 - No Demand - Limited - None - None
+fl2 - 5000 - No Demand - Limited - None - None
+ast - 5000 - No Demand - Limited - None - None
+ggc - 4000 - No demand - Limited - None - None
+mag - 4000 - No Demand - Limited - None - None
+war - 4000 - No Demand - Limited - None - None
+rad - 4000 - No Demand - Limited - None - None
+ee23 - 2500 - No Demand - Limited - None - None
+rt2 - 2500 - No Demand - Limited - None - None
+csw - 2500 - No Demand - Limited - None - None
+ms2 - 2000 - No Demand - Limited - None - None
+bcw - 1000 - No Demand - Limited - None - None
+pp3 - 1000 - No Demand - Limited - None - None
+er2 - 500 - No Demand - Limited - None - None
+ssk - 500 - No Demand - Limited - None - None
+spr - 500 - No Demand - Limited - None - None
+che - 500 - No Demand - Limited - None - None
+gro - 500 - No Demand - Limited - None - None
+psw - 500 - No Demand - Limited - None - None
+rmx - 200 - No Demand - Limited - None - None
+bmx - 200 - No Demand - Limited - None - None
+rg - 175 - No Demand - Limited - None - None
+bcm - 125 - No Demand - Limited - None - None
+blcm - 125 - No Demand - Limited - None - None
+pcm - 125 - No Demand - Limited - None - None
+scm - 125 - No Demand - Limited - None - None
+gir - 75 - No Demand - Limited - None - None
+fp - 75 - No Demand - Limited - None - None
+tig - 50 - No Demand - Limited - None - None
+zeb - 50 - No Demand - Limited - None - None
+cp2 - 50 - No Demand - Limited - None - None
+rhx - 25 - No Demand - Limited - None - None
+ghx - 25 - No Demand - Limited - None - None
+blhx - 25 - No Demand - Limited - None - None
+shx - 25 - No Demand - Limited - None - None
+red - 5 - No Demand - Limited - None - None
+ora - 5 - No Demand - Limited - None - None
+yel - 5 - No Demand - Limited - None - None
+gre - 5 - No Demand - Limited - None - None
+cya - 5 - No Demand - Limited - None - None
+pin - 5 - No Demand - Limited - None - None
+bla - 5 - No Demand - Limited - None - None
+v25 - Value pending - Value Pending - Limited - None - None
