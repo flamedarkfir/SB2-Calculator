@@ -4,445 +4,222 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SharkBite 2 Calculator</title>
-
-<link rel="preload" as="image" href="images/logo.webp">
-
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-min-height:100vh;
-background:#0a0e27;
-display:flex;
-align-items:center;
-justify-content:center;
-font-family:system-ui,-apple-system,Segoe UI,sans-serif;
-color:#e6f6ff;
-overflow:hidden
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    min-height:100vh;
+    background: linear-gradient(135deg, #0a0e27, #1a1f4d);
+    background-size: 400% 400%;
+    animation: gradient 25s ease infinite;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:system-ui, -apple-system, sans-serif;
+    color:#e6f6ff;
+    overflow:hidden;
 }
-.overlay{
-position:fixed;
-inset:0;
-background:rgba(8,12,28,.96);
-display:flex;
-align-items:center;
-justify-content:center;
-z-index:9999
+@keyframes gradient { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+
+.particles { position:fixed; inset:0; pointer-events:none; z-index:1; }
+.box { position:relative; z-index:2; text-align:center; width:92%; max-width:580px; }
+
+.logo { 
+    width:88px; 
+    filter:drop-shadow(0 10px 30px rgba(59,130,246,.5)); 
+    animation: float 5s ease-in-out infinite;
 }
-.box{
-display:flex;
-flex-direction:column;
-align-items:center;
-gap:18px;
-padding:28px;
-max-width:1000px;
-width:100%
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+
+.title {
+    font-size:clamp(1.85rem, 6vw, 3rem);
+    font-weight:700;
+    color:#3b82f6;
+    margin:12px 0 4px;
+    letter-spacing:-0.02em;
+    animation: glow 4s ease-in-out infinite;
 }
-.logo{
-width:120px;
-max-width:30vw;
-filter:drop-shadow(0 10px 40px rgba(59,130,246,.25))
+@keyframes glow { 0%,100%{text-shadow:0 0 15px #3b82f6} 50%{text-shadow:0 0 30px #60a5fa} }
+
+.subtitle {
+    font-size:clamp(0.95rem, 3.2vw, 1.05rem);
+    color:#64ffd9;
+    letter-spacing:4px;
+    margin-bottom:32px;
+    opacity:0.9;
 }
-.title{
-font-size:clamp(2rem,6vw,4rem);
-font-weight:900;
-letter-spacing:.04em;
-color:#3b82f6;
-text-align:center
+
+.timer {
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:12px;
+    max-width:500px;
+    margin:0 auto;
 }
-.subtitle{
-font-size:1rem;
-color:#64ffd9;
-letter-spacing:.3em
+.time {
+    background:rgba(15,23,50,0.6);
+    border:1px solid rgba(59,130,246,0.25);
+    padding:14px 6px;
+    border-radius:12px;
+    transition: all 0.4s cubic-bezier(0.4,0,0.2,1);
 }
-.timer{
-display:grid;
-grid-template-columns:repeat(4,minmax(90px,1fr));
-gap:16px;
-margin-top:10px;
-width:100%;
-justify-items:center
+.time:hover { transform:scale(1.06); box-shadow:0 0 30px rgba(59,130,246,.4); }
+.num {
+    font-size:clamp(1.8rem, 5.8vw, 2.5rem);
+    font-weight:700;
+    color:#64ffd9;
+    transition:all .4s ease;
+    animation: numberPop 0.6s ease;
 }
-.time{
-background:linear-gradient(180deg,rgba(59,130,246,.08),rgba(6,182,212,.03));
-padding:18px;
-border-radius:14px;
-width:100%;
-max-width:140px;
-text-align:center;
-box-shadow:0 12px 40px rgba(3,8,23,.6)
+@keyframes numberPop { from { transform:scale(0.7); } to { transform:scale(1); } }
+.label {
+    font-size:0.72rem;
+    letter-spacing:2px;
+    color:#60a5fa;
+    margin-top:5px;
+    font-weight:500;
 }
-.num{
-font-size:2rem;
-font-weight:800;
-color:#64ffd9
+
+.btn {
+    margin-top:30px;
+    padding:11px 32px;
+    border-radius:50px;
+    border:1px solid rgba(59,130,246,0.5);
+    background:transparent;
+    color:#e6f6ff;
+    font-weight:600;
+    cursor:pointer;
+    transition:all 0.3s ease;
+    animation: pulse 3s infinite;
 }
-.label{
-font-size:.75rem;
-letter-spacing:.12em;
-color:#3b82f6
+@keyframes pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.05)} }
+.btn:hover { background:rgba(59,130,246,0.2); }
+
+.credits-modal {
+    display:none; position:fixed; inset:0; background:rgba(8,12,28,0.97);
+    z-index:100; align-items:center; justify-content:center;
 }
-.controls{
-display:flex;
-gap:12px;
-margin-top:10px
+.credits-content {
+    background:#0f172a; width:90%; max-width:460px; border-radius:16px;
+    border:1px solid rgba(59,130,246,0.3); overflow:hidden;
 }
-.btn{
-padding:10px 16px;
-border-radius:10px;
-border:1px solid rgba(59,130,246,.2);
-background:transparent;
-color:#e6f6ff;
-font-weight:700;
-cursor:pointer;
-transition:all .3s ease
+.credits-header { padding:20px; text-align:center; border-bottom:1px solid rgba(59,130,246,0.2); }
+.credits-title { color:#60a5fa; font-size:1.35rem; font-weight:700; }
+.credits-body { padding:20px; max-height:65vh; overflow-y:auto; }
+.credits-user {
+    display:flex; align-items:center; gap:12px; padding:11px; 
+    background:#1e2937; border-radius:10px; margin-bottom:8px;
 }
-.btn:hover{
-background:rgba(59,130,246,.2);
-border-color:rgba(59,130,246,.4);
-transform:translateY(-2px)
-}
-.credits-modal{
-display:none;
-position:fixed;
-inset:0;
-background:rgba(0,0,0,.85);
-z-index:10001;
-align-items:center;
-justify-content:center;
-animation:fadeIn .3s ease-out
-}
-.credits-content{
-background:#151932;
-border-radius:16px;
-width:95%;
-max-width:600px;
-max-height:70vh;
-display:flex;
-flex-direction:column;
-border:1px solid rgba(59,130,246,.2);
-box-shadow:0 4px 30px rgba(0,0,0,.3)
-}
-.credits-header{
-padding:24px;
-border-bottom:1px solid rgba(148,163,184,.1)
-}
-.credits-title{
-font-size:20px;
-font-weight:700;
-margin-bottom:16px;
-color:#06b6d4;
-text-align:center
-}
-.credits-body{
-padding:24px;
-overflow-y:auto;
-flex:1
-}
-.credits-body::-webkit-scrollbar{
-width:6px
-}
-.credits-body::-webkit-scrollbar-track{
-background:rgba(148,163,184,.1);
-border-radius:3px
-}
-.credits-body::-webkit-scrollbar-thumb{
-background:#3b82f6;
-border-radius:3px
-}
-.credits-section{
-margin-bottom:20px
-}
-.credits-section-title{
-font-size:16px;
-font-weight:700;
-color:#06b6d4;
-margin-bottom:12px;
-text-transform:uppercase;
-letter-spacing:.5px
-}
-.credits-user{
-display:flex;
-align-items:center;
-gap:12px;
-padding:12px;
-background:#1a1f3a;
-border-radius:8px;
-margin-bottom:10px;
-border:1px solid rgba(59,130,246,.1);
-transition:transform .3s ease,border-color .3s ease;
-text-decoration:none;
-color:inherit
-}
-.credits-user:hover{
-transform:translateY(-2px);
-border-color:rgba(59,130,246,.3)
-}
-.credits-avatar{
-width:48px;
-height:48px;
-border-radius:50%;
-object-fit:cover;
-border:2px solid #3b82f6
-}
-.credits-info{
-flex:1
-}
-.credits-username{
-font-size:14px;
-font-weight:600;
-color:#f1f5f9;
-margin-bottom:2px
-}
-.credits-role{
-font-size:12px;
-color:#94a3b8
-}
-.credits-footer{
-padding:16px 24px;
-border-top:1px solid rgba(148,163,184,.1);
-text-align:center
-}
-.close-btn{
-background:#1a1f3a;
-border:1px solid rgba(59,130,246,.4);
-color:#f1f5f9;
-padding:10px 20px;
-border-radius:8px;
-cursor:pointer;
-font-weight:600;
-font-size:14px;
-transition:background .3s ease,border-color .3s ease,transform .3s ease
-}
-.close-btn:hover{
-background:rgba(59,130,246,.2);
-border-color:#3b82f6;
-transform:translateY(-2px)
-}
-@keyframes fadeIn{
-from{opacity:0}
-to{opacity:1}
-}
-@media(max-width:720px){
-.timer{grid-template-columns:repeat(2,1fr)}
-.credits-content{width:90%;max-width:90%;max-height:70vh}
-.credits-header,.credits-body,.credits-footer{padding:16px}
-.credits-user{padding:10px}
-.credits-avatar{width:40px;height:40px}
-.credits-username{font-size:13px}
-.credits-role{font-size:11px}
-}
+.credits-avatar { width:42px; height:42px; border-radius:50%; object-fit:cover; border:2px solid #3b82f6; }
+
+@media (max-width: 600px) { .timer { grid-template-columns:repeat(2,1fr); gap:10px; } }
 </style>
 </head>
-
 <body>
 
-<div class="overlay" id="overlay">
-  <div class="box">
-    <img src="images/logo.webp" alt="SB2 Logo" class="logo" loading="eager">
+<canvas class="particles" id="particles"></canvas>
+
+<div class="box">
+    <img src="images/logo.webp" alt="SB2 Logo" class="logo">
     <div class="title">SharkBite 2 Calculator</div>
-    <div class="subtitle">Coming soon</div>
-
-    <div class="timer">
-      <div class="time"><div class="num">?</div><div class="label">DAYS</div></div>
-      <div class="time"><div class="num">?</div><div class="label">HOURS</div></div>
-      <div class="time"><div class="num">?</div><div class="label">MINUTES</div></div>
-      <div class="time"><div class="num">?</div><div class="label">SECONDS</div></div>
+    <div class="subtitle">COMING SOON</div>
+    
+    <div class="timer" id="timer">
+        <div class="time"><div class="num" id="days">00</div><div class="label">DAYS</div></div>
+        <div class="time"><div class="num" id="hours">00</div><div class="label">HOURS</div></div>
+        <div class="time"><div class="num" id="minutes">00</div><div class="label">MINUTES</div></div>
+        <div class="time"><div class="num" id="seconds">00</div><div class="label">SECONDS</div></div>
     </div>
-
-    <div class="controls">
-      <button class="btn" id="openCredits">Credits</button>
-    </div>
-  </div>
+    
+    <button class="btn" id="openCredits">CREDITS</button>
 </div>
 
 <div class="credits-modal" id="creditsModal">
-  <div class="credits-content">
-    <div class="credits-header">
-      <div class="credits-title">Credits</div>
+    <div class="credits-content">
+        <div class="credits-header"><div class="credits-title">CREDITS</div></div>
+        <div class="credits-body" id="creditsBody"></div>
     </div>
-    <div class="credits-body" id="creditsBody">
-      <div class="credits-section">
-        <div class="credits-section-title">Developer</div>
-        <div id="developersList"></div>
-      </div>
-      <div class="credits-section">
-        <div class="credits-section-title">Staff Members</div>
-        <div id="staffMembersList"></div>
-      </div>
-      <div class="credits-section">
-        <div class="credits-section-title">Value Team</div>
-        <div id="valueTeamList"></div>
-      </div>
-      <div class="credits-section">
-        <div class="credits-section-title">Values Calculator</div>
-        <div id="valuesCalculatorList"></div>
-      </div>
-      <div class="credits-section">
-        <div class="credits-section-title">Contributors</div>
-        <div id="contributorsList"></div>
-      </div>
-      <div class="credits-section">
-        <div class="credits-section-title">QA Testers</div>
-        <div id="qaTestersList"></div>
-      </div>
-    </div>
-    <div class="credits-footer">
-      <button class="close-btn" id="creditsCloseBtn">Close</button>
-    </div>
-  </div>
 </div>
 
 <script>
-const ROBLOX_USERS_STATIC = {
-  '2213195935': { username: 'Bendy', avatar: 'images/nooberto1902.webp', link: true },
-  '130652616': { username: 'Vova_', avatar: 'images/vova.webp', link: true },
-  '882402465': { username: 'JesusGames', avatar: 'images/jesusGamesxD0625.webp', link: true },
-  '4057539086': { username: 'Frostbyte', avatar: 'images/frostbyte.webp', link: true },
-  '1244873135': { username: 'BigBelugaW', avatar: 'images/BigBeluga.webp', link: true },
-  '': { username: 'Lord nooby', avatar: 'images/bumi.webp', link: false },
-  '1296852056': { username: 'Meow', avatar: 'images/meow.webp', link: true },
-  '3727388679': { username: 'Wintey', avatar: 'images/wintey.webp', link: true },
-};
-
-const ROBLOX_USERS = {
-  developers: ['2213195935'],
-  staffMembers: ['130652616', '1296852056', '1244873135'],
-  valueTeam: ['', '4057539086'],
-  valuesCalculator: ['1296852056'],
-  contributors: [''],
-  qaTesters: ['882402465', '3727388679', '']
-};
-
-function fetchRobloxUser(userId) {
-  return ROBLOX_USERS_STATIC[userId] || {
-    username: userId,
-    avatar: 'images/logo.webp',
-    link: false
-  };
+// Particles
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+let particles = [];
+class Particle {
+    constructor() {
+        this.x = Math.random()*canvas.width;
+        this.y = Math.random()*canvas.height;
+        this.size = Math.random()*2 + 0.5;
+        this.speedX = Math.random()*0.6 - 0.3;
+        this.speedY = Math.random()*0.6 - 0.3;
+    }
+    update() { this.x += this.speedX; this.y += this.speedY; }
+    draw() {
+        ctx.fillStyle = 'rgba(96,165,250,0.7)';
+        ctx.beginPath(); ctx.arc(this.x,this.y,this.size,0,Math.PI*2); ctx.fill();
+    }
 }
+for(let i=0;i<90;i++) particles.push(new Particle());
+function animate() {
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    particles.forEach(p=>{ p.update(); p.draw(); });
+    requestAnimationFrame(animate);
+}
+animate();
+window.addEventListener('resize',()=>{ canvas.width=window.innerWidth; canvas.height=window.innerHeight; });
+
+// Timer
+const releaseDate = new Date('2026-04-22T00:00:00').getTime();
+function updateTimer() {
+    const distance = releaseDate - Date.now();
+    if(distance<0) return document.querySelectorAll('.num').forEach(n=>n.textContent='00');
+    document.getElementById('days').textContent = String(Math.floor(distance/(86400000))).padStart(2,'0');
+    document.getElementById('hours').textContent = String(Math.floor((distance%86400000)/3600000)).padStart(2,'0');
+    document.getElementById('minutes').textContent = String(Math.floor((distance%3600000)/60000)).padStart(2,'0');
+    document.getElementById('seconds').textContent = String(Math.floor((distance%60000)/1000)).padStart(2,'0');
+}
+setInterval(updateTimer,1000);
+updateTimer();
+
+// Full Credits
+const STATIC = {
+  '2213195935':{u:'ベンジ',a:'images/nooberto1902.webp'},
+  '130652616':{u:'Vova_',a:'images/vova.webp'},
+  '882402465':{u:'JesusGames',a:'images/jesusGamesxD0625.webp'},
+  '4057539086':{u:'Frostbyte',a:'images/frostbyte.webp'},
+  '1244873135':{u:'BigBelugaW',a:'images/BigBeluga.webp'},
+  '1296852056':{u:'Meow',a:'images/meow.webp'},
+  '3727388679':{u:'Wintey',a:'images/wintey.webp'}
+};
+const GROUPS = {
+  developers: ['2213195935'],
+  staffMembers: ['130652616','1296852056','1244873135'],
+  valueTeam: ['4057539086'],
+  valuesCalculator: ['1296852056'],
+  qaTesters: ['882402465','3727388679']
+};
 
 function loadCredits() {
-  const developersContainer = document.getElementById('developersList');
-  const staffMembersContainer = document.getElementById('staffMembersList');
-  const valueTeamContainer = document.getElementById('valueTeamList');
-  const valuesCalculatorContainer = document.getElementById('valuesCalculatorList');
-  const contributorsContainer = document.getElementById('contributorsList');
-  const qaTestersContainer = document.getElementById('qaTestersList');
-
-  const developers = ROBLOX_USERS.developers.map(id => fetchRobloxUser(id));
-  const staffMembers = ROBLOX_USERS.staffMembers.map(id => fetchRobloxUser(id));
-  const valueTeam = ROBLOX_USERS.valueTeam.map(id => fetchRobloxUser(id));
-  const valuesCalculator = ROBLOX_USERS.valuesCalculator.map(id => fetchRobloxUser(id));
-  const contributors = ROBLOX_USERS.contributors.map(id => fetchRobloxUser(id));
-  const qaTesters = ROBLOX_USERS.qaTesters.map(id => fetchRobloxUser(id));
-
-  developersContainer.innerHTML = developers.map((user, index) => {
-    const userId = ROBLOX_USERS.developers[index];
-    const content = `
-      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
-      <div class="credits-info">
-        <div class="credits-username">${user.username}</div>
-        <div class="credits-role">Developer</div>
-      </div>
-    `;
-    return user.link
-      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
-      : `<div class="credits-user">${content}</div>`;
-  }).join('');
-
-  staffMembersContainer.innerHTML = staffMembers.map((user, index) => {
-    const userId = ROBLOX_USERS.staffMembers[index];
-    const content = `
-      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
-      <div class="credits-info">
-        <div class="credits-username">${user.username}</div>
-        <div class="credits-role">Staff Member</div>
-      </div>
-    `;
-    return user.link
-      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
-      : `<div class="credits-user">${content}</div>`;
-  }).join('');
-
-  valueTeamContainer.innerHTML = valueTeam.map((user, index) => {
-    const userId = ROBLOX_USERS.valueTeam[index];
-    const content = `
-      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
-      <div class="credits-info">
-        <div class="credits-username">${user.username}</div>
-        <div class="credits-role">Value Team</div>
-      </div>
-    `;
-    return user.link
-      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
-      : `<div class="credits-user">${content}</div>`;
-  }).join('');
-
-  valuesCalculatorContainer.innerHTML = valuesCalculator.map((user, index) => {
-    const userId = ROBLOX_USERS.valuesCalculator[index];
-    const content = `
-      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
-      <div class="credits-info">
-        <div class="credits-username">${user.username}</div>
-        <div class="credits-role">Values Calculator</div>
-      </div>
-    `;
-    return user.link
-      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
-      : `<div class="credits-user">${content}</div>`;
-  }).join('');
-
-  contributorsContainer.innerHTML = contributors.map((user, index) => {
-    const userId = ROBLOX_USERS.contributors[index];
-    const content = `
-      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
-      <div class="credits-info">
-        <div class="credits-username">${user.username}</div>
-        <div class="credits-role">Contributor</div>
-      </div>
-    `;
-    return user.link
-      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
-      : `<div class="credits-user">${content}</div>`;
-  }).join('');
-
-  qaTestersContainer.innerHTML = qaTesters.map((user, index) => {
-    const userId = ROBLOX_USERS.qaTesters[index];
-    const content = `
-      <img class="credits-avatar" src="${user.avatar}" alt="${user.username}" loading="lazy" onerror="this.src='images/logo.webp'">
-      <div class="credits-info">
-        <div class="credits-username">${user.username}</div>
-        <div class="credits-role">QA Tester</div>
-      </div>
-    `;
-    return user.link
-      ? `<a href="https://www.roblox.com/users/${userId}/profile" target="_blank" rel="noopener" class="credits-user">${content}</a>`
-      : `<div class="credits-user">${content}</div>`;
-  }).join('');
+    let html = '';
+    Object.keys(GROUPS).forEach(g => {
+        html += `<h3 style="color:#60a5fa;margin:18px 0 8px;font-size:0.95rem;letter-spacing:1px;">${g.toUpperCase().replace(/([A-Z])/g,' $1')}</h3>`;
+        GROUPS[g].forEach(id => {
+            const u = STATIC[id] || {u:id, a:'images/logo.webp'};
+            html += `<div class="credits-user"><img class="credits-avatar" src="${u.a}" onerror="this.src='images/logo.webp'"><div>${u.u}</div></div>`;
+        });
+    });
+    document.getElementById('creditsBody').innerHTML = html;
 }
 
-document.getElementById("openCredits").onclick = () => {
-  const modal = document.getElementById("creditsModal");
-  modal.style.display = "flex";
-  loadCredits();
+document.getElementById('openCredits').onclick = () => {
+    document.getElementById('creditsModal').style.display = 'flex';
+    loadCredits();
 };
-
-document.getElementById("creditsCloseBtn").onclick = () => {
-  document.getElementById("creditsModal").style.display = "none";
+document.getElementById('creditsModal').onclick = e => {
+    if(e.target.id==='creditsModal') document.getElementById('creditsModal').style.display='none';
 };
-
-document.getElementById("creditsModal").addEventListener('click', (e) => {
-  if (e.target.id === 'creditsModal') {
-    document.getElementById("creditsModal").style.display = "none";
-  }
-});
 </script>
-
-<script>
-if("serviceWorker"in navigator){
-navigator.serviceWorker.register("sw.js")
-}
-</script>
-
 </body>
 </html>
