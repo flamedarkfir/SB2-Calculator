@@ -1,0 +1,615 @@
+(function(){
+  const demandRanks = {
+    'extremely high': 300, 'very high': 200, 'high': 125, 'above average': 75, 'medium': 50,
+    'below average': 20, 'low': 10, 'very low': 5, 'extremely low': 3, 'no demand': 0
+  };
+  const rarityRanks = {
+    'mythic': 300, 'legendary': 250, 'epic': 175, 'scarce': 120, 'rare': 80, 'moderate': 45,
+    'uncommon': 25, 'common': 10, 'abundant': 5
+  };
+  const stabilityRanks = {
+    'hyped': 100, 'overpaid for': 50, 'doing well': 25, 'stable': 0, 'fluctuating': -20,
+    'underpaid for': -40, 'declining': -75
+  };
+
+  const translations = {
+    en: {
+      mainTitle: 'SHARKBITE 2', mainSubtitle: 'TRADE CALCULATOR',
+      yourOfferTitle: 'YOUR OFFER', theirOfferTitle: 'THEIR OFFER',
+      summaryYourLabel: 'Your Total', summaryTheirLabel: 'Their Total',
+      modalTitle: 'Select Item', searchPlaceholder: 'Search items...',
+      allCategories: 'All Categories', totalItems: 'Total Items:', value: 'Value:',
+      noItems: 'No items added yet', valueAnalysis: 'VALUE ANALYSIS',
+      demandAnalysis: 'MARKET ANALYSIS', youGain: 'You Gain', youLose: 'You Lose',
+      breakEven: 'Break Even', betterDemand: 'Better market value', worseDemand: 'Worse market value',
+      equalDemand: 'Equal Market', addItems: 'Add items to analyze the trade',
+      clearBtn: 'Clear All', closeBtn: 'Close', hideChangelog: 'Do Not Show Again',
+      sortPriceHigh: 'Price: High to Low', sortPriceLow: 'Price: Low to High',
+      sortDemand: 'Demand: High to Low', sortName: 'Name: A-Z', noItemsFound: 'No items found',
+      changelogTitle: 'Changelog', langPromptTitle: 'Select Language',
+      detailCategoryHeader: 'Category:', detailDemandHeader: 'Demand:', detailAvailabilityHeader: 'Availability:',
+      detailNotesHeader: 'Notes:', detailPriceHeader: 'Price:', detailRarityHeader: 'Supply:', detailStabilityHeader: 'Stability:',
+      creditsBtn: 'Credits', creditsTitle: 'Credits',
+      confirmTitle: 'Are you sure?', confirmMessage: 'The changelog will no longer be displayed when you visit this site.',
+      notAvailable: 'Not available', valuePending: 'Value pending', valuePendingCategory: 'Value Pending Items'
+    },
+    es: {
+      mainTitle: 'SHARKBITE 2', mainSubtitle: 'CALCULADORA DE TRADEOS',
+      yourOfferTitle: 'TU OFERTA', theirOfferTitle: 'SU OFERTA',
+      summaryYourLabel: 'Tu Total', summaryTheirLabel: 'Su Total',
+      modalTitle: 'Seleccionar Ítem', searchPlaceholder: 'Buscar ítems...',
+      allCategories: 'Todas las Categorías', totalItems: 'Ítems Totales:', value: 'Valor:',
+      noItems: 'No se han añadido ítems', valueAnalysis: 'ANÁLISIS DE VALOR',
+      demandAnalysis: 'ANÁLISIS DE MERCADO', youGain: 'Tú Ganas', youLose: 'Tú Pierdes',
+      breakEven: 'Equilibrado', betterDemand: 'Mejor valor de mercado', worseDemand: 'Peor valor de mercado',
+      equalDemand: 'Mercado Equilibrado', addItems: 'Añade ítems para analizar el tradeo',
+      clearBtn: 'Limpiar Todo', closeBtn: 'Cerrar', hideChangelog: 'No Volver a Mostrar',
+      sortPriceHigh: 'Precio: Mayor a Menor', sortPriceLow: 'Precio: Menor a Mayor',
+      sortDemand: 'Demanda: Alta a Baja', sortName: 'Nombre: A-Z', noItemsFound: 'No se encontraron ítems',
+      changelogTitle: 'Registro de Cambios', langPromptTitle: 'Seleccionar Idioma',
+      detailCategoryHeader: 'Categoría:', detailDemandHeader: 'Demanda:', detailAvailabilityHeader: 'Disponibilidad:',
+      detailNotesHeader: 'Notas:', detailPriceHeader: 'Precio:', detailRarityHeader: 'Rareza:', detailStabilityHeader: 'Estabilidad:',
+      creditsBtn: 'Créditos', creditsTitle: 'Créditos',
+      confirmTitle: '¿Estás seguro?', confirmMessage: 'El registro de cambios no se mostrará más cuando visites este sitio.',
+      notAvailable: 'No disponible', valuePending: 'Valor pendiente', valuePendingCategory: 'Valor Pendiente'
+    }
+  };
+
+  const state = {
+    catalog: [],
+    catalogMap: new Map(),
+    filteredCatalog: [],
+    yourOffer: new Map(),
+    theirOffer: new Map(),
+    categories: new Set(),
+    currentLang: 'en',
+    currentTarget: null,
+    lastCategoryFilter: '',
+    lastSortOption: 'price-high',
+    changelogData: null
+  };
+
+  const numberFormatCache = new Map();
+
+  function esCollector(item) { return item.isCollector === true; }
+
+  function formatNumber(num) {
+    if (numberFormatCache.has(num)) return numberFormatCache.get(num);
+    let result;
+    if (num >= 1000000) {
+      const value = num / 1000000;
+      result = (value % 1 === 0 ? value.toString() : value.toFixed(3).replace(/\.?0+$/, '')) + 'M';
+    } else if (num >= 1000) {
+      const value = num / 1000;
+      result = (value % 1 === 0 ? value.toString() : value.toFixed(3).replace(/\.?0+$/, '')) + 'K';
+    } else {
+      result = num.toString();
+    }
+    numberFormatCache.set(num, result);
+    return result;
+  }
+
+  function formatNumberWithCommas(num) { return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
+
+  function normalizeString(str) {
+    const accents = {'á':'a','é':'e','í':'i','ó':'o','ú':'u','à':'a','è':'e','ì':'i','ò':'o','ù':'u','ä':'a','ë':'e','ï':'i','ö':'o','ü':'u','ñ':'n','ç':'c'};
+    return str.toLowerCase().replace(/[áéíóúàèìòùäëïöüñç]/g, c => accents[c] || c);
+  }
+
+  function calculateRelevanceScore(item, searchTerm) {
+    if (!searchTerm) return 0;
+    const nName = normalizeString(item.name), nDemand = normalizeString(item.demand), nNotes = normalizeString(item.notes), nCategory = normalizeString(item.category);
+    let score = 0;
+    if (nName === searchTerm) score += 1000;
+    if (nName.startsWith(searchTerm)) score += 500;
+    if (nName.includes(searchTerm)) score += 100;
+    const searchWords = searchTerm.split(/\s+/), nameWords = nName.split(/\s+/);
+    searchWords.forEach(sw => nameWords.forEach((nw, i) => {
+      if (nw === sw) score += 50;
+      else if (nw.startsWith(sw)) score += 30;
+      else if (nw.includes(sw)) score += 15;
+      if (i === 0 && nw.startsWith(sw)) score += 20;
+    }));
+    if (nDemand.includes(searchTerm)) score += 10;
+    if (nNotes.includes(searchTerm)) score += 10;
+    if (nCategory.includes(searchTerm)) score += 5;
+    return score;
+  }
+
+  function updateLanguage() {
+    const t = translations[state.currentLang];
+    document.getElementById('mainTitle').textContent = t.mainTitle;
+    document.getElementById('mainSubtitle').textContent = t.mainSubtitle;
+    document.getElementById('yourOfferTitle').textContent = t.yourOfferTitle;
+    document.getElementById('theirOfferTitle').textContent = t.theirOfferTitle;
+    document.getElementById('summaryYourLabel').textContent = t.summaryYourLabel;
+    document.getElementById('summaryTheirLabel').textContent = t.summaryTheirLabel;
+    document.getElementById('modalTitle').textContent = t.modalTitle;
+    document.getElementById('searchInput').placeholder = t.searchPlaceholder;
+    document.getElementById('clearBtn').textContent = t.clearBtn;
+    document.getElementById('closeBtn').textContent = t.closeBtn;
+    document.getElementById('changelogTitle').textContent = t.changelogTitle;
+    document.getElementById('changelogOkBtn').textContent = t.closeBtn;
+    document.getElementById('hideChangelogBtn').textContent = t.hideChangelog;
+    document.getElementById('detailCloseBtn').textContent = t.closeBtn;
+    document.getElementById('detailCategoryHeader').textContent = t.detailCategoryHeader;
+    document.getElementById('detailDemandHeader').textContent = t.detailDemandHeader;
+    document.getElementById('detailRarityHeader').textContent = t.detailRarityHeader;
+    document.getElementById('detailStabilityHeader').textContent = t.detailStabilityHeader;
+    document.getElementById('detailAvailabilityHeader').textContent = t.detailAvailabilityHeader;
+    document.getElementById('detailNotesHeader').textContent = t.detailNotesHeader;
+    document.getElementById('detailPriceHeader').textContent = t.detailPriceHeader;
+    document.getElementById('creditsBtn').textContent = t.creditsBtn;
+    document.getElementById('creditsTitle').textContent = t.creditsTitle;
+    document.getElementById('creditsCloseBtn').textContent = t.closeBtn;
+    document.getElementById('confirmTitle').textContent = t.confirmTitle;
+    document.getElementById('confirmMessage').textContent = t.confirmMessage;
+    const sortSelect = document.getElementById('sortSelect');
+    sortSelect.innerHTML = `
+      <option value="price-high">${t.sortPriceHigh}</option>
+      <option value="price-low">${t.sortPriceLow}</option>
+      <option value="demand">${t.sortDemand}</option>
+      <option value="name">${t.sortName}</option>
+    `;
+    updateCategoryFilter();
+    updateUI();
+    filterAndSortCatalog();
+  }
+
+  function updateCategoryFilter() {
+    const filter = document.getElementById('categoryFilter');
+    const t = translations[state.currentLang];
+    const categories = Array.from(state.categories).sort();
+    filter.innerHTML = `<option value="">${t.allCategories}</option>`;
+    categories.forEach(cat => { if (cat) { const o = document.createElement('option'); o.value = cat; o.textContent = cat; filter.appendChild(o); } });
+    filter.value = '';
+    state.lastCategoryFilter = '';
+  }
+
+  async function loadData() {
+    try {
+      const response = await fetch('json/data.json');
+      const data = await response.json();
+      state.catalog = data.items.map((item, index) => {
+        const lang = state.currentLang;
+        return {
+          id: item.id + '-' + index,
+          name: item.name[lang],
+          price: item.isValuePending ? 0 : item.price,
+          originalPrice: item.isValuePending ? 'Value pending' : item.price.toString(),
+          demand: item.demand[lang],
+          notes: item.notes[lang],
+          image: `images/${item.image}`,
+          category: item.category[lang],
+          availability: item.availability[lang],
+          rarity: item.rarity[lang],
+          stability: item.stability[lang],
+          isValuePending: item.isValuePending,
+          isCollector: item.isCollector,
+          categories: item.isCollector ? [item.category[lang], lang === 'es' ? 'Coleccionista' : 'Collector'] : [item.category[lang]]
+        };
+      });
+      state.catalogMap.clear();
+      state.catalog.forEach(item => state.catalogMap.set(item.id, item));
+      if (data.categories && Array.isArray(data.categories)) {
+        state.categories = new Set(data.categories.map(cat => cat[state.currentLang]));
+      } else {
+        const catSet = new Set();
+        state.catalog.forEach(item => {
+          catSet.add(item.category);
+          if (item.isCollector) catSet.add(state.currentLang === 'es' ? 'Coleccionista' : 'Collector');
+          if (item.isValuePending) catSet.add(translations[state.currentLang].valuePendingCategory);
+        });
+        state.categories = catSet;
+      }
+      state.changelogData = data.changelog;
+      updateCategoryFilter();
+      filterAndSortCatalog();
+      updateUI();
+    } catch (e) {}
+  }
+
+  function loadChangelog() {
+    if (localStorage.getItem('hideChangelog') === 'true') return;
+    if (!state.changelogData) return;
+    const text = state.changelogData.entries[state.currentLang];
+    const processText = (t) => t.split('\n').map(line => {
+      line = line.replace(/:([a-zA-Z0-9_]+):/g, (m, f) => `<img class="emoji" src="images/${f}.webp" alt="${f}" style="vertical-align:middle;">`);
+      line = line.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>');
+      return line;
+    }).join('\n');
+    document.getElementById('changelogBody').innerHTML = `<div class="changelog-text">${processText(text)}</div>`;
+    document.getElementById('changelogModal').style.display = 'flex';
+  }
+
+  function filterAndSortCatalog() {
+    const searchTerm = normalizeString(document.getElementById('searchInput').value);
+    const categoryFilter = document.getElementById('categoryFilter').value;
+    const sortOption = document.getElementById('sortSelect').value;
+    state.lastCategoryFilter = categoryFilter;
+    state.lastSortOption = sortOption;
+
+    state.filteredCatalog = state.catalog.filter(item => {
+      const matchesSearch = !searchTerm || 
+        normalizeString(item.name).includes(searchTerm) ||
+        normalizeString(item.demand).includes(searchTerm) ||
+        normalizeString(item.notes).includes(searchTerm) ||
+        normalizeString(item.category).includes(searchTerm);
+      
+      const matchesCategory = !categoryFilter || 
+        item.categories.includes(categoryFilter) ||
+        (item.isValuePending && categoryFilter === translations[state.currentLang].valuePendingCategory);
+      
+      return matchesSearch && matchesCategory;
+    });
+
+    if (searchTerm) {
+      state.filteredCatalog.forEach(item => item.relevanceScore = calculateRelevanceScore(item, searchTerm));
+      state.filteredCatalog.sort((a, b) => {
+        if (a.isValuePending && !b.isValuePending) return 1;
+        if (!a.isValuePending && b.isValuePending) return -1;
+        const sd = b.relevanceScore - a.relevanceScore;
+        if (sd !== 0) return sd;
+        return applySort(a, b, sortOption);
+      });
+    } else {
+      state.filteredCatalog.sort((a, b) => {
+        if (a.isValuePending && !b.isValuePending) return 1;
+        if (!a.isValuePending && b.isValuePending) return -1;
+        return applySort(a, b, sortOption);
+      });
+    }
+
+    renderCatalog();
+  }
+
+  function applySort(a, b, sortOption) {
+    switch (sortOption) {
+      case 'price-high': return b.price - a.price;
+      case 'price-low': return a.price - b.price;
+      case 'demand': return (demandRanks[b.demand.toLowerCase()] || 1) - (demandRanks[a.demand.toLowerCase()] || 1);
+      case 'name': return a.name.localeCompare(b.name);
+      default: return 0;
+    }
+  }
+
+  function renderCatalog() {
+    const grid = document.getElementById('catalogGrid'), t = translations[state.currentLang], frag = document.createDocumentFragment();
+    if (state.filteredCatalog.length === 0) {
+      const empty = document.createElement('div');
+      empty.style.cssText = 'grid-column:1/-1;text-align:center;padding:40px;color:var(--text-secondary);';
+      empty.textContent = t.noItemsFound;
+      frag.appendChild(empty);
+      grid.replaceChildren(frag);
+      return;
+    }
+    state.filteredCatalog.forEach(item => {
+      const card = document.createElement('div');
+      card.className = 'catalog-card' + (item.isCollector ? ' collector' : '') + (item.isValuePending ? ' value-pending' : '');
+      card.dataset.itemId = item.id;
+      const priceDisplay = item.isValuePending ? `<div class="catalog-price value-pending-text">${t.valuePending}</div>` : `<div class="catalog-price">${formatNumber(item.price)}</div>`;
+      const catBadges = item.isCollector ? `<div class="catalog-category">${item.category}</div><div class="catalog-category collector-category">${state.currentLang==='es'?'Coleccionista':'Collector'}</div>` : `<div class="catalog-category">${item.category}</div>`;
+      card.innerHTML = `
+        <div class="catalog-magnifier" data-action="magnify" data-item-id="${item.id}"><img src="images/lupa.webp" alt="Magnifier" class="magnifier-img"></div>
+        <img class="catalog-img" src="${item.image}" alt="${item.name}" loading="lazy" onerror="this.src='images/logo.webp'">
+        <div class="catalog-info">
+          ${catBadges}
+          <div class="catalog-name">${item.name}</div>
+          <div class="catalog-details-header">Details:</div>
+          <div class="catalog-details">
+            <div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailDemandHeader}</span><span class="catalog-detail-value">${item.demand}</span></div>
+            <div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailAvailabilityHeader}</span><span class="catalog-detail-value">${item.availability}</span></div>
+            ${item.notes !== t.notAvailable ? `<div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailNotesHeader}</span><span class="catalog-detail-value">${item.notes}</span></div>` : ''}
+          </div>
+          ${priceDisplay}
+        </div>
+      `;
+      if (item.isValuePending) { card.style.pointerEvents = 'none'; card.style.opacity = '0.6'; card.querySelector('.catalog-magnifier').style.pointerEvents = 'auto'; }
+      frag.appendChild(card);
+    });
+    grid.replaceChildren(frag);
+  }
+
+  function openModal(target) {
+    state.currentTarget = target;
+    document.getElementById('modal').style.display = 'flex';
+    document.getElementById('searchInput').value = '';
+    document.getElementById('categoryFilter').value = state.lastCategoryFilter;
+    document.getElementById('sortSelect').value = state.lastSortOption;
+    filterAndSortCatalog();
+  }
+
+  function closeModal() { document.getElementById('modal').style.display = 'none'; }
+
+  function openDetailModal(itemId) {
+    const item = state.catalogMap.get(itemId); if (!item) return;
+    const t = translations[state.currentLang];
+    document.getElementById('detailImg').src = item.image;
+    document.getElementById('detailTitle').textContent = item.name;
+    document.getElementById('detailCategory').textContent = item.category;
+    document.getElementById('detailDemand').textContent = item.demand;
+    document.getElementById('detailRarity').textContent = item.rarity;
+    document.getElementById('detailStability').textContent = item.stability;
+    document.getElementById('detailAvailability').textContent = item.availability;
+    document.getElementById('detailNotes').textContent = item.notes || '-';
+    const priceEl = document.getElementById('detailPrice');
+    if (item.isValuePending) { priceEl.textContent = t.valuePending; priceEl.classList.add('value-pending-text'); }
+    else { priceEl.textContent = formatNumber(item.price); priceEl.classList.remove('value-pending-text'); }
+    document.getElementById('detailModal').style.display = 'flex';
+  }
+
+  function closeDetailModal() { document.getElementById('detailModal').style.display = 'none'; }
+
+  function addItemFromCatalog(itemId) {
+    const item = state.catalogMap.get(itemId); if (!item || item.isValuePending) return;
+    const targetMap = state.currentTarget === 'your' ? state.yourOffer : state.theirOffer;
+    const existing = targetMap.get(item.id);
+    if (existing) { existing.quantity++; updateExistingItemInList(state.currentTarget, item.id, existing.quantity); }
+    else { targetMap.set(item.id, { ...item, quantity: 1 }); addNewItemToList(state.currentTarget, item); }
+    updateOfferFooter(state.currentTarget);
+    calculateTrade();
+    closeModal();
+  }
+
+  function updateExistingItemInList(target, itemId, qty) {
+    const listEl = document.getElementById(target+'List'), card = listEl.querySelector(`[data-item-id="${itemId}"]`);
+    if (!card) return;
+    const targetMap = target === 'your' ? state.yourOffer : state.theirOffer, item = targetMap.get(itemId);
+    if (item) card.querySelector('.item-price').textContent = formatNumber(item.price * qty);
+    card.querySelector('.qty-controls span').textContent = qty;
+  }
+
+  function addNewItemToList(target, item) {
+    const listEl = document.getElementById(target+'List'), t = translations[state.currentLang];
+    if (listEl.querySelector('.empty-state')) listEl.querySelector('.empty-state').remove();
+    const card = document.createElement('div');
+    card.className = 'item-card' + (item.isCollector ? ' collector' : '');
+    card.dataset.itemId = item.id;
+    card.innerHTML = `
+      <div class="item-img-container">
+        <img class="item-img" src="${item.image}" alt="${item.name}">
+        ${item.isCollector?'<div class="collector-badge">C</div>':''}
+        <div class="item-price">${formatNumber(item.price)}</div>
+      </div>
+      <div class="item-info">
+        <div class="item-name">${item.name}</div>
+        <div class="item-demand">${item.demand}${item.rarity!==t.notAvailable?' · '+item.rarity:''}</div>
+      </div>
+      <div class="qty-controls">
+        <button class="qty-btn" data-action="dec" data-target="${target}" data-id="${item.id}">−</button>
+        <span>1</span>
+        <button class="qty-btn" data-action="inc" data-target="${target}" data-id="${item.id}">+</button>
+      </div>
+      <div><button class="remove-btn" data-target="${target}" data-id="${item.id}">×</button></div>
+    `;
+    listEl.appendChild(card);
+  }
+
+  function removeItemFromList(target, itemId) {
+    const listEl = document.getElementById(target+'List'), card = listEl.querySelector(`[data-item-id="${itemId}"]`);
+    if (card) card.remove();
+    if (listEl.children.length === 0) {
+      const empty = document.createElement('div'); empty.className = 'empty-state';
+      empty.textContent = translations[state.currentLang].noItems;
+      listEl.appendChild(empty);
+    }
+  }
+
+  function changeQuantityInOffer(target, itemId, delta) {
+    const targetMap = target === 'your' ? state.yourOffer : state.theirOffer, item = targetMap.get(itemId);
+    if (!item) return;
+    item.quantity += delta;
+    if (item.quantity <= 0) { targetMap.delete(itemId); removeItemFromList(target, itemId); }
+    else { updateExistingItemInList(target, itemId, item.quantity); }
+    updateOfferFooter(target);
+    calculateTrade();
+  }
+
+  function removeItem(target, itemId) {
+    const targetMap = target === 'your' ? state.yourOffer : state.theirOffer;
+    targetMap.delete(itemId);
+    removeItemFromList(target, itemId);
+    updateOfferFooter(target);
+    calculateTrade();
+  }
+
+  function updateOfferFooter(target) {
+    const targetMap = target === 'your' ? state.yourOffer : state.theirOffer, items = Array.from(targetMap.values());
+    let totalItems = 0, totalValue = 0;
+    items.forEach(i => { totalItems += i.quantity; totalValue += i.price * i.quantity; });
+    const t = translations[state.currentLang];
+    document.getElementById(target+'CountLabel').innerHTML = `${t.totalItems} <strong>${totalItems}</strong>`;
+    document.getElementById(target+'ValueLabel').innerHTML = `${t.value} ${formatNumberWithCommas(totalValue)}`;
+  }
+
+  function renderOfferList(target, itemsMap, listEl) {
+    const items = Array.from(itemsMap.values()), t = translations[state.currentLang];
+    let totalItems = 0, totalValue = 0;
+    items.forEach(i => { totalItems += i.quantity; totalValue += i.price * i.quantity; });
+    document.getElementById(target+'CountLabel').innerHTML = `${t.totalItems} <strong>${totalItems}</strong>`;
+    document.getElementById(target+'ValueLabel').innerHTML = `${t.value} ${formatNumberWithCommas(totalValue)}`;
+    const frag = document.createDocumentFragment();
+    if (items.length === 0) {
+      const empty = document.createElement('div'); empty.className = 'empty-state'; empty.textContent = t.noItems;
+      frag.appendChild(empty); listEl.replaceChildren(frag); return;
+    }
+    items.forEach(item => {
+      const card = document.createElement('div');
+      card.className = 'item-card' + (item.isCollector ? ' collector' : '');
+      card.dataset.itemId = item.id;
+      card.innerHTML = `
+        <div class="item-img-container">
+          <img class="item-img" src="${item.image}" alt="${item.name}">
+          ${item.isCollector?'<div class="collector-badge">C</div>':''}
+          <div class="item-price">${formatNumber(item.price * item.quantity)}</div>
+        </div>
+        <div class="item-info">
+          <div class="item-name">${item.name}</div>
+          <div class="item-demand">${item.demand}${item.rarity!==t.notAvailable?' · '+item.rarity:''}</div>
+        </div>
+        <div class="qty-controls">
+          <button class="qty-btn" data-action="inc" data-target="${target}" data-id="${item.id}">+</button>
+          <span>${item.quantity}</span>
+          <button class="qty-btn" data-action="dec" data-target="${target}" data-id="${item.id}">−</button>
+        </div>
+        <div><button class="remove-btn" data-target="${target}" data-id="${item.id}">×</button></div>
+      `;
+      frag.appendChild(card);
+    });
+    listEl.replaceChildren(frag);
+  }
+
+  function calculateIntelligentAnalysis() {
+    const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values()), t = translations[state.currentLang];
+    if (your.length === 0 && their.length === 0) return { score: 0, verdict: t.addItems, color: 'profit-even', factors: [] };
+    let yVal = 0, tVal = 0, yCnt = 0, tCnt = 0;
+    your.forEach(i => { yVal += i.price * i.quantity; yCnt += i.quantity; });
+    their.forEach(i => { tVal += i.price * i.quantity; tCnt += i.quantity; });
+    const diff = tVal - yVal, total = (yVal + tVal) / 2, freeYou = yVal===0 && tVal>0, freeThem = tVal===0 && yVal>0;
+    let vScore = 0;
+    if (freeYou) vScore = tVal>=1e7?25:tVal>=1e6?20:tVal>=1e5?15:10;
+    else if (freeThem) vScore = yVal>=1e7?-25:yVal>=1e6?-20:yVal>=1e5?-15:-10;
+    else {
+      const pct = yVal>0 ? (diff/yVal)*100 : (tVal>0 ? Infinity : 0);
+      if (total<1e6) vScore = pct>=50?15:pct>=25?10:pct>=10?5:pct>=-10?0:pct>=-25?-5:pct>=-50?-10:-15;
+      else if (total<1e7) vScore = pct>=30?15:pct>=15?10:pct>=7?5:pct>=-5?0:pct>=-15?-5:pct>=-30?-10:-15;
+      else vScore = pct>=20?15:pct>=10?10:pct>=5?5:pct>=-3?0:pct>=-10?-5:pct>=-20?-10:-15;
+    }
+    let verdict, color;
+    if (freeYou) { verdict = tVal>=1e7?'¡Regalo excelente!':tVal>=1e6?'Regalo favorable':'Regalo pequeño'; color='profit-win'; }
+    else if (freeThem) { verdict = yVal>=1e7?'¡Regalo costoso!':yVal>=1e6?'Regalo desfavorable':'Regalo pequeño'; color='profit-lose'; }
+    else {
+      if (Math.abs(vScore)<3) { verdict=t.breakEven; color='profit-even'; }
+      else if (vScore>=20) { verdict='¡Trade excelente!'; color='profit-win'; }
+      else if (vScore>=8) { verdict='Trade favorable'; color='profit-win'; }
+      else if (vScore>=0) { verdict='Levemente favorable'; color='profit-win'; }
+      else if (vScore>=-8) { verdict='Levemente desfavorable'; color='profit-lose'; }
+      else if (vScore>=-20) { verdict='Trade desfavorable'; color='profit-lose'; }
+      else { verdict='¡Trade muy desfavorable!'; color='profit-lose'; }
+    }
+    return { score: vScore, verdict, color, factors: [`${yCnt} vs ${tCnt} items`] };
+  }
+
+  function calculateTrade() {
+    const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values());
+    let yTot = 0, tTot = 0;
+    your.forEach(i => yTot += i.price * i.quantity);
+    their.forEach(i => tTot += i.price * i.quantity);
+    document.getElementById('yourTotal').textContent = formatNumberWithCommas(yTot);
+    document.getElementById('theirTotal').textContent = formatNumberWithCommas(tTot);
+    const t = translations[state.currentLang], boxes = document.getElementById('analysisBoxes');
+    if (your.length === 0 && their.length === 0) {
+      boxes.innerHTML = `<div class="analysis-box profit-even"><div class="value" style="font-size:14px;">${t.addItems}</div></div>`;
+      return;
+    }
+    const diff = tTot - yTot;
+    let vClass = 'profit-even', vLabel = t.breakEven, vAmount = '0';
+    if (diff > 0) { vClass = 'profit-win'; vLabel = t.youGain; vAmount = '+'+formatNumberWithCommas(diff); }
+    else if (diff < 0) { vClass = 'profit-lose'; vLabel = t.youLose; vAmount = formatNumberWithCommas(Math.abs(diff)); }
+    const intel = calculateIntelligentAnalysis();
+    boxes.innerHTML = `
+      <div class="analysis-box ${vClass}"><h3>${t.valueAnalysis}</h3><div class="value">${vAmount}</div><div class="label">${vLabel}</div></div>
+      <div class="analysis-box ${intel.color}"><h3>ANÁLISIS INTELIGENTE</h3><div class="value" style="font-size:${intel.verdict.length>15?'16px':'20px'}">${intel.verdict}</div><div class="label">Puntuación: ${intel.score}/100</div></div>
+    `;
+  }
+
+  function updateUI() {
+    renderOfferList('your', state.yourOffer, document.getElementById('yourList'));
+    renderOfferList('their', state.theirOffer, document.getElementById('theirList'));
+    calculateTrade();
+  }
+
+  async function loadCredits() {
+    try {
+      const res = await fetch('json/credits.json'), credits = await res.json();
+      const render = (id, members) => {
+        document.getElementById(id).innerHTML = members.map(m => {
+          const content = `<img class="credits-avatar" src="${m.avatar}" alt="${m.username}"><div class="credits-info"><div class="credits-username">${m.username}</div><div class="credits-role">${m.role}</div></div>`;
+          return m.userId ? `<a href="https://www.roblox.com/users/${m.userId}/profile" target="_blank" class="credits-user" style="text-decoration:none;">${content}</a>` : `<div class="credits-user">${content}</div>`;
+        }).join('');
+      };
+      render('developersList', credits.developers);
+      render('staffMembersList', credits.staffMembers);
+      render('valueTeamList', credits.valueTeam);
+      render('valuesCalculatorList', credits.valuesCalculator);
+      render('contributorsList', credits.contributors);
+      render('qaTestersList', credits.qaTesters);
+    } catch (e) {}
+  }
+
+  function initializeApp() {
+    const savedLang = localStorage.getItem('sharkbite_lang');
+    if (savedLang === 'en' || savedLang === 'es') {
+      state.currentLang = savedLang;
+    } else {
+      state.currentLang = 'en';
+      localStorage.setItem('sharkbite_lang', 'en');
+    }
+    document.getElementById('langSelect').value = state.currentLang;
+    document.getElementById('mainContent').style.display = 'block';
+    updateLanguage();
+    loadData().then(() => loadChangelog());
+  }
+
+  function confirmLanguage() {
+    state.currentLang = document.getElementById('langPromptSelect').value;
+    localStorage.setItem('sharkbite_lang', state.currentLang);
+    document.getElementById('langPromptModal').style.display = 'none';
+    document.getElementById('mainContent').style.display = 'block';
+    document.getElementById('langSelect').value = state.currentLang;
+    updateLanguage();
+    loadData().then(() => loadChangelog());
+  }
+
+  function initializeEvents() {
+    document.getElementById('langSelect').addEventListener('change', e => {
+      state.currentLang = e.target.value;
+      localStorage.setItem('sharkbite_lang', state.currentLang);
+      updateLanguage();
+      loadData().then(() => loadChangelog());
+    });
+    document.getElementById('langPromptBtn').addEventListener('click', confirmLanguage);
+    document.getElementById('creditsBtn').addEventListener('click', () => { document.getElementById('creditsModal').style.display = 'flex'; loadCredits(); });
+    document.getElementById('creditsCloseBtn').addEventListener('click', () => document.getElementById('creditsModal').style.display = 'none');
+    document.getElementById('addYourBtn').addEventListener('click', () => openModal('your'));
+    document.getElementById('addTheirBtn').addEventListener('click', () => openModal('their'));
+    document.getElementById('closeBtn').addEventListener('click', closeModal);
+    document.getElementById('detailCloseBtn').addEventListener('click', closeDetailModal);
+    document.getElementById('changelogOkBtn').addEventListener('click', () => document.getElementById('changelogModal').style.display = 'none');
+    document.getElementById('hideChangelogBtn').addEventListener('click', () => document.getElementById('confirmModal').style.display = 'flex');
+    document.getElementById('confirmYes').addEventListener('click', () => { localStorage.setItem('hideChangelog', 'true'); document.getElementById('changelogModal').style.display = 'none'; document.getElementById('confirmModal').style.display = 'none'; });
+    document.getElementById('confirmNo').addEventListener('click', () => document.getElementById('confirmModal').style.display = 'none');
+    document.getElementById('searchInput').addEventListener('input', filterAndSortCatalog);
+    document.getElementById('categoryFilter').addEventListener('change', filterAndSortCatalog);
+    document.getElementById('sortSelect').addEventListener('change', filterAndSortCatalog);
+    document.getElementById('clearBtn').addEventListener('click', () => { state.yourOffer.clear(); state.theirOffer.clear(); updateUI(); });
+    document.getElementById('catalogGrid').addEventListener('click', e => {
+      const mag = e.target.closest('[data-action="magnify"]'); if (mag) { openDetailModal(mag.dataset.itemId); return; }
+      const card = e.target.closest('.catalog-card'); if (card && !card.style.pointerEvents) addItemFromCatalog(card.dataset.itemId);
+    });
+    const offerHandler = (e) => {
+      const btn = e.target.closest('button'); if (!btn) { const card = e.target.closest('.item-card'); if (card) openDetailModal(card.dataset.itemId); return; }
+      const { action, target, id } = btn.dataset;
+      if (action === 'inc') changeQuantityInOffer(target, id, 1);
+      else if (action === 'dec') changeQuantityInOffer(target, id, -1);
+      else if (btn.classList.contains('remove-btn')) removeItem(target, id);
+    };
+    document.getElementById('yourList').addEventListener('click', offerHandler);
+    document.getElementById('theirList').addEventListener('click', offerHandler);
+    document.getElementById('modal').addEventListener('click', e => { if (e.target.id === 'modal') closeModal(); });
+    document.getElementById('detailModal').addEventListener('click', e => { if (e.target.id === 'detailModal') closeDetailModal(); });
+    document.getElementById('changelogModal').addEventListener('click', e => { if (e.target.id === 'changelogModal') document.getElementById('changelogModal').style.display = 'none'; });
+    document.getElementById('creditsModal').addEventListener('click', e => { if (e.target.id === 'creditsModal') document.getElementById('creditsModal').style.display = 'none'; });
+    document.getElementById('confirmModal').addEventListener('click', e => { if (e.target.id === 'confirmModal') document.getElementById('confirmModal').style.display = 'none'; });
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    const savedLang = localStorage.getItem('sharkbite_lang');
+    if (!savedLang) {
+      document.getElementById('langPromptModal').style.display = 'flex';
+    } else {
+      initializeApp();
+    }
+    initializeEvents();
+  });
+})();
