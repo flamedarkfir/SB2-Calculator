@@ -7,7 +7,7 @@
       "image": "hmhs_britannic.webp",
       "notes": { "es": "Edición limitada", "en": "Limited edition" },
       "price": 13000000,
-      "demand": { "es": "Debajo del Promedio", "en": "Below Average" },
+      "demand": { "es": "Bajo el Promedio", "en": "Below Average" },
       "availability": { "es": "Limitado", "en": "Limited" },
       "rarity": { "es": "Mítico", "en": "Mythic" },
       "stability": { "es": "Cambio constante", "en": "Fluctuating" },
