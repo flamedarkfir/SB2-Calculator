@@ -3,14 +3,6 @@
     'extremely high': 300, 'very high': 200, 'high': 125, 'above average': 75, 'medium': 50,
     'below average': 20, 'low': 10, 'very low': 5, 'extremely low': 3, 'no demand': 0
   };
-  const rarityRanks = {
-    'mythic': 300, 'legendary': 250, 'epic': 175, 'scarce': 120, 'rare': 80, 'moderate': 45,
-    'uncommon': 25, 'common': 10, 'abundant': 5
-  };
-  const stabilityRanks = {
-    'hyped': 100, 'overpaid for': 50, 'doing well': 25, 'stable': 0, 'fluctuating': -20,
-    'underpaid for': -40, 'declining': -75
-  };
 
   const translations = {
     en: {
@@ -31,7 +23,8 @@
       detailNotesHeader: 'Notes:', detailPriceHeader: 'Price:', detailRarityHeader: 'Supply:', detailStabilityHeader: 'Stability:',
       creditsBtn: 'Credits', creditsTitle: 'Credits',
       confirmTitle: 'Are you sure?', confirmMessage: 'The changelog will no longer be displayed when you visit this site.',
-      notAvailable: 'Not available', valuePending: 'Value pending', valuePendingCategory: 'Value Pending Items'
+      notAvailable: 'Not available', valuePending: 'Value pending', valuePendingCategory: 'Value Pending Items',
+      errorLoading: 'Error loading data. Please refresh.'
     },
     es: {
       mainTitle: 'SHARKBITE 2', mainSubtitle: 'CALCULADORA DE TRADEOS',
@@ -51,7 +44,8 @@
       detailNotesHeader: 'Notas:', detailPriceHeader: 'Precio:', detailRarityHeader: 'Rareza:', detailStabilityHeader: 'Estabilidad:',
       creditsBtn: 'Créditos', creditsTitle: 'Créditos',
       confirmTitle: '¿Estás seguro?', confirmMessage: 'El registro de cambios no se mostrará más cuando visites este sitio.',
-      notAvailable: 'No disponible', valuePending: 'Valor pendiente', valuePendingCategory: 'Valor Pendiente'
+      notAvailable: 'No disponible', valuePending: 'Valor pendiente', valuePendingCategory: 'Valor Pendiente',
+      errorLoading: 'Error al cargar datos. Refresca.'
     }
   };
 
@@ -66,7 +60,8 @@
     currentTarget: null,
     lastCategoryFilter: '',
     lastSortOption: 'price-high',
-    changelogData: null
+    changelogData: null,
+    calculatorChangelogData: null
   };
 
   const numberFormatCache = new Map();
@@ -144,6 +139,8 @@
     document.getElementById('creditsCloseBtn').textContent = t.closeBtn;
     document.getElementById('confirmTitle').textContent = t.confirmTitle;
     document.getElementById('confirmMessage').textContent = t.confirmMessage;
+    document.getElementById('calculatorChangelogTitle').textContent = state.currentLang === 'es' ? 'Actualizaciones de la Calculadora' : 'Calculator Updates';
+    document.getElementById('calculatorChangelogOkBtn').textContent = t.closeBtn;
     const sortSelect = document.getElementById('sortSelect');
     sortSelect.innerHTML = `
       <option value="price-high">${t.sortPriceHigh}</option>
@@ -167,6 +164,7 @@
   }
 
   async function loadData() {
+    const t = translations[state.currentLang];
     try {
       const response = await fetch('json/data.json');
       const data = await response.json();
@@ -203,10 +201,22 @@
         state.categories = catSet;
       }
       state.changelogData = data.changelog;
+      state.calculatorChangelogData = data.calculatorChangelog;
+      [state.yourOffer, state.theirOffer].forEach(map => {
+        for (let [id, item] of map) {
+          const updated = state.catalogMap.get(id);
+          if (updated) {
+            map.set(id, { ...updated, quantity: item.quantity });
+          }
+        }
+      });
       updateCategoryFilter();
       filterAndSortCatalog();
       updateUI();
-    } catch (e) {}
+    } catch (e) {
+      const grid = document.getElementById('catalogGrid');
+      grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:40px;color:var(--text-secondary);">${t.errorLoading}</div>`;
+    }
   }
 
   function loadChangelog() {
@@ -220,6 +230,20 @@
     }).join('\n');
     document.getElementById('changelogBody').innerHTML = `<div class="changelog-text">${processText(text)}</div>`;
     document.getElementById('changelogModal').style.display = 'flex';
+  }
+
+  function showCalculatorChangelog() {
+    if (!state.calculatorChangelogData) return;
+    const t = translations[state.currentLang];
+    const text = state.calculatorChangelogData.entries[state.currentLang];
+    const processText = (txt) => txt.split('\n').map(line => {
+      line = line.replace(/:([a-zA-Z0-9_]+):/g, (m, f) => `<img class="emoji" src="images/${f}.webp" alt="${f}" style="vertical-align:middle;">`);
+      line = line.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>');
+      return line;
+    }).join('\n');
+    document.getElementById('calculatorChangelogBody').innerHTML = `<div class="changelog-text">${processText(text)}</div>`;
+    document.getElementById('calculatorChangelogTitle').textContent = state.currentLang === 'es' ? 'Actualizaciones de la Calculadora' : 'Calculator Updates';
+    document.getElementById('calculatorChangelogModal').style.display = 'flex';
   }
 
   function filterAndSortCatalog() {
@@ -548,7 +572,11 @@
     document.getElementById('langSelect').value = state.currentLang;
     document.getElementById('mainContent').style.display = 'block';
     updateLanguage();
-    loadData().then(() => loadChangelog());
+    loadData().then(() => {
+      if (localStorage.getItem('hideChangelog') !== 'true') {
+        loadChangelog();
+      }
+    });
   }
 
   function confirmLanguage() {
@@ -558,7 +586,11 @@
     document.getElementById('mainContent').style.display = 'block';
     document.getElementById('langSelect').value = state.currentLang;
     updateLanguage();
-    loadData().then(() => loadChangelog());
+    loadData().then(() => {
+      if (localStorage.getItem('hideChangelog') !== 'true') {
+        loadChangelog();
+      }
+    });
   }
 
   function initializeEvents() {
@@ -566,11 +598,31 @@
       state.currentLang = e.target.value;
       localStorage.setItem('sharkbite_lang', state.currentLang);
       updateLanguage();
-      loadData().then(() => loadChangelog());
+      loadData().then(() => {
+        if (localStorage.getItem('hideChangelog') !== 'true') {
+          loadChangelog();
+        }
+      });
     });
     document.getElementById('langPromptBtn').addEventListener('click', confirmLanguage);
     document.getElementById('creditsBtn').addEventListener('click', () => { document.getElementById('creditsModal').style.display = 'flex'; loadCredits(); });
     document.getElementById('creditsCloseBtn').addEventListener('click', () => document.getElementById('creditsModal').style.display = 'none');
+    document.getElementById('changelogBtn').addEventListener('click', () => {
+      if (state.changelogData) loadChangelog();
+      else loadData().then(() => loadChangelog());
+    });
+    document.getElementById('calcChangelogBtn').addEventListener('click', () => {
+      if (state.calculatorChangelogData) showCalculatorChangelog();
+      else loadData().then(() => showCalculatorChangelog());
+    });
+    document.getElementById('calculatorChangelogOkBtn').addEventListener('click', () => {
+      document.getElementById('calculatorChangelogModal').style.display = 'none';
+    });
+    document.getElementById('calculatorChangelogModal').addEventListener('click', (e) => {
+      if (e.target.id === 'calculatorChangelogModal') {
+        document.getElementById('calculatorChangelogModal').style.display = 'none';
+      }
+    });
     document.getElementById('addYourBtn').addEventListener('click', () => openModal('your'));
     document.getElementById('addTheirBtn').addEventListener('click', () => openModal('their'));
     document.getElementById('closeBtn').addEventListener('click', closeModal);
@@ -601,6 +653,63 @@
     document.getElementById('changelogModal').addEventListener('click', e => { if (e.target.id === 'changelogModal') document.getElementById('changelogModal').style.display = 'none'; });
     document.getElementById('creditsModal').addEventListener('click', e => { if (e.target.id === 'creditsModal') document.getElementById('creditsModal').style.display = 'none'; });
     document.getElementById('confirmModal').addEventListener('click', e => { if (e.target.id === 'confirmModal') document.getElementById('confirmModal').style.display = 'none'; });
+
+    const miniBtn = document.getElementById('openMiniBtn');
+    if (miniBtn) {
+      miniBtn.addEventListener('click', async () => {
+        if ('documentPictureInPicture' in window) {
+          try {
+            const pipWindow = await window.documentPictureInPicture.requestWindow({
+              width: 400,
+              height: 650,
+              preferInitialWindowPlacement: true
+            });
+            const response = await fetch('mini.html');
+            const htmlText = await response.text();
+            const parser = new DOMParser();
+            const doc = parser.parseFromString(htmlText, 'text/html');
+            const styles = doc.querySelectorAll('link[rel="stylesheet"], style');
+            const scripts = doc.querySelectorAll('script');
+            const bodyContent = doc.body.innerHTML;
+            pipWindow.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>SB2 Mini Trade</title></head><body></body></html>');
+            pipWindow.document.close();
+            styles.forEach(style => {
+              if (style.tagName === 'LINK') {
+                const link = pipWindow.document.createElement('link');
+                link.rel = 'stylesheet';
+                link.href = style.href;
+                pipWindow.document.head.appendChild(link);
+              } else if (style.tagName === 'STYLE') {
+                const newStyle = pipWindow.document.createElement('style');
+                newStyle.textContent = style.textContent;
+                pipWindow.document.head.appendChild(newStyle);
+              }
+            });
+            scripts.forEach(script => {
+              if (script.src) {
+                const newScript = pipWindow.document.createElement('script');
+                newScript.src = script.src;
+                pipWindow.document.head.appendChild(newScript);
+              } else if (script.textContent && !script.textContent.includes('mini.js')) {
+                const inlineScript = pipWindow.document.createElement('script');
+                inlineScript.textContent = script.textContent;
+                pipWindow.document.head.appendChild(inlineScript);
+              }
+            });
+            pipWindow.document.body.innerHTML = bodyContent;
+            const currentLang = localStorage.getItem('sharkbite_lang') || 'en';
+            pipWindow.localStorage.setItem('sharkbite_lang', currentLang);
+            const miniScript = pipWindow.document.createElement('script');
+            miniScript.src = 'javascript/mini.js';
+            pipWindow.document.head.appendChild(miniScript);
+          } catch (err) {
+            alert('No se pudo abrir la ventana flotante. Intenta de nuevo.');
+          }
+        } else {
+          alert('Tu navegador no soporta ventanas flotantes (Picture-in-Picture). Usa Chrome o Edge actualizados.');
+        }
+      });
+    }
   }
 
   document.addEventListener('DOMContentLoaded', () => {
