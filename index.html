@@ -83,7 +83,6 @@ body {
 </div>
 
 <script>
-// Particles + Timer + Animations (same as before)
 const canvas = document.getElementById('particles');
 const ctx = canvas.getContext('2d');
 canvas.width = window.innerWidth; canvas.height = window.innerHeight;
@@ -104,8 +103,6 @@ function updateTimer() {
     document.getElementById('seconds').textContent = String(Math.floor((distance%60000)/1000)).padStart(2,'0');
 }
 setInterval(updateTimer,1000); updateTimer();
-
-// Credits with Lord Nooby
 const STATIC = {
   '2213195935':{u:'Bendy',a:'images/nooberto1902.webp'},
   '130652616':{u:'Vova_',a:'images/vova.webp'},
