@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, shrink-to-fit=no">
+  <title>SB2 Mini Trade</title>
+  <link rel="stylesheet" href="css/mini.css">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+  <div class="mini-container">
+    <div class="mini-header">
+      <div class="mini-title">SB2 TRADE</div>
+      <div class="lang-row">
+        <select id="miniLangSelect" class="mini-lang">
+          <option value="en">EN</option>
+          <option value="es">ES</option>
+        </select>
+        <button id="clearMiniBtn" class="mini-clear">🗑️</button>
+      </div>
+    </div>
+    <div class="mini-offers">
+      <div class="mini-panel">
+        <div class="panel-header">
+          <span id="yourOfferTitleMini">YOUR OFFER</span>
+          <button class="add-mini-btn" data-target="your">+</button>
+        </div>
+        <div class="items-list" id="yourListMini"></div>
+        <div class="panel-footer">
+          <span id="yourCountMini">0</span>
+          <span id="yourValueMini">0</span>
+        </div>
+      </div>
+      <div class="mini-panel">
+        <div class="panel-header">
+          <span id="theirOfferTitleMini">THEIR OFFER</span>
+          <button class="add-mini-btn" data-target="their">+</button>
+        </div>
+        <div class="items-list" id="theirListMini"></div>
+        <div class="panel-footer">
+          <span id="theirCountMini">0</span>
+          <span id="theirValueMini">0</span>
+        </div>
+      </div>
+    </div>
+    <div class="mini-summary">
+      <div class="summary-row">
+        <span id="yourTotalLabelMini">Your Total</span>
+        <span id="yourTotalMini">0</span>
+      </div>
+      <div class="summary-row">
+        <span id="theirTotalLabelMini">Their Total</span>
+        <span id="theirTotalMini">0</span>
+      </div>
+      <div id="analysisMini" class="analysis-box profit-even">Add items</div>
+    </div>
+  </div>
+  <div id="miniModal" class="mini-modal">
+    <div class="mini-modal-content">
+      <div class="mini-modal-header">
+        <span id="modalTitleMini">Select Item</span>
+        <button id="closeModalMini" class="mini-close">✖</button>
+      </div>
+      <div class="mini-modal-controls">
+        <input type="text" id="searchMini" placeholder="Search..." class="mini-search">
+        <select id="categoryMini" class="mini-filter"></select>
+        <select id="sortMini" class="mini-sort">
+          <option value="price-high">💰↓</option>
+          <option value="price-low">💰↑</option>
+          <option value="demand">📈↓</option>
+          <option value="name">A-Z</option>
+        </select>
+      </div>
+      <div class="mini-modal-body">
+        <div id="catalogGridMini" class="mini-catalog"></div>
+      </div>
+    </div>
+  </div>
+  <script src="javascript/mini.js"></script>
+</body>
+</html>
