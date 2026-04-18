@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google-site-verification" content="8cBecdoenie3AFZ1jj0BZOUSyeKFcCCjvrcEUk6Wq5c">
+  <title>SB2 Calculator</title>
+  <meta name="description" content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly and make smarter trading decisions.">
+  <meta name="keywords" content="SharkBite 2, Sharkbite 2 calculator, calculadora sharkbite 2, sharkbite 2 trade calculator, calculadora de tradeos, roblox sharkbite 2, sharkbite 2 trading, sharkbite 2 values, sharkbite 2 value list, sb2 calculator">
+  <meta name="author" content="SharkBite 2 Community">
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+  <link rel="canonical" href="https://sharkbite2calculator.netlify.app/">
+  <meta name="theme-color" content="#3b82f6">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://sharkbite2calculator.netlify.app/">
+  <meta property="og:site_name" content="SB2 Calculator">
+  <meta property="og:title" content="SB2 Calculator">
+  <meta property="og:description" content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
+  <meta property="og:image" content="https://sharkbite2calculator.netlify.app/images/logo.webp">
+  <meta property="og:image:secure_url" content="https://sharkbite2calculator.netlify.app/images/logo.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="SB2 Calculator Logo">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://sharkbite2calculator.netlify.app/">
+  <meta name="twitter:title" content="SB2 Calculator">
+  <meta name="twitter:description" content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
+  <meta name="twitter:image" content="https://sharkbite2calculator.netlify.app/images/logo.webp">
+  <meta name="twitter:image:alt" content="SB2 Calculator Logo">
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/logo.webp">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/logo.webp">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/logo.webp">
+  <link rel="shortcut icon" href="images/favicon.ico">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    @media (max-width: 768px) {
+      #openMiniBtn {
+        display: none;
+      }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "SB2 Calculator",
+    "alternateName": ["SharkBite 2 Calculator", "Calculadora SharkBite 2", "SB2 Trade Calculator", "SharkBite 2 Trade Calculator"],
+    "url": "https://sharkbite2calculator.netlify.app/",
+    "logo": "https://sharkbite2calculator.netlify.app/images/logo.webp",
+    "image": "https://sharkbite2calculator.netlify.app/images/logo.webp",
+    "description": "Free SharkBite 2 Trade Calculator with real-time values and demand analysis. Compare trades instantly and make smart trading decisions.",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Web Browser",
+    "browserRequirements": "Requires JavaScript",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "150" },
+    "creator": { "@type": "Organization", "name": "SharkBite 2 Community" },
+    "inLanguage": ["en", "es"],
+    "genre": ["Trading", "Calculator", "Gaming Tool"],
+    "keywords": "sharkbite 2 calculator, sb2 calculator, sharkbite 2 trade calculator, sharkbite 2 values, calculadora sharkbite 2"
+  }
+  </script>
+</head>
+<body>
+  <div class="lang-prompt-modal" id="langPromptModal" style="display: none;">
+    <div class="lang-prompt-content">
+      <img class="logo" id="langLogo" src="images/logo.webp" alt="SharkBite 2 Logo" loading="lazy" onerror="this.style.display='none'">
+      <div class="lang-prompt-title" id="langPromptTitle">Select Language / Seleccionar Idioma</div>
+      <select id="langPromptSelect" class="lang-prompt-select">
+        <option value="en" selected>English</option>
+        <option value="es">Español</option>
+      </select>
+      <button class="lang-prompt-btn" id="langPromptBtn">Confirm / Confirmar</button>
+    </div>
+  </div>
+  <div class="container" id="mainContent" style="display: none;">
+    <header>
+      <img class="logo" id="logo" src="images/logo.webp" alt="SharkBite 2 Logo" loading="lazy" onerror="this.style.display='none'">
+      <div class="header-content">
+        <h1 id="mainTitle">SHARKBITE 2</h1>
+        <div class="subtitle" id="mainSubtitle">TRADE CALCULATOR</div>
+      </div>
+      <div class="header-buttons">
+        <button class="credits-btn" id="creditsBtn">Credits</button>
+        <button id="openMiniBtn" class="credits-btn">📱 Mini</button>
+        <select id="langSelect" class="lang-select">
+          <option value="en" selected>English</option>
+          <option value="es">Español</option>
+        </select>
+      </div>
+    </header>
+    <div class="main-layout">
+      <div class="card">
+        <div class="offers-grid">
+          <div class="offer-panel">
+            <div class="offer-header">
+              <div class="offer-title" id="yourOfferTitle">YOUR OFFER</div>
+              <button class="add-btn" id="addYourBtn" aria-label="Add to your offer">+</button>
+            </div>
+            <div class="items-list" id="yourList"></div>
+            <div class="offer-footer">
+              <div style="color: var(--text-secondary);" id="yourCountLabel"></div>
+              <div class="footer-value" id="yourValueLabel"></div>
+            </div>
+          </div>
+          <div class="offer-panel">
+            <div class="offer-header">
+              <div class="offer-title" id="theirOfferTitle">THEIR OFFER</div>
+              <button class="add-btn" id="addTheirBtn" aria-label="Add to their offer">+</button>
+            </div>
+            <div class="items-list" id="theirList"></div>
+            <div class="offer-footer">
+              <div style="color: var(--text-secondary);" id="theirCountLabel"></div>
+              <div class="footer-value" id="theirValueLabel"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="card summary-panel">
+        <div class="summary-row">
+          <div class="summary-label" id="summaryTheirLabel">Their Total</div>
+          <div class="summary-value" id="theirTotal">0</div>
+        </div>
+        <div class="summary-row">
+          <div class="summary-label" id="summaryYourLabel">Your Total</div>
+          <div class="summary-value" id="yourTotal">0</div>
+        </div>
+        <div class="analysis-boxes" id="analysisBoxes"></div>
+        <button class="action-btn btn-secondary" id="clearBtn">Clear All</button>
+      </div>
+    </div>
+    <div class="modal-backdrop" id="modal">
+      <div class="modal-content">
+        <div class="modal-header">
+          <div class="modal-title" id="modalTitle">Select Item</div>
+          <div class="modal-controls">
+            <input type="text" id="searchInput" class="search-input" placeholder="Search items..." aria-label="Search items">
+            <select id="categoryFilter" class="filter-select" aria-label="Filter by category"></select>
+            <select id="sortSelect" class="sort-select" aria-label="Sort items">
+              <option value="price-high">Price: High to Low</option>
+              <option value="price-low">Price: Low to High</option>
+              <option value="demand">Demand: High to Low</option>
+              <option value="name">Name: A-Z</option>
+            </select>
+            <button class="close-btn" id="closeBtn" aria-label="Close modal">Close</button>
+          </div>
+        </div>
+        <div class="modal-body">
+          <div class="catalog-grid" id="catalogGrid"></div>
+        </div>
+      </div>
+    </div>
+    <div class="detail-modal" id="detailModal">
+      <div class="detail-content">
+        <img class="detail-img" id="detailImg" src="" alt="" loading="lazy">
+        <div class="detail-title" id="detailTitle"></div>
+        <div class="detail-info-header" id="detailCategoryHeader">Category:</div>
+        <div class="detail-info" id="detailCategory"></div>
+        <div class="detail-info-header" id="detailDemandHeader">Demand:</div>
+        <div class="detail-info" id="detailDemand"></div>
+        <div class="detail-info-header" id="detailRarityHeader">Supply:</div>
+        <div class="detail-info" id="detailRarity"></div>
+        <div class="detail-info-header" id="detailStabilityHeader">Stability:</div>
+        <div class="detail-info" id="detailStability"></div>
+        <div class="detail-info-header" id="detailAvailabilityHeader">Availability:</div>
+        <div class="detail-info" id="detailAvailability"></div>
+        <div class="detail-info-header" id="detailNotesHeader">Notes:</div>
+        <div class="detail-info" id="detailNotes"></div>
+        <div class="detail-info-header" id="detailPriceHeader">Price:</div>
+        <div class="detail-price" id="detailPrice"></div>
+        <button class="close-btn" id="detailCloseBtn" aria-label="Close detail">Close</button>
+      </div>
+    </div>
+    <div class="changelog-modal" id="changelogModal">
+      <div class="changelog-content">
+        <div class="changelog-header">
+          <div class="changelog-title" id="changelogTitle">Changelog</div>
+        </div>
+        <div class="changelog-body" id="changelogBody"></div>
+        <div class="changelog-footer">
+          <button class="ok-btn" id="changelogOkBtn">OK</button>
+          <button class="hide-changelog-btn" id="hideChangelogBtn">Do Not Show Again</button>
+        </div>
+      </div>
+    </div>
+    <div class="credits-modal" id="creditsModal">
+      <div class="credits-content">
+        <div class="credits-header">
+          <div class="credits-title" id="creditsTitle">Credits</div>
+        </div>
+        <div class="credits-body" id="creditsBody">
+          <div class="credits-section">
+            <div class="credits-section-title">Developer</div>
+            <div id="developersList"></div>
+          </div>
+          <div class="credits-section">
+            <div class="credits-section-title">Staff Members</div>
+            <div id="staffMembersList"></div>
+          </div>
+          <div class="credits-section">
+            <div class="credits-section-title">Value Team</div>
+            <div id="valueTeamList"></div>
+          </div>
+          <div class="credits-section">
+            <div class="credits-section-title">Values Calculator</div>
+            <div id="valuesCalculatorList"></div>
+          </div>
+          <div class="credits-section">
+            <div class="credits-section-title">Contributors</div>
+            <div id="contributorsList"></div>
+          </div>
+          <div class="credits-section">
+            <div class="credits-section-title">QA Testers</div>
+            <div id="qaTestersList"></div>
+          </div>
+        </div>
+        <div class="credits-footer">
+          <button class="close-btn" id="creditsCloseBtn">Close</button>
+        </div>
+      </div>
+    </div>
+    <div class="confirm-modal" id="confirmModal">
+      <div class="confirm-content">
+        <div class="confirm-title" id="confirmTitle">Are you sure?</div>
+        <div class="confirm-message" id="confirmMessage">The changelog will no longer be displayed when you visit this site.</div>
+        <div class="confirm-buttons">
+          <button class="confirm-yes" id="confirmYes">Yes</button>
+          <button class="confirm-no" id="confirmNo">No</button>
+        </div>
+      </div>
+    </div>
+    <div class="discord-section">
+      <div class="discord-title">Servers</div>
+      <div class="discord-links">
+        <a href="https://discord.gg/d9EQXm8" class="discord-link abracadabra-btn" target="_blank" rel="noopener">
+          <img src="images/abra.webp" alt="Abracadabra" class="discord-img">
+          Abracadabra server
+        </a>
+        <a href="https://discord.gg/4fx8rggKCz" class="discord-link trade-btn" target="_blank" rel="noopener">
+          <img src="images/trade.webp" alt="Sb2 trade empire" class="discord-img">
+          Sb2 trade empire server
+        </a>
+      </div>
+    </div>
+    <div style="margin-top: 20px; text-align: center; font-size: 12px; color: var(--text-secondary);">
+      <a href="pr.html" style="color: var(--text-secondary); text-decoration: none;">Privacy Policy</a> · 
+      <a href="trm.html" style="color: var(--text-secondary); text-decoration: none;">Terms of Service</a>
+    </div>
+  </div>
+  <script src="javascript/script.js"></script>
+</body>
+</html>
