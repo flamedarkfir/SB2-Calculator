@@ -82,6 +82,7 @@ h1 {
   display: flex;
   gap: 10px;
   align-items: center;
+  flex-wrap: wrap;
 }
 
 .credits-btn {
@@ -99,6 +100,17 @@ h1 {
 .credits-btn:hover {
   border-color: var(--accent-blue);
   transform: translateY(-2px);
+}
+
+#openMiniBtn {
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  border: none;
+  color: white;
+}
+
+#openMiniBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(59, 130, 246, 0.3);
 }
 
 .lang-select {
@@ -588,8 +600,8 @@ h1 {
 }
 
 @keyframes fadeIn {
-  from { opacity: 0; }
-  to { opacity: 1; }
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .modal-header {
@@ -1369,14 +1381,19 @@ h1 {
   }
   .header-buttons {
     flex-direction: row !important;
-    width: 100%;
+    flex-wrap: wrap;
     justify-content: center;
-    gap: 10px;
+    gap: 8px;
   }
   .credits-btn,
   .lang-select {
-    width: auto !important;
-    min-width: 120px;
+    flex: 0 1 auto;
+    min-width: 90px;
+    padding: 8px 10px;
+    font-size: 12px;
+  }
+  #openMiniBtn {
+    min-width: 70px;
   }
   .logo {
     width: 50px;
