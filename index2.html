@@ -5,19 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="google-site-verification" content="8cBecdoenie3AFZ1jj0BZOUSyeKFcCCjvrcEUk6Wq5c">
   <title>SB2 Calculator</title>
-  <meta name="description" content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly and make smarter trading decisions.">
+  <meta name="description" content="Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly and make smarter trading decisions.">
   <meta name="keywords" content="SharkBite 2, Sharkbite 2 calculator, calculadora sharkbite 2, sharkbite 2 trade calculator, calculadora de tradeos, roblox sharkbite 2, sharkbite 2 trading, sharkbite 2 values, sharkbite 2 value list, sb2 calculator">
   <meta name="author" content="SharkBite 2 Community">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="canonical" href="https://sharkbite2calculator.netlify.app/">
+  <link rel="canonical" href="https://calculator.sharkbite2.workers.dev/">
   <meta name="theme-color" content="#3b82f6">
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://sharkbite2calculator.netlify.app/">
+  <meta property="og:url" content="https://calculator.sharkbite2.workers.dev/">
   <meta property="og:site_name" content="SB2 Calculator">
   <meta property="og:title" content="SB2 Calculator">
-  <meta property="og:description" content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
-  <meta property="og:image" content="https://sharkbite2calculator.netlify.app/images/logo.webp">
-  <meta property="og:image:secure_url" content="https://sharkbite2calculator.netlify.app/images/logo.webp">
+  <meta property="og:description" content="Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
+  <meta property="og:image" content="https://calculator.sharkbite2.workers.dev/images/logo.webp">
+  <meta property="og:image:secure_url" content="https://calculator.sharkbite2.workers.dev/images/logo.webp">
   <meta property="og:image:type" content="image/webp">
   <meta property="og:image:width" content="512">
   <meta property="og:image:height" content="512">
@@ -25,10 +25,10 @@
   <meta property="og:locale" content="en_US">
   <meta property="og:locale:alternate" content="es_ES">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://sharkbite2calculator.netlify.app/">
+  <meta name="twitter:url" content="https://calculator.sharkbite2.workers.dev/">
   <meta name="twitter:title" content="SB2 Calculator">
   <meta name="twitter:description" content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
-  <meta name="twitter:image" content="https://sharkbite2calculator.netlify.app/images/logo.webp">
+  <meta name="twitter:image" content="https://calculator.sharkbite2.workers.dev/images/logo.webp">
   <meta name="twitter:image:alt" content="SB2 Calculator Logo">
   <link rel="icon" type="image/x-icon" href="images/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="images/logo.webp">
@@ -49,9 +49,9 @@
     "@type": "WebApplication",
     "name": "SB2 Calculator",
     "alternateName": ["SharkBite 2 Calculator", "Calculadora SharkBite 2", "SB2 Trade Calculator", "SharkBite 2 Trade Calculator"],
-    "url": "https://sharkbite2calculator.netlify.app/",
-    "logo": "https://sharkbite2calculator.netlify.app/images/logo.webp",
-    "image": "https://sharkbite2calculator.netlify.app/images/logo.webp",
+    "url": "https://calculator.sharkbite2.workers.dev/",
+    "logo": "https://calculator.sharkbite2.workers.dev/images/logo.webp",
+    "image": "https://calculator.sharkbite2.workers.dev/images/logo.webp",
     "description": "Free SharkBite 2 Trade Calculator with real-time values and demand analysis. Compare trades instantly and make smart trading decisions.",
     "applicationCategory": "GameApplication",
     "operatingSystem": "Web Browser",
@@ -86,7 +86,9 @@
       </div>
       <div class="header-buttons">
         <button class="credits-btn" id="creditsBtn">Credits</button>
-        <button id="openMiniBtn" class="credits-btn">📱 Mini</button>
+        <button class="credits-btn" id="changelogBtn">Changelog</button>
+        <button class="credits-btn" id="calcChangelogBtn">Calc Updates</button>
+        <button id="openMiniBtn" class="credits-btn">Mini</button>
         <select id="langSelect" class="lang-select">
           <option value="en" selected>English</option>
           <option value="es">Español</option>
@@ -184,6 +186,17 @@
         <div class="changelog-footer">
           <button class="ok-btn" id="changelogOkBtn">OK</button>
           <button class="hide-changelog-btn" id="hideChangelogBtn">Do Not Show Again</button>
+        </div>
+      </div>
+    </div>
+    <div class="changelog-modal" id="calculatorChangelogModal">
+      <div class="changelog-content">
+        <div class="changelog-header">
+          <div class="changelog-title" id="calculatorChangelogTitle">Calculator Updates</div>
+        </div>
+        <div class="changelog-body" id="calculatorChangelogBody"></div>
+        <div class="changelog-footer">
+          <button class="ok-btn" id="calculatorChangelogOkBtn">OK</button>
         </div>
       </div>
     </div>
