@@ -5,4 +5,4 @@ Disallow: /assets/
 Disallow: /scripts/
 Disallow: /styles/
 
-Sitemap: https://sharkbite2calculator.netlify.app/sitemap.xml
+Sitemap: https://calculator.sharkbite2.workers.dev/sitemap.xml
