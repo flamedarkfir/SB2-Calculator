@@ -225,10 +225,10 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 315000,
+      "price": 350000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
@@ -262,16 +262,16 @@
       },
       "price": 315000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "Épico",
-        "en": "Epic"
+        "es": "Escaso",
+        "en": "Scarce"
       },
       "stability": {
         "es": "Estable",
@@ -295,10 +295,10 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 240000,
+      "price": 300000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Sobre el Promedio",
+        "en": "Above Average"
       },
       "availability": {
         "es": "Limitado",
@@ -309,8 +309,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -340,12 +340,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Escaso",
+        "en": "Scarce"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -365,10 +365,10 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 175000,
+      "price": 180000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
@@ -414,8 +414,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -437,8 +437,8 @@
       },
       "price": 90000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
