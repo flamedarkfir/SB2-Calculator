@@ -925,22 +925,22 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 815000,
+      "price": 825000,
       "demand": {
-        "es": "Sobre el promedio",
-        "en": "Above Average"
+        "es": "Bajo el promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Escaso",
+        "en": "Scarce"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -962,20 +962,20 @@
       },
       "price": 125000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Bajo el Promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -997,20 +997,20 @@
       },
       "price": 90000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Bajo el Promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1040,12 +1040,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1075,12 +1075,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1110,12 +1110,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1145,12 +1145,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Poco Común",
+        "en": "Uncommon"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1170,22 +1170,22 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 4000,
+      "price": 3000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1215,12 +1215,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Común",
+        "en": "Common"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1258,7 +1258,7 @@
         "en": "None"
       },
       "isCollector": false,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "mr",
