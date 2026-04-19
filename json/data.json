@@ -4400,12 +4400,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -4425,7 +4425,7 @@
         "es": "Total de 19168 existen",
         "en": "Total of 19168 exist"
       },
-      "price": 25000,
+      "price": 35000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (c)"
@@ -4435,12 +4435,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Épico"
+        "en": "Epic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -4460,22 +4460,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 12500,
+      "price": 4000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Común",
+        "en": "Common"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -4513,7 +4513,7 @@
         "en": "None"
       },
       "isCollector": true,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "shl",
@@ -4548,7 +4548,7 @@
         "en": "None"
       },
       "isCollector": true,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "np",
@@ -4583,7 +4583,7 @@
         "en": "None"
       },
       "isCollector": true,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "bws",
@@ -4618,7 +4618,7 @@
         "en": "None"
       },
       "isCollector": true,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "cc",
@@ -4635,10 +4635,10 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 9000,
+      "price": 3500,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
@@ -4670,22 +4670,22 @@
         "es": "Total de 352560 existen",
         "en": "Total of 352560 exist"
       },
-      "price": 8000,
+      "price": 7000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -4705,22 +4705,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 8000,
+      "price": 4000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Común",
+        "en": "Common"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
