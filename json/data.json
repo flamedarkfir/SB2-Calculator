@@ -17,12 +17,12 @@
       },
       "price": 13000000,
       "demand": {
-        "es": "Alta",
-        "en": "High"
+        "es": "Bajo el promedio",
+        "en": "Below Average"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible solo en intercambios",
+        "en": "Available only in trades"
       },
       "rarity": {
         "es": "Mítico",
@@ -52,20 +52,20 @@
       },
       "price": 4200000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Sobre el promedio",
+        "en": "Above Average"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible solo en intercambios",
+        "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Epico",
+        "en": "Epic"
       },
       "stability": {
-        "es": "Declinante",
-        "en": "Declining"
+        "es": "Bien",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -87,12 +87,12 @@
       },
       "price": 3650000,
       "demand": {
-        "es": "Sobre el promedio",
-        "en": "Above Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible solo en intercambios",
+        "en": "Available only in trades"
       },
       "rarity": {
         "es": "Épico",
@@ -126,16 +126,16 @@
         "en": "Below Average"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible solo en intercambios",
+        "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Moderado",
+        "en": "Moderate"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Declinante",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -152,21 +152,21 @@
       },
       "image": "hydro_tank.webp",
       "notes": {
-        "es": "Edición limitada",
-        "en": "Limited edition"
+        "es": "El Hydro Tank se obtuvo mediante un Código de Juguete Nerf (lanzado en 2022) y todavía se puede conseguir si compras el juguete físico.",
+        "en": "The Hydro Tank was obtained via a Nerf Toy Code (released in 2022) and is still obtainable if you purchase the physical toy."
       },
       "price": 500000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Baja",
+        "en": "Low"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
-        "es": "Escaso",
-        "en": "Scarce"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
         "es": "Cambio constante",
@@ -187,21 +187,21 @@
       },
       "image": "bunny_tank.webp",
       "notes": {
-        "es": "Edición limitada",
-        "en": "Limited edition"
+        "es": "El Bunny Tank se obtuvo por 4,000 huevos en el Evento de Pascua 2024.",
+        "en": "The Bunny Tank was obtained for 4,000 eggs during the 2024 Easter Event."
       },
-      "price": 320000,
+      "price": 400000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Sobre el promedio",
+        "en": "Above average"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible solo en intercambios",
+        "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Epico",
+        "en": "Epic"
       },
       "stability": {
         "es": "Cambio constante",
