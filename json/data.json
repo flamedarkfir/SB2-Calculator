@@ -12,10 +12,10 @@
       },
       "image": "hmhs_britannic.webp",
       "notes": {
-        "es": "Edición limitada",
-        "en": "Limited edition"
+        "es": "El HMHS Britannic costó 120,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2023.",
+        "en": "The HMHS Britannic cost 120,000 shark teeth and was obtainable during the 2023 Christmas Event."
       },
-      "price": 16500000,
+      "price": 13000000,
       "demand": {
         "es": "Alta",
         "en": "High"
@@ -47,10 +47,10 @@
       },
       "image": "hms_olympic.webp",
       "notes": {
-        "es": "Edición limitada",
-        "en": "Limited edition"
+        "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
+        "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event. "
       },
-      "price": 4000000,
+      "price": 4200000,
       "demand": {
         "es": "Media",
         "en": "Medium"
@@ -82,10 +82,10 @@
       },
       "image": "rgb_turret_sleigh.webp",
       "notes": {
-        "es": "Se obtuvo en la navidad de 2023, existen 3,000 en total.",
-        "en": "Obtained during Christmas 2023. There are only 3,000 in total."
+        "es": "El RGB Turret Sleigh se obtuvo por 5,000 regalos en el Evento de Navidad 2023 y solo cuenta con 3,000 copias.",
+        "en": "The RGB Turret Sleigh was obtained for 5,000 presents during the 2023 Christmas Event and only has 3,000 copies."
       },
-      "price": 3000000,
+      "price": 3650000,
       "demand": {
         "es": "Sobre el promedio",
         "en": "Above Average"
@@ -117,10 +117,10 @@
       },
       "image": "arctic_assault_boat.webp",
       "notes": {
-        "es": "Edición limitada",
-        "en": "Limited edition"
+        "es": "El Arctic Assault Boat se obtuvo por 1,500 regalos en el Evento de Navidad 2024.",
+        "en": "The Arctic Assault Boat was obtained for 1,500 presents during the 2024 Christmas Event."
       },
-      "price": 1225000,
+      "price": 1350000,
       "demand": {
         "es": "Bajo el promedio",
         "en": "Below Average"
