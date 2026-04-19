@@ -470,10 +470,10 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 65000,
+      "price": 75000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
@@ -484,8 +484,8 @@
         "en": "Moderate"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -505,7 +505,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 40000,
+      "price": 22000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -515,12 +515,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Moderado",
-        "en": "Moderate"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -577,8 +577,8 @@
       },
       "price": 25000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Baja",
+        "en": "Low"
       },
       "availability": {
         "es": "Limitado",
@@ -645,7 +645,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 10000,
+      "price": 9000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -680,7 +680,7 @@
         "es": "Total de 405,770 existen",
         "en": "Total of 405,770 Exist"
       },
-      "price": 18000,
+      "price": 20000,
       "demand": {
         "es": "Bajo el promedio",
         "en": "Below Average"
@@ -690,8 +690,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Abundante",
-        "en": "Abundant"
+        "es": "Común",
+        "en": "Common"
       },
       "stability": {
         "es": "Cambio constante",
@@ -760,8 +760,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Común",
-        "en": "Common"
+        "es": "Poco Común",
+        "en": "Uncommon"
       },
       "stability": {
         "es": "Estable",
@@ -785,7 +785,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 12500,
+      "price": 13000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -820,7 +820,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 8000,
+      "price": 10000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -855,7 +855,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 5500,
+      "price": 6000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -890,7 +890,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 3000,
+      "price": 4000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
