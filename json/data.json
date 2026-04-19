@@ -1281,8 +1281,8 @@
         "en": "Above Average (C)"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
         "es": "Mítico",
@@ -1316,8 +1316,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
         "es": "Épico",
@@ -1351,8 +1351,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
         "es": "Legendario",
@@ -1386,8 +1386,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
         "es": "Legendario",
@@ -1421,8 +1421,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
         "es": "Legendario",
@@ -1456,8 +1456,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
         "es": "Legendario",
@@ -1526,8 +1526,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
         "es": "Legendario",
@@ -1561,16 +1561,16 @@
         "en": "Very Low"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1596,16 +1596,16 @@
         "en": "Very Low"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1631,16 +1631,16 @@
         "en": "Very Low"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1666,16 +1666,16 @@
         "en": "Very Low"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio Constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1695,22 +1695,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 17500,
+      "price": 17000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1736,16 +1736,16 @@
         "en": "Very Low"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio Constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1765,22 +1765,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 12500,
+      "price": 12000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio Constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1800,22 +1800,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 10000,
+      "price": 9000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "No Limitado",
+        "en": "Non Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio Constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
