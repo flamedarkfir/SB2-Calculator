@@ -24,7 +24,8 @@
       creditsBtn: 'Credits', creditsTitle: 'Credits',
       confirmTitle: 'Are you sure?', confirmMessage: 'The changelog will no longer be displayed when you visit this site.',
       notAvailable: 'Not available', valuePending: 'Value pending', valuePendingCategory: 'Value Pending Items',
-      errorLoading: 'Error loading data. Please refresh.'
+      errorLoading: 'Error loading data. Please refresh.',
+      showAlways: 'Show on startup'
     },
     es: {
       mainTitle: 'SHARKBITE 2', mainSubtitle: 'CALCULADORA DE TRADEOS',
@@ -45,7 +46,8 @@
       creditsBtn: 'Créditos', creditsTitle: 'Créditos',
       confirmTitle: '¿Estás seguro?', confirmMessage: 'El registro de cambios no se mostrará más cuando visites este sitio.',
       notAvailable: 'No disponible', valuePending: 'Valor pendiente', valuePendingCategory: 'Valor Pendiente',
-      errorLoading: 'Error al cargar datos. Refresca.'
+      errorLoading: 'Error al cargar datos. Refresca.',
+      showAlways: 'Mostrar al iniciar'
     }
   };
 
@@ -125,7 +127,7 @@
     document.getElementById('closeBtn').textContent = t.closeBtn;
     document.getElementById('changelogTitle').textContent = t.changelogTitle;
     document.getElementById('changelogOkBtn').textContent = t.closeBtn;
-    document.getElementById('hideChangelogBtn').textContent = t.hideChangelog;
+    document.getElementById('hideChangelogBtn').textContent = localStorage.getItem('hideChangelog') === 'true' ? t.showAlways : t.hideChangelog;
     document.getElementById('detailCloseBtn').textContent = t.closeBtn;
     document.getElementById('detailCategoryHeader').textContent = t.detailCategoryHeader;
     document.getElementById('detailDemandHeader').textContent = t.detailDemandHeader;
@@ -219,9 +221,10 @@
     }
   }
 
-  function loadChangelog() {
-    if (localStorage.getItem('hideChangelog') === 'true') return;
+  function loadChangelog(manual = false) {
+    if (!manual && localStorage.getItem('hideChangelog') === 'true') return;
     if (!state.changelogData) return;
+    const t = translations[state.currentLang];
     const text = state.changelogData.entries[state.currentLang];
     const processText = (t) => t.split('\n').map(line => {
       line = line.replace(/:([a-zA-Z0-9_]+):/g, (m, f) => `<img class="emoji" src="images/${f}.webp" alt="${f}" style="vertical-align:middle;">`);
@@ -229,6 +232,12 @@
       return line;
     }).join('\n');
     document.getElementById('changelogBody').innerHTML = `<div class="changelog-text">${processText(text)}</div>`;
+    const hideBtn = document.getElementById('hideChangelogBtn');
+    if (localStorage.getItem('hideChangelog') === 'true') {
+      hideBtn.textContent = t.showAlways;
+    } else {
+      hideBtn.textContent = t.hideChangelog;
+    }
     document.getElementById('changelogModal').style.display = 'flex';
   }
 
@@ -608,8 +617,8 @@
     document.getElementById('creditsBtn').addEventListener('click', () => { document.getElementById('creditsModal').style.display = 'flex'; loadCredits(); });
     document.getElementById('creditsCloseBtn').addEventListener('click', () => document.getElementById('creditsModal').style.display = 'none');
     document.getElementById('changelogBtn').addEventListener('click', () => {
-      if (state.changelogData) loadChangelog();
-      else loadData().then(() => loadChangelog());
+      if (state.changelogData) loadChangelog(true);
+      else loadData().then(() => loadChangelog(true));
     });
     document.getElementById('calcChangelogBtn').addEventListener('click', () => {
       if (state.calculatorChangelogData) showCalculatorChangelog();
@@ -628,8 +637,29 @@
     document.getElementById('closeBtn').addEventListener('click', closeModal);
     document.getElementById('detailCloseBtn').addEventListener('click', closeDetailModal);
     document.getElementById('changelogOkBtn').addEventListener('click', () => document.getElementById('changelogModal').style.display = 'none');
-    document.getElementById('hideChangelogBtn').addEventListener('click', () => document.getElementById('confirmModal').style.display = 'flex');
-    document.getElementById('confirmYes').addEventListener('click', () => { localStorage.setItem('hideChangelog', 'true'); document.getElementById('changelogModal').style.display = 'none'; document.getElementById('confirmModal').style.display = 'none'; });
+    document.getElementById('hideChangelogBtn').addEventListener('click', () => {
+      const t = translations[state.currentLang];
+      if (localStorage.getItem('hideChangelog') === 'true') {
+        document.getElementById('confirmTitle').textContent = state.currentLang === 'es' ? '¿Mostrar siempre?' : 'Show always?';
+        document.getElementById('confirmMessage').textContent = state.currentLang === 'es' ? 'El changelog se mostrará cada vez que visites el sitio.' : 'The changelog will be shown every time you visit the site.';
+      } else {
+        document.getElementById('confirmTitle').textContent = t.confirmTitle;
+        document.getElementById('confirmMessage').textContent = t.confirmMessage;
+      }
+      document.getElementById('confirmModal').style.display = 'flex';
+    });
+    document.getElementById('confirmYes').addEventListener('click', () => {
+      const t = translations[state.currentLang];
+      if (localStorage.getItem('hideChangelog') === 'true') {
+        localStorage.removeItem('hideChangelog');
+        document.getElementById('hideChangelogBtn').textContent = t.hideChangelog;
+      } else {
+        localStorage.setItem('hideChangelog', 'true');
+        document.getElementById('hideChangelogBtn').textContent = t.showAlways;
+      }
+      document.getElementById('changelogModal').style.display = 'none';
+      document.getElementById('confirmModal').style.display = 'none';
+    });
     document.getElementById('confirmNo').addEventListener('click', () => document.getElementById('confirmModal').style.display = 'none');
     document.getElementById('searchInput').addEventListener('input', filterAndSortCatalog);
     document.getElementById('categoryFilter').addEventListener('change', filterAndSortCatalog);
