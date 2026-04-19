@@ -4075,18 +4075,18 @@
         "es": "Se desbloquea en cualquier cofre",
         "en": "Unlocked from any chest"
       },
-      "price": 70000,
+      "price": 27000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Muy Baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Disponible",
         "en": "Available"
       },
       "rarity": {
-        "es": "Escaso",
-        "en": "Scarce"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
         "es": "Cambio constante",
@@ -4110,22 +4110,22 @@
         "es": "Se desbloquea en Cofres legendarios o míticos",
         "en": "Unlocked from Legendary or Mythic chests"
       },
-      "price": 2500000,
+      "price": 750000,
       "demand": {
-        "es": "Sobre el promedio (C)",
-        "en": "Above Average (c)"
+        "es": "Muy Baja (C)",
+        "en": "Very Low (C)"
       },
       "availability": {
         "es": "Disponible",
         "en": "Available"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es"id"Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Declinante",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
