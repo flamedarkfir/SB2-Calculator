@@ -1359,7 +1359,7 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Fluctuando",
+        "es": "Cambio constante",
         "en": "Fluctuating"
       },
       "isCollector": true,
@@ -1380,22 +1380,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 325000,
+      "price": 300000,
       "demand": {
-        "es": "Bajo el promedio (C)",
-        "en": "Below Average (c)"
+        "es": "Muy baja (C)",
+        "en": "Very Low (C)"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1417,20 +1417,20 @@
       },
       "price": 230000,
       "demand": {
-        "es": "Baja (C)",
-        "en": "Low (c)"
+        "es": "Muy Baja (C)",
+        "en": "Very Low (C)"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambioconstante",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1452,20 +1452,20 @@
       },
       "price": 215000,
       "demand": {
-        "es": "Baja (C)",
-        "en": "Low (c)"
+        "es": "Muy Baja (C)",
+        "en": "Very Low (C)"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1487,20 +1487,20 @@
       },
       "price": 175000,
       "demand": {
-        "es": "Baja (C)",
-        "en": "Low (c)"
+        "es": "Muy Baja (C)",
+        "en": "Very Low (C)"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambioconstante",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1522,20 +1522,20 @@
       },
       "price": 130000,
       "demand": {
-        "es": "Baja (C)",
-        "en": "Low (c)"
+        "es": "Muy Baja (C)",
+        "en": "Very Low (C)"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Cambioconstante",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
