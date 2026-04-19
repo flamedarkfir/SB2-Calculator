@@ -1275,22 +1275,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 1700000,
+      "price": 2500000,
       "demand": {
-        "es": "Media (C)",
-        "en": "Medium (c)"
+        "es": "Sobre el Promedio (C)",
+        "en": "Above Average (C)"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Sobrepagado",
+        "en": "Overpaid For"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1310,22 +1310,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 900000,
+      "price": 825000,
       "demand": {
-        "es": "Media (C)",
-        "en": "Medium (c)"
+        "es": "Muy Baja (C)",
+        "en": "Very Low (C)"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Declinante",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1347,20 +1347,20 @@
       },
       "price": 575000,
       "demand": {
-        "es": "Media (C)",
-        "en": "Medium (c)"
+        "es": "Muy Baja (C)",
+        "en": "Very Low (C)"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
