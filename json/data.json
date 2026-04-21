@@ -911,6 +911,41 @@
       "isValuePending": false
     },
     {
+      "id": "sd25",
+      "name": {
+        "es": "Sleigh 2025",
+        "en": "Sleigh 2025"
+      },
+      "category": {
+        "es": "Bote",
+        "en": "Boat"
+      },
+      "image": "sleigh_2025.webp",
+      "notes": {
+        "es": "El Sleigh 2025 se obtuvo por 10 regalos en el Evento de Navidad 2025.",
+        "en": "The Sleigh 2025 was obtained for 10 presents in the 2025 Christmas Event."
+      },
+      "price": 4000,
+      "demand": {
+        "es": "Muy baja",
+        "en": "Very Low"
+      },
+      "availability": {
+        "es": "Disponible solo en intercambios"",
+        "en": "Available only in trades"
+      },
+      "rarity": {
+        "es": "Abundante",
+        "en": "Abundant"
+      },
+      "stability": {
+        "es": "Estable",
+        "en": "Stable"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
       "id": "elo",
       "name": {
         "es": "Eggsplatter Lock-On",
