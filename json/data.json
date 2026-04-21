@@ -83,7 +83,7 @@
       "image": "rgb_turret_sleigh.webp",
       "notes": {
         "es": "El RGB Turret Sleigh se obtuvo por 5,000 regalos en el Evento de Navidad 2023 y solo cuenta con 3,000 copias.",
-        "en": "The RGB Turret Sleigh was obtained for 5,000 presents during the 2023 Christmas Event and only has 3,000 copies."
+        "en": "The RGB Turret Sleigh was obtained for 5,000 gifts in the 2023 Christmas Event and only has 3,000 copies."
       },
       "price": 3650000,
       "demand": {
@@ -117,8 +117,8 @@
       },
       "image": "arctic_assault_boat.webp",
       "notes": {
-        "es": "El Arctic Assault Boat se obtuvo por 1,500 regalos en el Evento de Navidad 2024.",
-        "en": "The Arctic Assault Boat was obtained for 1,500 presents during the 2024 Christmas Event."
+        "es": "El Arctic Assault Boat se obtuvo por 5,000 regalos en el Evento de Navidad 2024.",
+        "en": "The Arctic Assault Boat was obtained for 5,000 gifts in the 2024 Christmas Event."
       },
       "price": 1350000,
       "demand": {
@@ -152,8 +152,8 @@
       },
       "image": "hydro_tank.webp",
       "notes": {
-        "es": "El Hydro Tank se obtuvo mediante un Código de Juguete Nerf (lanzado en 2022) y todavía se puede conseguir si compras el juguete físico.",
-        "en": "The Hydro Tank was obtained via a Nerf Toy Code (released in 2022) and is still obtainable if you purchase the physical toy."
+        "es": "El Hydro Tank se obtiene mediante un Código de Juguete Nerf.",
+        "en": "The Hydro Tank is obtained through a Nerf Toy Code."
       },
       "price": 500000,
       "demand": {
@@ -972,6 +972,41 @@
       "rarity": {
         "es": "Escaso",
         "en": "Scarce"
+      },
+      "stability": {
+        "es": "Cambio constante",
+        "en": "Fluctuating"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
+      "id": "gfl",
+      "name": {
+        "es": "Gift Launcher",
+        "en": "Gift Launcher"
+      },
+      "category": {
+        "es": "Armería",
+        "en": "Armory"
+      },
+      "image": "gift_Launcher.webp",
+      "notes": {
+        "es": "El Gift Launcher se obtuvo por 1,000 regalos en el Evento de Navidad 2025.",
+        "en": "The Gift Launcher was obtained for 1,000 gifts in the Christmas Event 2025."
+      },
+      "price": 65000,
+      "demand": {
+        "es": "Media",
+        "en": "Medium"
+      },
+      "availability": {
+        "es": "Disponible solo en intercambios",
+        "en": "Available only in trades"
+      },
+      "rarity": {
+        "es": "Moderado",
+        "en": "Moderate"
       },
       "stability": {
         "es": "Cambio constante",
