@@ -10744,6 +10744,111 @@
       },
       "isCollector": false,
       "isValuePending": true
+    },
+    {
+      "id": "hsb",
+      "name": {
+        "es": "Christmas hyper speed boat",
+        "en": "Christmas hyper speed boat "
+      },
+      "category": {
+        "es": "Bote",
+        "en": "Boat"
+      },
+      "image": "christmashyperspeedboat .webp",
+      "notes": {
+        "es": "El Christmas Hyper Speed Boat se obtuvo por 4,000 regalos en el Evento de Navidad 2025.",
+        "en": "The Christmas Hyper Speed Boat was obtained for 4,000 presents in the 2025 Christmas Event."
+      },
+      "price": 570000,
+      "demand": {
+        "es": "Bajo el promedio",
+        "en": "Below Average"
+      },
+      "availability": {
+        "es": "Disponible solo en intercambios",
+        "en": "Available only in trades"
+      },
+      "rarity": {
+        "es": "Raro",
+        "en": "Rare"
+      },
+      "stability": {
+        "es": "Cambio constante",
+        "en": "Fluctuating"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
+      "id": "stb",
+      "name": {
+        "es": "Steam Train Boat",
+        "en": "Steam Train Boat"
+      },
+      "category": {
+        "es": "Bote",
+        "en": "Boat"
+      },
+      "image": "steamtrainboat.webp",
+      "notes": {
+        "es": "El Steam Train Boat se obtuvo por 350 regalos en el Evento de Navidad 2025.",
+        "en": "The Steam Train Boat was obtained for 350 presents in the 2025 Christmas Event."
+      },
+      "price": 25000,
+      "demand": {
+        "es": "Baja",
+        "en": "Low"
+      },
+      "availability": {
+        "es": "Disponible solo en intercambios",
+        "en": "Available only in trades"
+      },
+      "rarity": {
+        "es": "Común",
+        "en": "Common"
+      },
+      "stability": {
+        "es": "Cambio constante",
+        "en": "Fluctuating"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
+      "id": "sdbb",
+      "name": {
+        "es": "Santa Duckling",
+        "en": "Santa Duckling"
+      },
+      "category": {
+        "es": "Bote",
+        "en": "Boat"
+      },
+      "image": "santaduckling.webp",
+      "notes": {
+        "es": "El Santa Duckling se obtuvo por 100 regalos en el Evento de Navidad 2025.",
+        "en": "The Santa Duckling was obtained for 100 presents in the 2025 Christmas Event."
+      },
+      "price": 15000,
+      "demand": {
+        "es": "Bajo el promedio",
+        "en": "Below Average"
+      },
+      "availability": {
+        "es": "Disponible solo en intercambios",
+        "en": "Available only in trades"
+      },
+      "rarity": {
+        "es": "Poco común",
+        "en": "Uncommon"
+      },
+      "stability": {
+        "es": "Bien",
+        "en": "Doing Well"
+      },
+      "isCollector": false,
+      "isValuePending": false
     }
   ],
   "categories": [
@@ -10791,7 +10896,7 @@
       "es": "**Lista de Valores:** 14-Abril-2026 :TradeIcon:\n\n**Barcosas:**\n:hmhs_britannic: - HMHS Britannic: Suministro de Legendario a Mítico\n:hms_olympic: - HMS Olympic: Valor de 4.1M a 4.2M, Demanda de Media a Sobre el Promedio :greenuparrow:, Estabilidad de Cambio Constante a Bien\n:eggocelerator: - Eggcelerator: Demanda de Media a Sobre el Promedio :greenuparrow:\n\n**Skins de Tiburón:**\n:mosasaurus_rgb_skin: - RGB Mosasaurus: Valor de 2.2M a 2.5M :greenuparrow:, Suministro de Legendario a Mítico\n:shortfin_mako_rgb_skin: - RGB Mako: Valor de 850k a 825k :reddownarrow:, Suministro de Legendario a Épico\n\n**Torretas:**\n:snowman_turret: - Snowman Turret: Demanda de Bajo el Promedio a Baja :reddownarrow:, Suministro de Moderado a Raro\n:hydro_cannon_nerf_shrk_500: - Hydro Cannon: Valor de 375k a 350k :reddownarrow:"
     }
   },
-    "calculatorChangelog": {
+  "calculatorChangelog": {
     "lastUpdated": "2026-04-18",
     "entries": {
       "en": "**Calculator Updates:**\n- Added permanent changelog button\n- Added this calculator-specific changelog\n- Improved search performance\n- Mobile layout optimizations",
