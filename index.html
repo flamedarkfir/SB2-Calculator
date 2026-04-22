@@ -1,269 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="google-site-verification" content="O3pPzEuh9h3tZj916erbz5NmBV1A-QQefwq84lWxl-o">
-  <title>SB2 Calculator</title>
-  <meta name="description" content="Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly and make smarter trading decisions.">
-  <meta name="keywords" content="SharkBite 2, Sharkbite 2 calculator, calculadora sharkbite 2, sharkbite 2 trade calculator, calculadora de tradeos, roblox sharkbite 2, sharkbite 2 trading, sharkbite 2 values, sharkbite 2 value list, sb2 calculator">
-  <meta name="author" content="SharkBite 2 Community">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-  <link rel="canonical" href="https://sb2-calculator.pages.dev/">
-  <meta name="theme-color" content="#3b82f6">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://sb2-calculator.pages.dev/">
-  <meta property="og:site_name" content="SB2 Calculator">
-  <meta property="og:title" content="SB2 Calculator">
-  <meta property="og:description" content="Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
-  <meta property="og:image" content="https://sb2-calculator.pages.dev/images/logo.webp">
-  <meta property="og:image:secure_url" content="https://sb2-calculator.pages.dev/images/logo.webp">
-  <meta property="og:image:type" content="image/webp">
-  <meta property="og:image:width" content="512">
-  <meta property="og:image:height" content="512">
-  <meta property="og:image:alt" content="SB2 Calculator Logo">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:locale:alternate" content="es_ES">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:url" content="https://sb2-calculator.pages.dev/">
-  <meta name="twitter:title" content="SB2 Calculator">
-  <meta name="twitter:description" content="⚡ Official SharkBite 2 Trade Calculator (SB2) with real-time values and demand analysis. Compare trades instantly.">
-  <meta name="twitter:image" content="https://sb2-calculator.pages.dev/images/logo.webp">
-  <meta name="twitter:image:alt" content="SB2 Calculator Logo">
-  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
-  <link rel="icon" type="image/png" sizes="32x32" href="images/logo.webp">
-  <link rel="icon" type="image/png" sizes="16x16" href="images/logo.webp">
-  <link rel="apple-touch-icon" sizes="180x180" href="images/logo.webp">
-  <link rel="shortcut icon" href="images/favicon.ico">
-  <link rel="stylesheet" href="css/styles.css">
-  <style>
-    @media (max-width: 768px) {
-      #openMiniBtn {
-        display: none;
-      }
-    }
-  </style>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebApplication",
-    "name": "SB2 Calculator",
-    "alternateName": ["SharkBite 2 Calculator", "Calculadora SharkBite 2", "SB2 Trade Calculator", "SharkBite 2 Trade Calculator"],
-    "url": "https://sb2-calculator.pages.dev/",
-    "logo": "https://sb2-calculator.pages.dev/images/logo.webp",
-    "image": "https://sb2-calculator.pages.dev/images/logo.webp",
-    "description": "Free SharkBite 2 Trade Calculator with real-time values and demand analysis. Compare trades instantly and make smart trading decisions.",
-    "applicationCategory": "GameApplication",
-    "operatingSystem": "Web Browser",
-    "browserRequirements": "Requires JavaScript",
-    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "ratingCount": "150" },
-    "creator": { "@type": "Organization", "name": "SharkBite 2 Community" },
-    "inLanguage": ["en", "es"],
-    "genre": ["Trading", "Calculator", "Gaming Tool"],
-    "keywords": "sharkbite 2 calculator, sb2 calculator, sharkbite 2 trade calculator, sharkbite 2 values, calculadora sharkbite 2"
-  }
-  </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SharkBite 2 Calculator</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body {
+    min-height:100vh;
+    background: linear-gradient(135deg, #0a0e27, #1a1f4d);
+    background-size: 400% 400%;
+    animation: gradient 25s ease infinite;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-family:system-ui, -apple-system, sans-serif;
+    color:#e6f6ff;
+    overflow:hidden;
+}
+@keyframes gradient { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+
+.particles { position:fixed; inset:0; pointer-events:none; z-index:1; }
+.box { position:relative; z-index:2; text-align:center; width:92%; max-width:580px; }
+
+.logo { width:88px; filter:drop-shadow(0 10px 30px rgba(59,130,246,.5)); animation: float 5s ease-in-out infinite; }
+@keyframes float { 0%,100%{transform:translateY(0)} 50%{transform:translateY(-10px)} }
+
+.title { font-size:clamp(1.85rem, 6vw, 3rem); font-weight:700; color:#3b82f6; margin:12px 0 4px; letter-spacing:-0.02em; animation: glow 4s ease-in-out infinite; }
+@keyframes glow { 0%,100%{text-shadow:0 0 15px #3b82f6} 50%{text-shadow:0 0 30px #60a5fa} }
+
+.subtitle { font-size:clamp(0.95rem, 3.2vw, 1.05rem); color:#64ffd9; letter-spacing:4px; margin-bottom:32px; opacity:0.9; }
+
+.timer { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; max-width:500px; margin:0 auto; }
+.time { background:rgba(15,23,50,0.6); border:1px solid rgba(59,130,246,0.25); padding:14px 6px; border-radius:12px; transition: all 0.4s cubic-bezier(0.4,0,0.2,1); }
+.time:hover { transform:scale(1.06); box-shadow:0 0 30px rgba(59,130,246,.4); }
+.num { font-size:clamp(1.8rem, 5.8vw, 2.5rem); font-weight:700; color:#64ffd9; transition:all .4s ease; }
+.label { font-size:0.72rem; letter-spacing:2px; color:#60a5fa; margin-top:5px; font-weight:500; }
+
+.btn {
+    margin-top:30px; padding:11px 32px; border-radius:50px; border:1px solid rgba(59,130,246,0.5);
+    background:transparent; color:#e6f6ff; font-weight:600; cursor:pointer;
+    transition:all 0.3s ease; animation: pulse 3s infinite;
+}
+@keyframes pulse { 0%,100%{transform:scale(1)} 50%{transform:scale(1.05)} }
+.btn:hover { background:rgba(59,130,246,0.2); }
+
+.credits-modal { display:none; position:fixed; inset:0; background:rgba(8,12,28,0.97); z-index:100; align-items:center; justify-content:center; }
+.credits-content { background:#0f172a; width:90%; max-width:460px; border-radius:16px; border:1px solid rgba(59,130,246,0.3); overflow:hidden; }
+.credits-header { padding:20px; text-align:center; border-bottom:1px solid rgba(59,130,246,0.2); }
+.credits-title { color:#60a5fa; font-size:1.35rem; font-weight:700; }
+.credits-body { padding:20px; max-height:65vh; overflow-y:auto; }
+.credits-user { display:flex; align-items:center; gap:12px; padding:11px; background:#1e2937; border-radius:10px; margin-bottom:8px; }
+.credits-avatar { width:42px; height:42px; border-radius:50%; object-fit:cover; border:2px solid #3b82f6; }
+
+@media (max-width: 600px) { .timer { grid-template-columns:repeat(2,1fr); gap:10px; } }
+</style>
 </head>
 <body>
-  <div class="lang-prompt-modal" id="langPromptModal" style="display: none;">
-    <div class="lang-prompt-content">
-      <img class="logo" id="langLogo" src="images/logo.webp" alt="SharkBite 2 Logo" loading="lazy" onerror="this.style.display='none'">
-      <div class="lang-prompt-title" id="langPromptTitle">Select Language / Seleccionar Idioma</div>
-      <select id="langPromptSelect" class="lang-prompt-select">
-        <option value="en" selected>English</option>
-        <option value="es">Español</option>
-      </select>
-      <button class="lang-prompt-btn" id="langPromptBtn">Confirm / Confirmar</button>
+
+<canvas class="particles" id="particles"></canvas>
+
+<div class="box">
+    <img src="images/logo.webp" alt="SB2 Logo" class="logo">
+    <div class="title">SharkBite 2 Calculator</div>
+    <div class="subtitle">COMING SOON</div>
+    
+    <div class="timer" id="timer">
+        <div class="time"><div class="num" id="days">00</div><div class="label">DAYS</div></div>
+        <div class="time"><div class="num" id="hours">00</div><div class="label">HOURS</div></div>
+        <div class="time"><div class="num" id="minutes">00</div><div class="label">MINUTES</div></div>
+        <div class="time"><div class="num" id="seconds">00</div><div class="label">SECONDS</div></div>
     </div>
-  </div>
-  <div class="container" id="mainContent" style="display: none;">
-    <header>
-      <img class="logo" id="logo" src="images/logo.webp" alt="SharkBite 2 Logo" loading="lazy" onerror="this.style.display='none'">
-      <div class="header-content">
-        <h1 id="mainTitle">SHARKBITE 2</h1>
-        <div class="subtitle" id="mainSubtitle">TRADE CALCULATOR</div>
-      </div>
-      <div class="header-buttons">
-        <button class="credits-btn" id="creditsBtn">Credits</button>
-        <button class="credits-btn" id="changelogBtn">Changelog</button>
-        <button class="credits-btn" id="calcChangelogBtn">Calc Updates</button>
-        <button id="openMiniBtn" class="credits-btn">Mini</button>
-        <select id="langSelect" class="lang-select">
-          <option value="en" selected>English</option>
-          <option value="es">Español</option>
-        </select>
-      </div>
-    </header>
-    <div class="main-layout">
-      <div class="card">
-        <div class="offers-grid">
-          <div class="offer-panel">
-            <div class="offer-header">
-              <div class="offer-title" id="yourOfferTitle">YOUR OFFER</div>
-              <button class="add-btn" id="addYourBtn" aria-label="Add to your offer">+</button>
-            </div>
-            <div class="items-list" id="yourList"></div>
-            <div class="offer-footer">
-              <div style="color: var(--text-secondary);" id="yourCountLabel"></div>
-              <div class="footer-value" id="yourValueLabel"></div>
-            </div>
-          </div>
-          <div class="offer-panel">
-            <div class="offer-header">
-              <div class="offer-title" id="theirOfferTitle">THEIR OFFER</div>
-              <button class="add-btn" id="addTheirBtn" aria-label="Add to their offer">+</button>
-            </div>
-            <div class="items-list" id="theirList"></div>
-            <div class="offer-footer">
-              <div style="color: var(--text-secondary);" id="theirCountLabel"></div>
-              <div class="footer-value" id="theirValueLabel"></div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <div class="card summary-panel">
-        <div class="summary-row">
-          <div class="summary-label" id="summaryTheirLabel">Their Total</div>
-          <div class="summary-value" id="theirTotal">0</div>
-        </div>
-        <div class="summary-row">
-          <div class="summary-label" id="summaryYourLabel">Your Total</div>
-          <div class="summary-value" id="yourTotal">0</div>
-        </div>
-        <div class="analysis-boxes" id="analysisBoxes"></div>
-        <button class="action-btn btn-secondary" id="clearBtn">Clear All</button>
-      </div>
+    
+    <button class="btn" id="openCredits">CREDITS</button>
+</div>
+
+<div class="credits-modal" id="creditsModal">
+    <div class="credits-content">
+        <div class="credits-header"><div class="credits-title">CREDITS</div></div>
+        <div class="credits-body" id="creditsBody"></div>
     </div>
-    <div class="modal-backdrop" id="modal">
-      <div class="modal-content">
-        <div class="modal-header">
-          <div class="modal-title" id="modalTitle">Select Item</div>
-          <div class="modal-controls">
-            <input type="text" id="searchInput" class="search-input" placeholder="Search items..." aria-label="Search items">
-            <select id="categoryFilter" class="filter-select" aria-label="Filter by category"></select>
-            <select id="sortSelect" class="sort-select" aria-label="Sort items">
-              <option value="price-high">Price: High to Low</option>
-              <option value="price-low">Price: Low to High</option>
-              <option value="demand">Demand: High to Low</option>
-              <option value="name">Name: A-Z</option>
-            </select>
-            <button class="close-btn" id="closeBtn" aria-label="Close modal">Close</button>
-          </div>
-        </div>
-        <div class="modal-body">
-          <div class="catalog-grid" id="catalogGrid"></div>
-        </div>
-      </div>
-    </div>
-    <div class="detail-modal" id="detailModal">
-      <div class="detail-content">
-        <img class="detail-img" id="detailImg" src="" alt="" loading="lazy">
-        <div class="detail-title" id="detailTitle"></div>
-        <div class="detail-info-header" id="detailCategoryHeader">Category:</div>
-        <div class="detail-info" id="detailCategory"></div>
-        <div class="detail-info-header" id="detailDemandHeader">Demand:</div>
-        <div class="detail-info" id="detailDemand"></div>
-        <div class="detail-info-header" id="detailRarityHeader">Supply:</div>
-        <div class="detail-info" id="detailRarity"></div>
-        <div class="detail-info-header" id="detailStabilityHeader">Stability:</div>
-        <div class="detail-info" id="detailStability"></div>
-        <div class="detail-info-header" id="detailAvailabilityHeader">Availability:</div>
-        <div class="detail-info" id="detailAvailability"></div>
-        <div class="detail-info-header" id="detailNotesHeader">Notes:</div>
-        <div class="detail-info" id="detailNotes"></div>
-        <div class="detail-info-header" id="detailPriceHeader">Price:</div>
-        <div class="detail-price" id="detailPrice"></div>
-        <button class="close-btn" id="detailCloseBtn" aria-label="Close detail">Close</button>
-      </div>
-    </div>
-    <div class="changelog-modal" id="changelogModal">
-      <div class="changelog-content">
-        <div class="changelog-header">
-          <div class="changelog-title" id="changelogTitle">Changelog</div>
-        </div>
-        <div class="changelog-body" id="changelogBody"></div>
-        <div class="changelog-footer">
-          <button class="ok-btn" id="changelogOkBtn">OK</button>
-          <button class="hide-changelog-btn" id="hideChangelogBtn">Do Not Show Again</button>
-        </div>
-      </div>
-    </div>
-    <div class="changelog-modal" id="calculatorChangelogModal">
-      <div class="changelog-content">
-        <div class="changelog-header">
-          <div class="changelog-title" id="calculatorChangelogTitle">Calculator Updates</div>
-        </div>
-        <div class="changelog-body" id="calculatorChangelogBody"></div>
-        <div class="changelog-footer">
-          <button class="ok-btn" id="calculatorChangelogOkBtn">OK</button>
-        </div>
-      </div>
-    </div>
-    <div class="credits-modal" id="creditsModal">
-      <div class="credits-content">
-        <div class="credits-header">
-          <div class="credits-title" id="creditsTitle">Credits</div>
-        </div>
-        <div class="credits-body" id="creditsBody">
-          <div class="credits-section">
-            <div class="credits-section-title">Developer</div>
-            <div id="developersList"></div>
-          </div>
-          <div class="credits-section">
-            <div class="credits-section-title">Staff Members</div>
-            <div id="staffMembersList"></div>
-          </div>
-          <div class="credits-section">
-            <div class="credits-section-title">Value Team</div>
-            <div id="valueTeamList"></div>
-          </div>
-          <div class="credits-section">
-            <div class="credits-section-title">Values Calculator</div>
-            <div id="valuesCalculatorList"></div>
-          </div>
-          <div class="credits-section">
-            <div class="credits-section-title">Contributors</div>
-            <div id="contributorsList"></div>
-          </div>
-          <div class="credits-section">
-            <div class="credits-section-title">QA Testers</div>
-            <div id="qaTestersList"></div>
-          </div>
-        </div>
-        <div class="credits-footer">
-          <button class="close-btn" id="creditsCloseBtn">Close</button>
-        </div>
-      </div>
-    </div>
-    <div class="confirm-modal" id="confirmModal">
-      <div class="confirm-content">
-        <div class="confirm-title" id="confirmTitle">Are you sure?</div>
-        <div class="confirm-message" id="confirmMessage">The changelog will no longer be displayed when you visit this site.</div>
-        <div class="confirm-buttons">
-          <button class="confirm-yes" id="confirmYes">Yes</button>
-          <button class="confirm-no" id="confirmNo">No</button>
-        </div>
-      </div>
-    </div>
-    <div class="discord-section">
-      <div class="discord-title">Servers</div>
-      <div class="discord-links">
-        <a href="https://discord.gg/d9EQXm8" class="discord-link abracadabra-btn" target="_blank" rel="noopener">
-          <img src="images/abra.webp" alt="Abracadabra" class="discord-img">
-          Abracadabra server
-        </a>
-        <a href="https://discord.gg/4fx8rggKCz" class="discord-link trade-btn" target="_blank" rel="noopener">
-          <img src="images/trade.webp" alt="Sb2 trade empire" class="discord-img">
-          Sb2 trade empire server
-        </a>
-      </div>
-    </div>
-    <div style="margin-top: 20px; text-align: center; font-size: 12px; color: var(--text-secondary);">
-      <a href="pr.html" style="color: var(--text-secondary); text-decoration: none;">Privacy Policy</a> · 
-      <a href="trm.html" style="color: var(--text-secondary); text-decoration: none;">Terms of Service</a>
-    </div>
-  </div>
-  <script src="javascript/script.js"></script>
+</div>
+
+<script>
+const canvas = document.getElementById('particles');
+const ctx = canvas.getContext('2d');
+canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+let particles = [];
+class Particle { constructor(){this.x=Math.random()*canvas.width;this.y=Math.random()*canvas.height;this.size=Math.random()*2+0.5;this.speedX=Math.random()*0.6-0.3;this.speedY=Math.random()*0.6-0.3;} update(){this.x+=this.speedX;this.y+=this.speedY;} draw(){ctx.fillStyle='rgba(96,165,250,0.7)';ctx.beginPath();ctx.arc(this.x,this.y,this.size,0,Math.PI*2);ctx.fill();} }
+for(let i=0;i<90;i++) particles.push(new Particle());
+function animate(){ctx.clearRect(0,0,canvas.width,canvas.height);particles.forEach(p=>{p.update();p.draw();});requestAnimationFrame(animate);}
+animate();
+window.addEventListener('resize',()=>{canvas.width=window.innerWidth;canvas.height=window.innerHeight;});
+
+const releaseDate = new Date('2026-04-23T00:00:00').getTime();
+function updateTimer() {
+    const distance = releaseDate - Date.now();
+    if(distance<0) return document.querySelectorAll('.num').forEach(n=>n.textContent='00');
+    document.getElementById('days').textContent = String(Math.floor(distance/86400000)).padStart(2,'0');
+    document.getElementById('hours').textContent = String(Math.floor((distance%86400000)/3600000)).padStart(2,'0');
+    document.getElementById('minutes').textContent = String(Math.floor((distance%3600000)/60000)).padStart(2,'0');
+    document.getElementById('seconds').textContent = String(Math.floor((distance%60000)/1000)).padStart(2,'0');
+}
+setInterval(updateTimer,1000); updateTimer();
+
+const STATIC = {
+  '2213195935':{u:'Bendy',a:'images/nooberto1902.webp'},
+  '130652616':{u:'Vova_',a:'images/vova.webp'},
+  '882402465':{u:'JesusGames',a:'images/jesusGamesxD0625.webp'},
+  '4057539086':{u:'Frostbyte',a:'images/frostbyte.webp'},
+  '1244873135':{u:'BigBelugaW',a:'images/BigBeluga.webp'},
+  '1296852056':{u:'Meow',a:'images/meow.webp'},
+  '3727388679':{u:'Wintey',a:'images/wintey.webp'},
+  '':{u:'Lord Nooby',a:'images/bumi.webp'}
+};
+const GROUPS = {
+  developers: ['2213195935'],
+  staffMembers: ['130652616','1296852056','1244873135'],
+  valueTeam: ['4057539086',''],
+  valuesCalculator: ['1296852056'],
+  qaTesters: ['882402465','3727388679']
+};
+
+function loadCredits() {
+    let html = '';
+    Object.keys(GROUPS).forEach(g => {
+        html += `<h3 style="color:#60a5fa;margin:18px 0 8px;font-size:0.95rem;letter-spacing:1px;">${g.toUpperCase().replace(/([A-Z])/g,' $1')}</h3>`;
+        GROUPS[g].forEach(id => {
+            const u = STATIC[id] || {u:id, a:'images/logo.webp'};
+            html += `<div class="credits-user"><img class="credits-avatar" src="${u.a}" onerror="this.src='images/logo.webp'"><div>${u.u}</div></div>`;
+        });
+    });
+    document.getElementById('creditsBody').innerHTML = html;
+}
+
+document.getElementById('openCredits').onclick = () => { document.getElementById('creditsModal').style.display = 'flex'; loadCredits(); };
+document.getElementById('creditsModal').onclick = e => { if(e.target.id==='creditsModal') document.getElementById('creditsModal').style.display='none'; };
+</script>
 </body>
 </html>
