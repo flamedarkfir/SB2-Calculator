@@ -9101,6 +9101,41 @@
       "isValuePending": false
     },
     {
+      "id": "dmd",
+      "name": {
+        "es": "Diamond",
+        "en": "Diamond"
+      },
+      "category": {
+        "es": "Pinturas",
+        "en": "Paintings"
+      },
+      "image": "diamond.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 55000,
+      "demand": {
+        "es": "Sin Demanda",
+        "en": "No Demand"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
       "id": "cic",
       "name": {
         "es": "Cold Ice Camo",
