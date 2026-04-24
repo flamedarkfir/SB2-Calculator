@@ -50,7 +50,7 @@
         "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
         "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event. "
       },
-      "price": 4200000,
+      "price": 4400000,
       "demand": {
         "es": "Sobre el promedio",
         "en": "Above Average"
@@ -120,10 +120,10 @@
         "es": "El Arctic Assault Boat se obtuvo por 5,000 regalos en el Evento de Navidad 2024.",
         "en": "The Arctic Assault Boat was obtained for 5,000 gifts in the 2024 Christmas Event."
       },
-      "price": 1350000,
+      "price": 1200000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Baja",
+        "en": "Low"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -155,7 +155,7 @@
         "es": "El Hydro Tank se obtiene mediante un Código de Juguete Nerf.",
         "en": "The Hydro Tank is obtained through a Nerf Toy Code."
       },
-      "price": 500000,
+      "price": 475000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -192,8 +192,8 @@
       },
       "price": 400000,
       "demand": {
-        "es": "Sobre el promedio",
-        "en": "Above average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
