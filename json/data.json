@@ -8870,18 +8870,18 @@
         "es": "La demanda y el valor han sido inflados.",
         "en": "Demand and value have been inflated"
       },
-      "price": 1225000,
+      "price": 400000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "Legendario",
-        "en": "Legendary"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
         "es": "Estable",
@@ -8905,22 +8905,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 950000,
+      "price": 800000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -8942,20 +8942,20 @@
       },
       "price": 210000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -8975,22 +8975,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 150000,
+      "price": 100000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -9010,22 +9010,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 110000,
+      "price": 90000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -9047,20 +9047,20 @@
       },
       "price": 80000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -9082,20 +9082,20 @@
       },
       "price": 30000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -9125,12 +9125,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -9152,20 +9152,20 @@
       },
       "price": 25000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Poco Común",
+        "en": "Uncommon"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -9187,20 +9187,20 @@
       },
       "price": 22500,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Moderada",
+        "en": "Moderate"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
