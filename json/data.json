@@ -1345,7 +1345,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 2500000,
+      "price": 3000000,
       "demand": {
         "es": "Sobre el Promedio (C)",
         "en": "Above Average (C)"
@@ -1380,10 +1380,10 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 825000,
+      "price": 750000,
       "demand": {
-        "es": "Muy Baja (C)",
-        "en": "Very Low (C)"
+        "es": "Extremadamente Baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "No Limitado",
@@ -1394,8 +1394,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Declinante",
-        "en": "Declining"
+        "es": "Mal Pagado",
+        "en": "Underpaid For"
       },
       "isCollector": true,
       "isValuePending": false
