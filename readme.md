@@ -1,30 +1,32 @@
-# SB2 Calculator
-
-![SB2 Calculator](images/logo_trade_empire.webp)
-
-Calculadora creada por la comunidad para SharkBite 2.  
-Permite comparar intercambios y ver el valor de los objetos fácilmente.
+<div style="display: flex; align-items: center; gap: 12px;">
+  <img src="images/logo_trade_empire.webp" width="60" height="60"> <h1 style="margin: 0;">SharkBite 2 Calculator</h1>
+</div>
 
 ---
 
-## 📂 Estructura básica
+## Estructura Principal
 
 - `index.html` → aplicación principal  
 - `json/data.json` → valores de los ítems  
-- `javascript/script.js` → lógica principal  
-- `css/styles.css` → estilos  
-- `images/` → imágenes y recursos  
+- `javascript/` → lógica principal  
+- `css/` → estilos  
+- `images/` → recursos
 
 ---
 
-## 📌 Notas
+## Extra
 
-- Los valores se basan en la comunidad  
-- El valor de mercado toma en cuenta oferta, demanda y estabilidad  
-- Funciona en celular y PC  
+- `pr.html` → politicas de privacidad
+- `trm.html` → términos y condiciones
+- `json/credits.json` → creditos
+- `mini.html` → aplicación principal en version mini
 
 ---
 
-## 📜 Legal
+## Notas
 
-Proyecto hecho por fans. Los assets pertenecen a sus respectivos dueños.
+- Valores basados en la comunidad  
+- El valor de mercado usa oferta, demanda y estabilidad  
+- Funciona en celular y PC
+
+---
