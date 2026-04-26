@@ -4,6 +4,39 @@
     'below average': 20, 'low': 10, 'very low': 5, 'extremely low': 3, 'no demand': 0
   };
 
+  const stabilityMult = {
+    'Hyped': 1.5,
+    'Overpaid for': 1.25,
+    'Doing Well': 1.1,
+    'Stable': 1.0,
+    'Fluctuating': 1.0,
+    'Declining': 0.9,
+    'Underpaid for': 0.75
+  };
+  const demandMult = {
+    'Extremely High': 1.5,
+    'Very High': 1.3,
+    'High': 1.15,
+    'Above Average': 1.05,
+    'Medium': 1.0,
+    'Below Average': 0.9,
+    'Low': 0.8,
+    'Very Low': 0.7,
+    'Extremely Low': 0.6,
+    'No Demand': 0.5
+  };
+  const supplyMult = {
+    'Mythic': 1.5,
+    'Legendary': 1.3,
+    'Epic': 1.2,
+    'Scarce': 1.1,
+    'Rare': 1.05,
+    'Moderate': 1.0,
+    'Uncommon': 0.95,
+    'Common': 0.9,
+    'Abundant': 0.85
+  };
+
   const translations = {
     en: {
       mainTitle: 'SHARKBITE 2', mainSubtitle: 'TRADE CALCULATOR',
@@ -178,12 +211,15 @@
           price: item.isValuePending ? 0 : item.price,
           originalPrice: item.isValuePending ? 'Value pending' : item.price.toString(),
           demand: item.demand[lang],
+          demandEn: item.demand.en,
           notes: item.notes[lang],
           image: `images/${item.image}`,
           category: item.category[lang],
           availability: item.availability[lang],
           rarity: item.rarity[lang],
+          rarityEn: item.rarity.en,
           stability: item.stability[lang],
+          stabilityEn: item.stability.en,
           isValuePending: item.isValuePending,
           isCollector: item.isCollector,
           categories: item.isCollector ? [item.category[lang], lang === 'es' ? 'Coleccionista' : 'Collector'] : [item.category[lang]]
@@ -492,37 +528,6 @@
     listEl.replaceChildren(frag);
   }
 
-  function calculateIntelligentAnalysis() {
-    const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values()), t = translations[state.currentLang];
-    if (your.length === 0 && their.length === 0) return { score: 0, verdict: t.addItems, color: 'profit-even', factors: [] };
-    let yVal = 0, tVal = 0, yCnt = 0, tCnt = 0;
-    your.forEach(i => { yVal += i.price * i.quantity; yCnt += i.quantity; });
-    their.forEach(i => { tVal += i.price * i.quantity; tCnt += i.quantity; });
-    const diff = tVal - yVal, total = (yVal + tVal) / 2, freeYou = yVal===0 && tVal>0, freeThem = tVal===0 && yVal>0;
-    let vScore = 0;
-    if (freeYou) vScore = tVal>=1e7?25:tVal>=1e6?20:tVal>=1e5?15:10;
-    else if (freeThem) vScore = yVal>=1e7?-25:yVal>=1e6?-20:yVal>=1e5?-15:-10;
-    else {
-      const pct = yVal>0 ? (diff/yVal)*100 : (tVal>0 ? Infinity : 0);
-      if (total<1e6) vScore = pct>=50?15:pct>=25?10:pct>=10?5:pct>=-10?0:pct>=-25?-5:pct>=-50?-10:-15;
-      else if (total<1e7) vScore = pct>=30?15:pct>=15?10:pct>=7?5:pct>=-5?0:pct>=-15?-5:pct>=-30?-10:-15;
-      else vScore = pct>=20?15:pct>=10?10:pct>=5?5:pct>=-3?0:pct>=-10?-5:pct>=-20?-10:-15;
-    }
-    let verdict, color;
-    if (freeYou) { verdict = tVal>=1e7?'¡Regalo excelente!':tVal>=1e6?'Regalo favorable':'Regalo pequeño'; color='profit-win'; }
-    else if (freeThem) { verdict = yVal>=1e7?'¡Regalo costoso!':yVal>=1e6?'Regalo desfavorable':'Regalo pequeño'; color='profit-lose'; }
-    else {
-      if (Math.abs(vScore)<3) { verdict=t.breakEven; color='profit-even'; }
-      else if (vScore>=20) { verdict='¡Trade excelente!'; color='profit-win'; }
-      else if (vScore>=8) { verdict='Trade favorable'; color='profit-win'; }
-      else if (vScore>=0) { verdict='Levemente favorable'; color='profit-win'; }
-      else if (vScore>=-8) { verdict='Levemente desfavorable'; color='profit-lose'; }
-      else if (vScore>=-20) { verdict='Trade desfavorable'; color='profit-lose'; }
-      else { verdict='¡Trade muy desfavorable!'; color='profit-lose'; }
-    }
-    return { score: vScore, verdict, color, factors: [`${yCnt} vs ${tCnt} items`] };
-  }
-
   function calculateTrade() {
     const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values());
     let yTot = 0, tTot = 0;
@@ -542,8 +547,48 @@
     const intel = calculateIntelligentAnalysis();
     boxes.innerHTML = `
       <div class="analysis-box ${vClass}"><h3>${t.valueAnalysis}</h3><div class="value">${vAmount}</div><div class="label">${vLabel}</div></div>
-      <div class="analysis-box ${intel.color}"><h3>ANÁLISIS INTELIGENTE</h3><div class="value" style="font-size:${intel.verdict.length>15?'16px':'20px'}">${intel.verdict}</div><div class="label">Puntuación: ${intel.score}/100</div></div>
+      <div class="analysis-box ${intel.color}"><h3>${t.demandAnalysis}</h3><div class="value" style="font-size:${intel.verdict.length>15?'16px':'20px'}">${intel.verdict}</div><div class="label">Puntuación: ${intel.score}</div></div>
     `;
+  }
+
+  function calculateIntelligentAnalysis() {
+    const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values());
+    let yEff = 0, tEff = 0;
+    your.forEach(i => {
+      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[i.demandEn] || 1), r = (supplyMult[i.rarityEn] || 1);
+      yEff += i.price * i.quantity * s * d * r;
+    });
+    their.forEach(i => {
+      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[i.demandEn] || 1), r = (supplyMult[i.rarityEn] || 1);
+      tEff += i.price * i.quantity * s * d * r;
+    });
+    const t = translations[state.currentLang];
+    if (your.length === 0 && their.length === 0) return { score: 0, verdict: t.addItems, color: 'profit-even' };
+    let yCnt = 0, tCnt = 0;
+    your.forEach(i => yCnt += i.quantity);
+    their.forEach(i => tCnt += i.quantity);
+    const freeYou = yEff === 0 && tEff > 0;
+    const freeThem = tEff === 0 && yEff > 0;
+    let score;
+    if (freeYou) score = 100;
+    else if (freeThem) score = -100;
+    else {
+      const pct = yEff > 0 ? ((tEff - yEff) / yEff) * 100 : 0;
+      score = Math.min(100, Math.max(-100, (pct / 50) * 100));
+    }
+    let verdict, color;
+    if (freeYou) verdict = '¡Regalo excelente!';
+    else if (freeThem) verdict = '¡Regalo costoso!';
+    else if (score >= 85) verdict = '¡Trade excelente!';
+    else if (score >= 60) verdict = 'Muy favorable';
+    else if (score >= 25) verdict = 'Favorable';
+    else if (score >= 0) verdict = 'Levemente favorable';
+    else if (score >= -25) verdict = 'Levemente desfavorable';
+    else if (score >= -60) verdict = 'Desfavorable';
+    else if (score >= -85) verdict = 'Muy desfavorable';
+    else verdict = '¡Pésimo trade!';
+    color = score > 0 ? 'profit-win' : (score < 0 ? 'profit-lose' : 'profit-even');
+    return { score: Math.round(score), verdict, color, factors: [`${yCnt} vs ${tCnt} items`] };
   }
 
   function updateUI() {
