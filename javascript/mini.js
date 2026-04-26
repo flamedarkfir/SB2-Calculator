@@ -19,6 +19,39 @@
   };
   const demandRank = {'extremely high':300,'very high':200,'high':125,'above average':75,'medium':50,'below average':20,'low':10,'very low':5,'extremely low':3,'no demand':0};
 
+  const stabilityMult = {
+    'Hyped': 1.5,
+    'Overpaid for': 1.25,
+    'Doing Well': 1.1,
+    'Stable': 1.0,
+    'Fluctuating': 1.0,
+    'Declining': 0.9,
+    'Underpaid for': 0.75
+  };
+  const demandMult = {
+    'Extremely High': 1.5,
+    'Very High': 1.3,
+    'High': 1.15,
+    'Above Average': 1.05,
+    'Medium': 1.0,
+    'Below Average': 0.9,
+    'Low': 0.8,
+    'Very Low': 0.7,
+    'Extremely Low': 0.6,
+    'No Demand': 0.5
+  };
+  const supplyMult = {
+    'Mythic': 1.5,
+    'Legendary': 1.3,
+    'Epic': 1.2,
+    'Scarce': 1.1,
+    'Rare': 1.05,
+    'Moderate': 1.0,
+    'Uncommon': 0.95,
+    'Common': 0.9,
+    'Abundant': 0.85
+  };
+
   let lang = localStorage.getItem('sharkbite_lang')||'en';
   let catalog=[], catMap=new Map(), filtered=[], your=new Map(), their=new Map(), cats=new Set(), target=null;
 
@@ -32,9 +65,12 @@
       const r=await fetch('../json/data.json'), d=await r.json();
       catalog=d.items.map((it,i)=>({
         id:it.id+'-'+i, name:it.name[lang], price:it.isValuePending?0:it.price,
-        demand:it.demand[lang], notes:it.notes[lang], image:`../images/${it.image}`,
-        category:it.category[lang], availability:it.availability[lang], rarity:it.rarity[lang],
-        stability:it.stability[lang], isValuePending:it.isValuePending, isCollector:it.isCollector
+        demand:it.demand[lang], demandEn: it.demand.en,
+        notes:it.notes[lang], image:`../images/${it.image}`,
+        category:it.category[lang], availability:it.availability[lang],
+        rarity:it.rarity[lang], rarityEn: it.rarity.en,
+        stability:it.stability[lang], stabilityEn: it.stability.en,
+        isValuePending:it.isValuePending, isCollector:it.isCollector
       }));
       catMap.clear(); catalog.forEach(it=>catMap.set(it.id,it));
       updateCats(); filterSort(); updateUI();
@@ -138,14 +174,41 @@
     });
   }
   function calc(){
-    let yv=0,tv=0; for(let it of your.values()) yv+=it.price*it.quantity; for(let it of their.values()) tv+=it.price*it.quantity;
+    let yv=0,tv=0;
+    for(let it of your.values()) yv+=it.price*it.quantity;
+    for(let it of their.values()) tv+=it.price*it.quantity;
     document.getElementById('yourTotalMini').innerText=fc(yv);
     document.getElementById('theirTotalMini').innerText=fc(tv);
-    const tx=t[lang], diff=tv-yv, box=document.getElementById('analysisMini');
+    let yEff=0,tEff=0;
+    for(let it of your.values()){
+      const s = (stabilityMult[it.stabilityEn] || 1), d = (demandMult[it.demandEn] || 1), r = (supplyMult[it.rarityEn] || 1);
+      yEff += it.price * it.quantity * s * d * r;
+    }
+    for(let it of their.values()){
+      const s = (stabilityMult[it.stabilityEn] || 1), d = (demandMult[it.demandEn] || 1), r = (supplyMult[it.rarityEn] || 1);
+      tEff += it.price * it.quantity * s * d * r;
+    }
+    const tx=t[lang], box=document.getElementById('analysisMini');
+    if(!your.size&&!their.size){
+      box.className='analysis-box profit-even'; box.innerText=tx.addItems; return;
+    }
+    let score;
+    if(yEff===0&&tEff>0) score=100;
+    else if(tEff===0&&yEff>0) score=-100;
+    else{
+      const pct = yEff>0 ? ((tEff-yEff)/yEff)*100 : 0;
+      score = Math.min(100, Math.max(-100, (pct/50)*100));
+    }
     let cls='profit-even', msg=tx.breakEven;
     if(!your.size&&!their.size) msg=tx.addItems;
-    else if(diff>0){ cls='profit-win'; msg=`${tx.youGain} +${fc(diff)}`; }
-    else if(diff<0){ cls='profit-lose'; msg=`${tx.youLose} ${fc(Math.abs(diff))}`; }
+    else if(score>=85){ cls='profit-win'; msg='¡Excelente!'; }
+    else if(score>=60){ cls='profit-win'; msg='Muy favorable'; }
+    else if(score>=25){ cls='profit-win'; msg='Favorable'; }
+    else if(score>=0){ cls='profit-win'; msg='Leve favorable'; }
+    else if(score>=-25){ cls='profit-lose'; msg='Leve desfavorable'; }
+    else if(score>=-60){ cls='profit-lose'; msg='Desfavorable'; }
+    else if(score>=-85){ cls='profit-lose'; msg='Muy desfavorable'; }
+    else{ cls='profit-lose'; msg='¡Pésimo!'; }
     box.className=`analysis-box ${cls}`; box.innerText=msg;
   }
   function updateUI(){ renderList('your'); renderList('their'); updateFooter('your'); updateFooter('their'); calc(); }
