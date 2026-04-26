@@ -4390,7 +4390,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 55000,
+      "price": 40000,
       "demand": {
         "es": "Extremadamente Baja(C)",
         "en": "Extremely Low (C)"
@@ -4540,8 +4540,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Común",
-        "en": "Common"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
         "es": "Estable",
@@ -4715,12 +4715,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -4785,8 +4785,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Común",
-        "en": "Common"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
         "es": "Estable",
@@ -4810,7 +4810,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 7500,
+      "price": 10000,
       "demand": {
         "es": "Extremadamente baja (C)",
         "en": "Extremely Low (c)"
@@ -4820,12 +4820,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -4845,7 +4845,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 7500,
+      "price": 10000,
       "demand": {
         "es": "Extremadamente baja (C)",
         "en": "Extremely Low (c)"
@@ -4855,12 +4855,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -4898,7 +4898,7 @@
         "en": "None"
       },
       "isCollector": true,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "cg",
@@ -4933,7 +4933,7 @@
         "en": "None"
       },
       "isCollector": true,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "bg",
@@ -4968,7 +4968,7 @@
         "en": "None"
       },
       "isCollector": true,
-      "isValuePending": false
+      "isValuePending":true
     },
     {
       "id": "hh2",
@@ -5003,7 +5003,7 @@
         "en": "None"
       },
       "isCollector": true,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "sn",
@@ -5020,22 +5020,22 @@
         "es": "Esto es una decoración, no una torreta.",
         "en": "This is a decoration, not a turret."
       },
-      "price": 7000,
+      "price": 3000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -5055,22 +5055,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 7000,
+      "price": 3000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -5090,22 +5090,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 6000,
+      "price": 1000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Moderada",
+        "en": "Moderate"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -5125,22 +5125,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 6000,
+      "price": 1000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Moderada",
+        "en": "Moderate"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -5160,22 +5160,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 6000,
+      "price": 1000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Moderada",
+        "en": "Moderate"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -5195,22 +5195,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 6000,
+      "price": 1000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Moderada",
+        "en": "Moderate"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -5230,22 +5230,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 6000,
+      "price": 2000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Moderada",
+        "en": "Moderate"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -5265,22 +5265,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 6000,
+      "price": 2000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Moderada",
+        "en": "Moderate"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
@@ -5335,22 +5335,22 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 3500,
+      "price": 500,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (c)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Moderada",
+        "en": "Moderate"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
