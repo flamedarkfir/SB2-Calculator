@@ -656,8 +656,8 @@
         }).join('');
       };
       render('developersList', credits.developers);
-      render('staffMembersList', credits.staffMembers);
-      render('valueTeamList', credits.valueTeam);
+      //render('staffMembersList', credits.staffMembers);
+      //render('valueTeamList', credits.valueTeam);
       render('valuesCalculatorList', credits.valuesCalculator);
       render('contributorsList', credits.contributors);
       render('qaTestersList', credits.qaTesters);
