@@ -2,6 +2,7 @@
   "developers": [
     { "userId": "2213195935", "username": "ベンディ", "avatar": "images/nooberto1902.webp", "role": "Developer" }
   ],
+  /*
   "staffMembers": [
     { "userId": "130652616", "username": "Vova_", "avatar": "images/vova.webp", "role": "Staff Member" },
     { "userId": "1296852056", "username": "Meow", "avatar": "images/meow.webp", "role": "Staff Member" },
@@ -11,6 +12,7 @@
     { "userId": "", "username": "Lord nooby", "avatar": "images/bumi.webp", "role": "Value Team" },
     { "userId": "4057539086", "username": "Frostbyte", "avatar": "images/frostbyte.webp", "role": "Value Team" }
   ],
+  */
   "valuesCalculator": [
     { "userId": "1296852056", "username": "Meow", "avatar": "images/meow.webp", "role": "Values Calculator" }
   ],
