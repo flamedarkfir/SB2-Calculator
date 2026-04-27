@@ -1312,8 +1312,8 @@
       },
       "price": 3000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
