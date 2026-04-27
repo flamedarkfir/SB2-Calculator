@@ -8887,7 +8887,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -8922,7 +8922,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -8992,7 +8992,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9027,7 +9027,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9097,7 +9097,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9167,7 +9167,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9202,7 +9202,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9237,7 +9237,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9272,7 +9272,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9307,7 +9307,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9342,7 +9342,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9377,7 +9377,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9412,7 +9412,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9482,7 +9482,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9622,7 +9622,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9657,7 +9657,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9692,7 +9692,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9727,7 +9727,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9762,7 +9762,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9797,7 +9797,112 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
+      "id": "ccm",
+      "name": {
+        "es": "Christmas Camo",
+        "en": "Christmas Camo"
+      },
+      "category": {
+        "es": "Pinturas",
+        "en": "Paintings"
+      },
+      "image": "christmas_camo.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 1000,
+      "demand": {
+        "es": "Sin demanda",
+        "en": "No Demand"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "Abundante",
+        "en": "Abundant"
+      },
+      "stability": {
+        "es": "Estable",
+        "en": "Stable"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    }
+    {
+      "id": "cfl",
+      "name": {
+        "es": "Christmas Flannel",
+        "en": "Christmas Flannel"
+      },
+      "category": {
+        "es": "Pinturas",
+        "en": "Paintings"
+      },
+      "image": "christmas_camo.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 750,
+      "demand": {
+        "es": "Sin demanda",
+        "en": "No Demand"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "Abundante",
+        "en": "Abundant"
+      },
+      "stability": {
+        "es": "Estable",
+        "en": "Stable"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
+      "id": "gsnflx",
+      "name": {
+        "es": "Goldem Snowflakes",
+        "en": "Golden Snowflakes"
+      },
+      "category": {
+        "es": "Pinturas",
+        "en": "Paintings"
+      },
+      "image": "christmas_camo.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 750,
+      "demand": {
+        "es": "Sin demanda",
+        "en": "No Demand"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "Abundante",
+        "en": "Abundant"
+      },
+      "stability": {
+        "es": "Estable",
+        "en": "Stable"
+      },
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9832,7 +9937,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
