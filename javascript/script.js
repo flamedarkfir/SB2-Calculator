@@ -1,40 +1,21 @@
-(function () {
+(function(){
   const demandRanks = {
     'extremely high': 300, 'very high': 200, 'high': 125, 'above average': 75, 'medium': 50,
     'below average': 20, 'low': 10, 'very low': 5, 'extremely low': 3, 'no demand': 0
   };
 
   const stabilityMult = {
-    'Hyped': 1.5,
-    'Overpaid for': 1.25,
-    'Doing Well': 1.1,
-    'Stable': 1.0,
-    'Fluctuating': 1.0,
-    'Declining': 0.9,
-    'Underpaid for': 0.75
+    'Hyped': 1.5, 'Overpaid for': 1.25, 'Doing Well': 1.1, 'Stable': 1.0,
+    'Fluctuating': 1.0, 'Declining': 0.9, 'Underpaid for': 0.75
   };
   const demandMult = {
-    'Extremely High': 1.5,
-    'Very High': 1.3,
-    'High': 1.15,
-    'Above Average': 1.05,
-    'Medium': 1.0,
-    'Below Average': 0.9,
-    'Low': 0.8,
-    'Very Low': 0.7,
-    'Extremely Low': 0.6,
-    'No Demand': 0.5
+    'Extremely High': 1.5, 'Very High': 1.3, 'High': 1.15, 'Above Average': 1.05,
+    'Medium': 1.0, 'Below Average': 0.9, 'Low': 0.8, 'Very Low': 0.7,
+    'Extremely Low': 0.6, 'No Demand': 0.5
   };
   const supplyMult = {
-    'Mythic': 1.5,
-    'Legendary': 1.3,
-    'Epic': 1.2,
-    'Scarce': 1.1,
-    'Rare': 1.05,
-    'Moderate': 1.0,
-    'Uncommon': 0.95,
-    'Common': 0.9,
-    'Abundant': 0.85
+    'Mythic': 1.5, 'Legendary': 1.3, 'Epic': 1.2, 'Scarce': 1.1,
+    'Rare': 1.05, 'Moderate': 1.0, 'Uncommon': 0.95, 'Common': 0.9, 'Abundant': 0.85
   };
 
   const translations = {
@@ -59,10 +40,18 @@
       notAvailable: 'Not available', valuePending: 'Value pending', valuePendingCategory: 'Value Pending Items',
       errorLoading: 'Error loading data. Please refresh.',
       showAlways: 'Show on startup',
-      excellentTrade: 'Excellent trade!', veryFavorable: 'Very favorable', favorable: 'Favorable',
-      slightlyFavorable: 'Slightly favorable', slightlyUnfavorable: 'Slightly unfavorable',
-      unfavorable: 'Unfavorable', veryUnfavorable: 'Very unfavorable', terribleTrade: 'Terrible trade!',
-      excellentGift: 'Excellent gift!', costlyGift: 'Costly gift!'
+      swapBtn: '⇄',
+      tooltipUniqueItems: 'Unique items',
+      tooltipTotalQty: 'Total quantity',
+      tooltipAvgValue: 'Avg. value/item',
+      tooltipTopItem: 'Top item',
+      excellentTrade: 'Excellent trade!', favorableTrade: 'Favorable trade',
+      slightlyFavorable: 'Slightly favorable', breakEvenTrade: 'Break Even',
+      slightlyUnfavorable: 'Slightly unfavorable', unfavorableTrade: 'Unfavorable trade',
+      veryUnfavorableTrade: 'Very unfavorable trade!',
+      excellentGift: 'Excellent gift!', favorableGift: 'Favorable gift', smallGift: 'Small gift',
+      costlyGift: 'Costly gift!', unfavorableGift: 'Unfavorable gift',
+      tooltipEffValue: 'Effective Value'  // nueva clave
     },
     es: {
       mainTitle: 'SHARKBITE 2', mainSubtitle: 'CALCULADORA DE TRADEOS',
@@ -85,10 +74,18 @@
       notAvailable: 'No disponible', valuePending: 'Valor pendiente', valuePendingCategory: 'Valor Pendiente',
       errorLoading: 'Error al cargar datos. Refresca.',
       showAlways: 'Mostrar al iniciar',
-      excellentTrade: '¡Trade excelente!', veryFavorable: 'Muy favorable', favorable: 'Favorable',
-      slightlyFavorable: 'Levemente favorable', slightlyUnfavorable: 'Levemente desfavorable',
-      unfavorable: 'Desfavorable', veryUnfavorable: 'Muy desfavorable', terribleTrade: '¡Pésimo trade!',
-      excellentGift: '¡Regalo excelente!', costlyGift: '¡Regalo costoso!'
+      swapBtn: '⇄',
+      tooltipUniqueItems: 'Ítems únicos',
+      tooltipTotalQty: 'Cantidad total',
+      tooltipAvgValue: 'Valor prom./ítem',
+      tooltipTopItem: 'Ítem principal',
+      excellentTrade: '¡Trade excelente!', favorableTrade: 'Trade favorable',
+      slightlyFavorable: 'Levemente favorable', breakEvenTrade: 'Equilibrado',
+      slightlyUnfavorable: 'Levemente desfavorable', unfavorableTrade: 'Trade desfavorable',
+      veryUnfavorableTrade: '¡Trade muy desfavorable!',
+      excellentGift: '¡Regalo excelente!', favorableGift: 'Regalo favorable', smallGift: 'Regalo pequeño',
+      costlyGift: '¡Regalo costoso!', unfavorableGift: 'Regalo desfavorable',
+      tooltipEffValue: 'Valor Efectivo'  // nueva clave
     }
   };
 
@@ -109,8 +106,6 @@
 
   const numberFormatCache = new Map();
 
-  function esCollector(item) { return item.isCollector === true; }
-
   function formatNumber(num) {
     if (numberFormatCache.has(num)) return numberFormatCache.get(num);
     let result;
@@ -130,7 +125,7 @@
   function formatNumberWithCommas(num) { return num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
 
   function normalizeString(str) {
-    const accents = { 'á': 'a', 'é': 'e', 'í': 'i', 'ó': 'o', 'ú': 'u', 'à': 'a', 'è': 'e', 'ì': 'i', 'ò': 'o', 'ù': 'u', 'ä': 'a', 'ë': 'e', 'ï': 'i', 'ö': 'o', 'ü': 'u', 'ñ': 'n', 'ç': 'c' };
+    const accents = {'á':'a','é':'e','í':'i','ó':'o','ú':'u','à':'a','è':'e','ì':'i','ò':'o','ù':'u','ä':'a','ë':'e','ï':'i','ö':'o','ü':'u','ñ':'n','ç':'c'};
     return str.toLowerCase().replace(/[áéíóúàèìòùäëïöüñç]/g, c => accents[c] || c);
   }
 
@@ -184,6 +179,8 @@
     document.getElementById('confirmMessage').textContent = t.confirmMessage;
     document.getElementById('calculatorChangelogTitle').textContent = state.currentLang === 'es' ? 'Actualizaciones de la Calculadora' : 'Calculator Updates';
     document.getElementById('calculatorChangelogOkBtn').textContent = t.closeBtn;
+    const swapBtn = document.getElementById('swapOffersBtn');
+    if (swapBtn) swapBtn.textContent = t.swapBtn;
     const sortSelect = document.getElementById('sortSelect');
     sortSelect.innerHTML = `
       <option value="price-high">${t.sortPriceHigh}</option>
@@ -251,9 +248,7 @@
       [state.yourOffer, state.theirOffer].forEach(map => {
         for (let [id, item] of map) {
           const updated = state.catalogMap.get(id);
-          if (updated) {
-            map.set(id, { ...updated, quantity: item.quantity });
-          }
+          if (updated) { map.set(id, { ...updated, quantity: item.quantity }); }
         }
       });
       updateCategoryFilter();
@@ -305,21 +300,17 @@
     const sortOption = document.getElementById('sortSelect').value;
     state.lastCategoryFilter = categoryFilter;
     state.lastSortOption = sortOption;
-
     state.filteredCatalog = state.catalog.filter(item => {
       const matchesSearch = !searchTerm ||
         normalizeString(item.name).includes(searchTerm) ||
         normalizeString(item.demand).includes(searchTerm) ||
         normalizeString(item.notes).includes(searchTerm) ||
         normalizeString(item.category).includes(searchTerm);
-
       const matchesCategory = !categoryFilter ||
         item.categories.includes(categoryFilter) ||
         (item.isValuePending && categoryFilter === translations[state.currentLang].valuePendingCategory);
-
       return matchesSearch && matchesCategory;
     });
-
     if (searchTerm) {
       state.filteredCatalog.forEach(item => item.relevanceScore = calculateRelevanceScore(item, searchTerm));
       state.filteredCatalog.sort((a, b) => {
@@ -336,7 +327,6 @@
         return applySort(a, b, sortOption);
       });
     }
-
     renderCatalog();
   }
 
@@ -365,7 +355,7 @@
       card.className = 'catalog-card' + (item.isCollector ? ' collector' : '') + (item.isValuePending ? ' value-pending' : '');
       card.dataset.itemId = item.id;
       const priceDisplay = item.isValuePending ? `<div class="catalog-price value-pending-text">${t.valuePending}</div>` : `<div class="catalog-price">${formatNumber(item.price)}</div>`;
-      const catBadges = item.isCollector ? `<div class="catalog-category">${item.category}</div><div class="catalog-category collector-category">${state.currentLang === 'es' ? 'Coleccionista' : 'Collector'}</div>` : `<div class="catalog-category">${item.category}</div>`;
+      const catBadges = item.isCollector ? `<div class="catalog-category">${item.category}</div><div class="catalog-category collector-category">${state.currentLang==='es'?'Coleccionista':'Collector'}</div>` : `<div class="catalog-category">${item.category}</div>`;
       card.innerHTML = `
         <div class="catalog-magnifier" data-action="magnify" data-item-id="${item.id}"><img src="images/lupa.webp" alt="Magnifier" class="magnifier-img"></div>
         <img class="catalog-img" src="${item.image}" alt="${item.name}" loading="lazy" onerror="this.src='images/logo.webp'">
@@ -429,7 +419,7 @@
   }
 
   function updateExistingItemInList(target, itemId, qty) {
-    const listEl = document.getElementById(target + 'List'), card = listEl.querySelector(`[data-item-id="${itemId}"]`);
+    const listEl = document.getElementById(target+'List'), card = listEl.querySelector(`[data-item-id="${itemId}"]`);
     if (!card) return;
     const targetMap = target === 'your' ? state.yourOffer : state.theirOffer, item = targetMap.get(itemId);
     if (item) card.querySelector('.item-price').textContent = formatNumber(item.price * qty);
@@ -437,7 +427,7 @@
   }
 
   function addNewItemToList(target, item) {
-    const listEl = document.getElementById(target + 'List'), t = translations[state.currentLang];
+    const listEl = document.getElementById(target+'List'), t = translations[state.currentLang];
     if (listEl.querySelector('.empty-state')) listEl.querySelector('.empty-state').remove();
     const card = document.createElement('div');
     card.className = 'item-card' + (item.isCollector ? ' collector' : '');
@@ -445,12 +435,12 @@
     card.innerHTML = `
       <div class="item-img-container">
         <img class="item-img" src="${item.image}" alt="${item.name}">
-        ${item.isCollector ? '<div class="collector-badge">C</div>' : ''}
+        ${item.isCollector?'<div class="collector-badge">C</div>':''}
         <div class="item-price">${formatNumber(item.price)}</div>
       </div>
       <div class="item-info">
         <div class="item-name">${item.name}</div>
-        <div class="item-demand">${item.demand}${item.rarity !== t.notAvailable ? ' · ' + item.rarity : ''}</div>
+        <div class="item-demand">${item.demand}${item.rarity!==t.notAvailable?' · '+item.rarity:''}</div>
       </div>
       <div class="qty-controls">
         <button class="qty-btn" data-action="dec" data-target="${target}" data-id="${item.id}">−</button>
@@ -463,7 +453,7 @@
   }
 
   function removeItemFromList(target, itemId) {
-    const listEl = document.getElementById(target + 'List'), card = listEl.querySelector(`[data-item-id="${itemId}"]`);
+    const listEl = document.getElementById(target+'List'), card = listEl.querySelector(`[data-item-id="${itemId}"]`);
     if (card) card.remove();
     if (listEl.children.length === 0) {
       const empty = document.createElement('div'); empty.className = 'empty-state';
@@ -490,21 +480,45 @@
     calculateTrade();
   }
 
+  function buildOfferTooltip(target) {
+    const t = translations[state.currentLang];
+    const targetMap = target === 'your' ? state.yourOffer : state.theirOffer;
+    const items = Array.from(targetMap.values());
+    if (items.length === 0) return '';
+    let totalQty = 0, totalValue = 0, topItem = null, topVal = 0;
+    items.forEach(i => {
+      totalQty += i.quantity;
+      totalValue += i.price * i.quantity;
+      const iv = i.price * i.quantity;
+      if (iv > topVal) { topVal = iv; topItem = i; }
+    });
+    const avgVal = totalQty > 0 ? Math.round(totalValue / totalQty) : 0;
+    let tip = `${t.tooltipUniqueItems}: ${items.length}\n`;
+    tip += `${t.tooltipTotalQty}: ${totalQty}\n`;
+    tip += `${t.tooltipAvgValue}: ${formatNumberWithCommas(avgVal)}\n`;
+    if (topItem) tip += `${t.tooltipTopItem}: ${topItem.name} (${formatNumber(topVal)})`;
+    return tip;
+  }
+
   function updateOfferFooter(target) {
     const targetMap = target === 'your' ? state.yourOffer : state.theirOffer, items = Array.from(targetMap.values());
     let totalItems = 0, totalValue = 0;
     items.forEach(i => { totalItems += i.quantity; totalValue += i.price * i.quantity; });
     const t = translations[state.currentLang];
-    document.getElementById(target + 'CountLabel').innerHTML = `${t.totalItems} <strong>${totalItems}</strong>`;
-    document.getElementById(target + 'ValueLabel').innerHTML = `${t.value} ${formatNumberWithCommas(totalValue)}`;
+    document.getElementById(target+'CountLabel').innerHTML = `${t.totalItems} <strong>${totalItems}</strong>`;
+    const valEl = document.getElementById(target+'ValueLabel');
+    valEl.innerHTML = `${t.value} ${formatNumberWithCommas(totalValue)}`;
+    valEl.title = buildOfferTooltip(target);
   }
 
   function renderOfferList(target, itemsMap, listEl) {
     const items = Array.from(itemsMap.values()), t = translations[state.currentLang];
     let totalItems = 0, totalValue = 0;
     items.forEach(i => { totalItems += i.quantity; totalValue += i.price * i.quantity; });
-    document.getElementById(target + 'CountLabel').innerHTML = `${t.totalItems} <strong>${totalItems}</strong>`;
-    document.getElementById(target + 'ValueLabel').innerHTML = `${t.value} ${formatNumberWithCommas(totalValue)}`;
+    document.getElementById(target+'CountLabel').innerHTML = `${t.totalItems} <strong>${totalItems}</strong>`;
+    const valEl = document.getElementById(target+'ValueLabel');
+    valEl.innerHTML = `${t.value} ${formatNumberWithCommas(totalValue)}`;
+    valEl.title = buildOfferTooltip(target);
     const frag = document.createDocumentFragment();
     if (items.length === 0) {
       const empty = document.createElement('div'); empty.className = 'empty-state'; empty.textContent = t.noItems;
@@ -517,12 +531,12 @@
       card.innerHTML = `
         <div class="item-img-container">
           <img class="item-img" src="${item.image}" alt="${item.name}">
-          ${item.isCollector ? '<div class="collector-badge">C</div>' : ''}
+          ${item.isCollector?'<div class="collector-badge">C</div>':''}
           <div class="item-price">${formatNumber(item.price * item.quantity)}</div>
         </div>
         <div class="item-info">
           <div class="item-name">${item.name}</div>
-          <div class="item-demand">${item.demand}${item.rarity !== t.notAvailable ? ' · ' + item.rarity : ''}</div>
+          <div class="item-demand">${item.demand}${item.rarity!==t.notAvailable?' · '+item.rarity:''}</div>
         </div>
         <div class="qty-controls">
           <button class="qty-btn" data-action="dec" data-target="${target}" data-id="${item.id}">−</button>
@@ -536,152 +550,94 @@
     listEl.replaceChildren(frag);
   }
 
-  function calculateTrade() {
-    const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values());
-    let yTot = 0, tTot = 0;
-    your.forEach(i => yTot += i.price * i.quantity);
-    their.forEach(i => tTot += i.price * i.quantity);
-    document.getElementById('yourTotal').textContent = formatNumberWithCommas(yTot);
-    document.getElementById('theirTotal').textContent = formatNumberWithCommas(tTot);
-    const t = translations[state.currentLang], boxes = document.getElementById('analysisBoxes');
-    if (your.length === 0 && their.length === 0) {
-      boxes.innerHTML = `<div class="analysis-box profit-even"><div class="value" style="font-size:14px;">${t.addItems}</div></div>`;
-      return;
-    }
-    const diff = tTot - yTot;
-    let vClass = 'profit-even', vLabel = t.breakEven, vAmount = '0';
-    if (diff > 0) { vClass = 'profit-win'; vLabel = t.youGain; vAmount = '+' + formatNumberWithCommas(diff); }
-    else if (diff < 0) { vClass = 'profit-lose'; vLabel = t.youLose; vAmount = formatNumberWithCommas(Math.abs(diff)); }
-    const intel = calculateIntelligentAnalysis();
-    boxes.innerHTML = `
-      <div class="analysis-box ${vClass}"><h3>${t.valueAnalysis}</h3><div class="value">${vAmount}</div><div class="label">${vLabel}</div></div>
-      <div class="analysis-box ${intel.color}"><h3>${t.demandAnalysis}</h3><div class="value" style="font-size:${intel.verdict.length > 15 ? '16px' : '20px'}">${intel.verdict}</div><div class="label">Score: ${intel.score}</div></div>
-    `;
-  }
-
-  function calculateTrade() {
-    const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values());
-    let yTot = 0, tTot = 0;
-    your.forEach(i => yTot += i.price * i.quantity);
-    their.forEach(i => tTot += i.price * i.quantity);
-    document.getElementById('yourTotal').textContent = formatNumberWithCommas(yTot);
-    document.getElementById('theirTotal').textContent = formatNumberWithCommas(tTot);
-    const t = translations[state.currentLang], boxes = document.getElementById('analysisBoxes');
-    if (your.length === 0 && their.length === 0) {
-      boxes.innerHTML = `<div class="analysis-box profit-even"><div class="value" style="font-size:14px;">${t.addItems}</div></div>`;
-      return;
-    }
-    const diff = tTot - yTot;
-    let vClass = 'profit-even', vLabel = t.breakEven, vAmount = '0';
-    if (diff > 0) { vClass = 'profit-win'; vLabel = t.youGain; vAmount = '+' + formatNumberWithCommas(diff); }
-    else if (diff < 0) { vClass = 'profit-lose'; vLabel = t.youLose; vAmount = formatNumberWithCommas(Math.abs(diff)); }
-
-    const yByCat = {}, tByCat = {};
-    your.forEach(i => { const c = i.category; yByCat[c] = (yByCat[c] || 0) + i.quantity; });
-    their.forEach(i => { const c = i.category; tByCat[c] = (tByCat[c] || 0) + i.quantity; });
-
-    const yByRarity = {}, tByRarity = {};
-    your.forEach(i => { const r = i.rarityEn; yByRarity[r] = (yByRarity[r] || 0) + i.quantity; });
-    their.forEach(i => { const r = i.rarityEn; tByRarity[r] = (tByRarity[r] || 0) + i.quantity; });
-
-    let valueDetails = `Your offer: ${formatNumberWithCommas(yTot)}\nTheir offer: ${formatNumberWithCommas(tTot)}\nDifference: ${diff >= 0 ? '+' : ''}${formatNumberWithCommas(diff)}\n\n`;
-    valueDetails += `Your items by category:\n`;
-    Object.entries(yByCat).sort((a, b) => b[1] - a[1]).forEach(([cat, qty]) => { valueDetails += `  ${cat}: ${qty}\n`; });
-    valueDetails += `\nTheir items by category:\n`;
-    Object.entries(tByCat).sort((a, b) => b[1] - a[1]).forEach(([cat, qty]) => { valueDetails += `  ${cat}: ${qty}\n`; });
-    valueDetails += `\nYour items by supply:\n`;
-    Object.entries(yByRarity).sort((a, b) => b[1] - a[1]).forEach(([rar, qty]) => { valueDetails += `  ${rar}: ${qty}\n`; });
-    valueDetails += `\nTheir items by supply:\n`;
-    Object.entries(tByRarity).sort((a, b) => b[1] - a[1]).forEach(([rar, qty]) => { valueDetails += `  ${rar}: ${qty}\n`; });
-
-    const intel = calculateIntelligentAnalysis();
-    boxes.innerHTML = `
-      <div class="analysis-box ${vClass}" title="${valueDetails.replace(/\n/g, '&#10;')}"><h3>${t.valueAnalysis}</h3><div class="value">${vAmount}</div><div class="label">${vLabel}</div></div>
-      <div class="analysis-box ${intel.color}" title="${intel.details.replace(/\n/g, '&#10;')}"><h3>${t.demandAnalysis}</h3><div class="value" style="font-size:${intel.verdict.length > 15 ? '16px' : '20px'}">${intel.verdict}</div><div class="label">Score: ${intel.score}</div></div>
-    `;
-  }
-
+  // ---------- INICIO DE CAMBIOS ----------
   function calculateIntelligentAnalysis() {
     const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values());
-    let yRaw = 0, tRaw = 0, yEff = 0, tEff = 0;
-    let yCnt = 0, tCnt = 0;
-    let yStabilityNote = '', tStabilityNote = '';
-    let yDemandNote = '', tDemandNote = '';
-    let ySupplyNote = '', tSupplyNote = '';
-
+    let yEff = 0, tEff = 0;
     your.forEach(i => {
-      yCnt += i.quantity;
-      yRaw += i.price * i.quantity;
-      const s = (stabilityMult[i.stabilityEn] || 1);
-      const d = (demandMult[i.demandEn] || 1);
-      const r = (supplyMult[i.rarityEn] || 1);
-      yEff += i.price * i.quantity * (1 + (s - 1) * 0.4 + (d - 1) * 0.35 + (r - 1) * 0.25);
-      if (s !== 1 && !yStabilityNote.includes(i.stabilityEn)) yStabilityNote += (yStabilityNote ? ', ' : '') + i.stabilityEn;
-      if (d !== 1 && !yDemandNote.includes(i.demandEn)) yDemandNote += (yDemandNote ? ', ' : '') + i.demandEn;
-      if (r !== 1 && !ySupplyNote.includes(i.rarityEn)) ySupplyNote += (ySupplyNote ? ', ' : '') + i.rarityEn;
+      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[i.demandEn] || 1), r = (supplyMult[i.rarityEn] || 1);
+      yEff += i.price * i.quantity * s * d * r;
     });
-
     their.forEach(i => {
-      tCnt += i.quantity;
-      tRaw += i.price * i.quantity;
-      const s = (stabilityMult[i.stabilityEn] || 1);
-      const d = (demandMult[i.demandEn] || 1);
-      const r = (supplyMult[i.rarityEn] || 1);
-      tEff += i.price * i.quantity * (1 + (s - 1) * 0.4 + (d - 1) * 0.35 + (r - 1) * 0.25);
-      if (s !== 1 && !tStabilityNote.includes(i.stabilityEn)) tStabilityNote += (tStabilityNote ? ', ' : '') + i.stabilityEn;
-      if (d !== 1 && !tDemandNote.includes(i.demandEn)) tDemandNote += (tDemandNote ? ', ' : '') + i.demandEn;
-      if (r !== 1 && !tSupplyNote.includes(i.rarityEn)) tSupplyNote += (tSupplyNote ? ', ' : '') + i.rarityEn;
+      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[i.demandEn] || 1), r = (supplyMult[i.rarityEn] || 1);
+      tEff += i.price * i.quantity * s * d * r;
     });
-
     const t = translations[state.currentLang];
-    if (your.length === 0 && their.length === 0) {
-      return { score: 0, verdict: t.addItems, color: 'profit-even', details: '' };
+    if (your.length === 0 && their.length === 0) return { score: 0, verdict: t.addItems, color: 'profit-even', factors: [], yourEff: 0, theirEff: 0 };
+    let yCnt = 0, tCnt = 0;
+    your.forEach(i => yCnt += i.quantity);
+    their.forEach(i => tCnt += i.quantity);
+    const diff = tEff - yEff;
+    const freeYou = yEff === 0 && tEff > 0;
+    const freeThem = tEff === 0 && yEff > 0;
+    let vScore = 0;
+    if (freeYou) {
+      vScore = tEff >= 10000000 ? 100 : tEff >= 1000000 ? 80 : tEff >= 100000 ? 60 : 40;
+    } else if (freeThem) {
+      vScore = yEff >= 10000000 ? -100 : yEff >= 1000000 ? -80 : yEff >= 100000 ? -60 : -40;
+    } else {
+      const pct = yEff > 0 ? (diff / yEff) * 100 : (tEff > 0 ? Infinity : 0);
+      const rawScore = Math.max(-100, Math.min(100, pct * 1.5));
+      vScore = Math.round(rawScore);
     }
-
-    const freeYou = yRaw === 0 && tRaw > 0;
-    const freeThem = tRaw === 0 && yRaw > 0;
-
-    if (freeYou) return { score: 100, verdict: t.excellentGift, color: 'profit-win', details: 'You are receiving items for free!' };
-    if (freeThem) return { score: -100, verdict: t.costlyGift, color: 'profit-lose', details: 'You are giving items for free!' };
-
-    const rawPct = yRaw > 0 ? ((tRaw - yRaw) / yRaw) * 100 : 0;
-    const effPct = yEff > 0 ? ((tEff - yEff) / yEff) * 100 : 0;
-
-    let combinedPct = rawPct * 0.65 + effPct * 0.35;
-    let bulkPenalty = 0;
-
-    if (yCnt >= 3 && tCnt === 1) { bulkPenalty = -8; combinedPct += bulkPenalty; }
-    else if (tCnt >= 3 && yCnt === 1) { bulkPenalty = 8; combinedPct += bulkPenalty; }
-
-    const score = Math.min(100, Math.max(-100, Math.round((combinedPct / 50) * 100)));
     let verdict, color;
+    if (freeYou) {
+      verdict = tEff >= 10000000 ? t.excellentGift : tEff >= 1000000 ? t.favorableGift : t.smallGift;
+      color = 'profit-win';
+    } else if (freeThem) {
+      verdict = yEff >= 10000000 ? t.costlyGift : yEff >= 1000000 ? t.unfavorableGift : t.smallGift;
+      color = 'profit-lose';
+    } else {
+      if (Math.abs(vScore) <= 5) { verdict = t.breakEvenTrade; color = 'profit-even'; }
+      else if (vScore >= 75) { verdict = t.excellentTrade; color = 'profit-win'; }
+      else if (vScore >= 35) { verdict = t.favorableTrade; color = 'profit-win'; }
+      else if (vScore > 5) { verdict = t.slightlyFavorable; color = 'profit-win'; }
+      else if (vScore >= -35) { verdict = t.slightlyUnfavorable; color = 'profit-lose'; }
+      else if (vScore >= -75) { verdict = t.unfavorableTrade; color = 'profit-lose'; }
+      else { verdict = t.veryUnfavorableTrade; color = 'profit-lose'; }
+    }
+    return { score: vScore, verdict, color, factors: [`${yCnt} vs ${tCnt} items`], yourEff: yEff, theirEff: tEff };
+  }
 
-    if (score >= 85) verdict = t.excellentTrade;
-    else if (score >= 60) verdict = t.veryFavorable;
-    else if (score >= 25) verdict = t.favorable;
-    else if (score >= 0) verdict = t.slightlyFavorable;
-    else if (score >= -25) verdict = t.slightlyUnfavorable;
-    else if (score >= -60) verdict = t.unfavorable;
-    else if (score >= -85) verdict = t.veryUnfavorable;
-    else verdict = t.terribleTrade;
+  function calculateTrade() {
+    const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values());
+    let yTot = 0, tTot = 0;
+    your.forEach(i => yTot += i.price * i.quantity);
+    their.forEach(i => tTot += i.price * i.quantity);
+    document.getElementById('yourTotal').textContent = formatNumberWithCommas(yTot);
+    document.getElementById('theirTotal').textContent = formatNumberWithCommas(tTot);
+    const t = translations[state.currentLang], boxes = document.getElementById('analysisBoxes');
+    if (your.length === 0 && their.length === 0) {
+      boxes.innerHTML = `<div class="analysis-box profit-even"><div class="value" style="font-size:14px;">${t.addItems}</div></div>`;
+      return;
+    }
+    const diff = tTot - yTot;
+    let vClass = 'profit-even', vLabel = t.breakEven, vAmount = '0';
+    if (diff > 0) { vClass = 'profit-win'; vLabel = t.youGain; vAmount = '+'+formatNumberWithCommas(diff); }
+    else if (diff < 0) { vClass = 'profit-lose'; vLabel = t.youLose; vAmount = formatNumberWithCommas(Math.abs(diff)); }
+    const intel = calculateIntelligentAnalysis();
 
-    color = score > 0 ? 'profit-win' : (score < 0 ? 'profit-lose' : 'profit-even');
+    // Tooltip para el análisis de valor
+    const valueTooltip = `${t.summaryYourLabel}: ${formatNumberWithCommas(yTot)}\n${t.summaryTheirLabel}: ${formatNumberWithCommas(tTot)}\n${t.valueAnalysis}: ${diff > 0 ? '+' : ''}${formatNumberWithCommas(diff)} ${vLabel}`;
 
-    const rawSign = rawPct >= 0 ? '+' : '';
-    const effSign = effPct >= 0 ? '+' : '';
-    const bulkText = bulkPenalty !== 0 ? `\nBulk penalty: ${bulkPenalty > 0 ? '+' : ''}${bulkPenalty}%` : '';
+    // Tooltip para el análisis inteligente
+    const intelTooltip = `${t.tooltipEffValue} (${t.summaryYourLabel}): ${formatNumberWithCommas(intel.yourEff)}\n${t.tooltipEffValue} (${t.summaryTheirLabel}): ${formatNumberWithCommas(intel.theirEff)}\nScore: ${intel.score}/100 → ${intel.verdict}\n(${state.currentLang === 'es' ? 'Basado en estabilidad, demanda y rareza' : 'Based on stability, demand and rarity'})`;
 
-    let details = `Raw value diff: ${rawSign}${rawPct.toFixed(1)}%\nMarket adjusted diff: ${effSign}${effPct.toFixed(1)}%\nCombined: ${combinedPct >= 0 ? '+' : ''}${combinedPct.toFixed(1)}%${bulkText}\n`;
-    details += `\nWeights: Price 65% | Stability 40% | Demand 35% | Supply 25%\n`;
-    if (yStabilityNote) details += `\nYour stability: ${yStabilityNote}`;
-    if (tStabilityNote) details += `\nTheir stability: ${tStabilityNote}`;
-    if (yDemandNote) details += `\nYour demand: ${yDemandNote}`;
-    if (tDemandNote) details += `\nTheir demand: ${tDemandNote}`;
-    if (ySupplyNote) details += `\nYour supply: ${ySupplyNote}`;
-    if (tSupplyNote) details += `\nTheir supply: ${tSupplyNote}`;
-    details += `\n\nYour items: ${yCnt} | Their items: ${tCnt}\nFinal Score: ${score}/100`;
+    boxes.innerHTML = `
+      <div class="analysis-box ${vClass}" title="${valueTooltip.replace(/\n/g, '&#10;')}"><h3>${t.valueAnalysis}</h3><div class="value">${vAmount}</div><div class="label">${vLabel}</div></div>
+      <div class="analysis-box ${intel.color}" title="${intelTooltip.replace(/\n/g, '&#10;')}"><h3>${t.demandAnalysis}</h3><div class="value" style="font-size:${intel.verdict.length>15?'16px':'20px'}">${intel.verdict}</div><div class="label">${state.currentLang === 'es' ? 'Puntuación' : 'Score'}: ${intel.score}/100</div></div>
+    `;
+  }
+  // ---------- FIN DE CAMBIOS ----------
 
-    return { score, verdict, color, details };
+  function swapOffers() {
+    const yourItems = new Map(state.yourOffer);
+    const theirItems = new Map(state.theirOffer);
+    state.yourOffer.clear();
+    state.theirOffer.clear();
+    theirItems.forEach((item, id) => state.yourOffer.set(id, { ...item }));
+    yourItems.forEach((item, id) => state.theirOffer.set(id, { ...item }));
+    updateUI();
   }
 
   function updateUI() {
@@ -705,7 +661,7 @@
       render('valuesCalculatorList', credits.valuesCalculator);
       render('contributorsList', credits.contributors);
       render('qaTestersList', credits.qaTesters);
-    } catch (e) { }
+    } catch (e) {}
   }
 
   function initializeApp() {
@@ -803,6 +759,7 @@
     document.getElementById('categoryFilter').addEventListener('change', filterAndSortCatalog);
     document.getElementById('sortSelect').addEventListener('change', filterAndSortCatalog);
     document.getElementById('clearBtn').addEventListener('click', () => { state.yourOffer.clear(); state.theirOffer.clear(); updateUI(); });
+    document.getElementById('swapOffersBtn').addEventListener('click', swapOffers);
     document.getElementById('catalogGrid').addEventListener('click', e => {
       const mag = e.target.closest('[data-action="magnify"]'); if (mag) { openDetailModal(mag.dataset.itemId); return; }
       const card = e.target.closest('.catalog-card'); if (card && !card.style.pointerEvents) addItemFromCatalog(card.dataset.itemId);
@@ -828,9 +785,7 @@
         if ('documentPictureInPicture' in window) {
           try {
             const pipWindow = await window.documentPictureInPicture.requestWindow({
-              width: 400,
-              height: 650,
-              preferInitialWindowPlacement: true
+              width: 400, height: 650, preferInitialWindowPlacement: true
             });
             const response = await fetch('mini.html');
             const htmlText = await response.text();
@@ -844,8 +799,7 @@
             styles.forEach(style => {
               if (style.tagName === 'LINK') {
                 const link = pipWindow.document.createElement('link');
-                link.rel = 'stylesheet';
-                link.href = style.href;
+                link.rel = 'stylesheet'; link.href = style.href;
                 pipWindow.document.head.appendChild(link);
               } else if (style.tagName === 'STYLE') {
                 const newStyle = pipWindow.document.createElement('style');
