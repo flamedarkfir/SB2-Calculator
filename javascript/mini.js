@@ -64,7 +64,20 @@
   let lang = localStorage.getItem('sharkbite_lang')||'en';
   let catalog=[], catMap=new Map(), filtered=[], your=new Map(), their=new Map(), cats=new Set(), target=null;
 
-  function fm(n){return n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e3?(n/1e3).toFixed(1)+'K':n.toString();}
+  function fm(n){
+    if(n>=1e6){
+      let val = n/1e6;
+      let str = val.toFixed(3).replace(/\.?0+$/, '');
+      return str+'M';
+    }
+    if(n>=1e3){
+      let val = n/1e3;
+      let str = val.toFixed(3).replace(/\.?0+$/, '');
+      return str+'K';
+    }
+    return n.toString();
+  }
+
   function fc(n){return n.toLocaleString();}
   function norm(s){return s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
   function cleanDemandKey(demandEn) { return demandEn.replace(/\s*\(C\)\s*/i, '').trim(); }
