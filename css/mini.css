@@ -198,11 +198,6 @@ body {
   flex-shrink: 0;
 }
 
-.item-card.collector {
-  background: linear-gradient(135deg, rgba(168,85,247,0.2) 0%, rgba(139,92,246,0.12) 100%);
-  border: 1px solid rgba(168,85,247,0.4);
-}
-
 .item-card:hover {
   border-color: var(--accent);
 }
@@ -253,6 +248,7 @@ body {
   justify-content: center;
   border: 1px solid var(--bg-card);
   box-shadow: 0 1px 3px black;
+  z-index: 3;
 }
 
 .item-info {
@@ -276,11 +272,6 @@ body {
   font-weight: 500;
 }
 
-.item-card.collector .item-demand {
-  color: var(--purple);
-  font-weight: 700;
-}
-
 .qty-controls {
   display: flex;
   align-items: center;
@@ -301,11 +292,6 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-}
-
-.item-card.collector .qty-btn {
-  background: rgba(168,85,247,0.2);
-  color: var(--purple);
 }
 
 .remove-btn {
@@ -511,8 +497,7 @@ body {
 }
 
 .catalog-card.collector {
-  background: linear-gradient(145deg, rgba(168,85,247,0.25) 0%, rgba(139,92,246,0.1) 100%);
-  border-color: rgba(168,85,247,0.5);
+  border: 1px solid rgba(168,85,247,0.35);
 }
 
 .catalog-card.value-pending {
@@ -523,6 +508,25 @@ body {
 .catalog-card:hover {
   border-color: var(--accent);
   background: #1e2648;
+}
+
+.mini-collector-badge {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  background: var(--purple);
+  color: white;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  font-size: 9px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 5;
+  border: 1px solid rgba(0,0,0,0.3);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.4);
 }
 
 .catalog-img {
@@ -561,8 +565,4 @@ body {
   font-size: 11px;
   font-weight: 800;
   color: var(--warning);
-}
-
-.catalog-card.collector .catalog-price {
-  color: var(--purple);
 }
