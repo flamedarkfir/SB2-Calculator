@@ -51,7 +51,9 @@
       veryUnfavorableTrade: 'Not a good trade',
       excellentGift: 'Incredible gift!', favorableGift: 'Nice gift!', smallGift: 'Small gift',
       costlyGift: 'Costly gift!', unfavorableGift: 'Not a good gift',
-      tooltipEffValue: 'Effective Value'
+      tooltipEffValue: 'Effective Value',
+      undoBtnTitle: 'Undo',
+      redoBtnTitle: 'Redo'
     },
     es: {
       mainTitle: 'SHARKBITE 2', mainSubtitle: 'CALCULADORA DE TRADEOS',
@@ -85,7 +87,9 @@
       veryUnfavorableTrade: 'No es un buen trato',
       excellentGift: '¡Regalo increíble!', favorableGift: 'Buen regalo', smallGift: 'Regalo pequeño',
       costlyGift: 'Regalo costoso', unfavorableGift: 'Regalo desfavorable',
-      tooltipEffValue: 'Valor Efectivo'
+      tooltipEffValue: 'Valor Efectivo',
+      undoBtnTitle: 'Deshacer',
+      redoBtnTitle: 'Rehacer'
     }
   };
 
@@ -101,7 +105,10 @@
     lastCategoryFilter: '',
     lastSortOption: 'price-high',
     changelogData: null,
-    calculatorChangelogData: null
+    calculatorChangelogData: null,
+    undoStack: [],
+    redoStack: [],
+    maxUndoSteps: 50
   };
 
   const numberFormatCache = new Map();
@@ -153,6 +160,79 @@
     return score;
   }
 
+  function getCurrentSnapshot() {
+    const yourSnapshot = Array.from(state.yourOffer.entries()).map(([id, item]) => ({id, quantity: item.quantity}));
+    const theirSnapshot = Array.from(state.theirOffer.entries()).map(([id, item]) => ({id, quantity: item.quantity}));
+    return { your: yourSnapshot, their: theirSnapshot };
+  }
+
+  function restoreSnapshot(snapshot) {
+    state.yourOffer.clear();
+    snapshot.your.forEach(({id, quantity}) => {
+      const catalogItem = state.catalogMap.get(id);
+      if (catalogItem) state.yourOffer.set(id, { ...catalogItem, quantity });
+    });
+    state.theirOffer.clear();
+    snapshot.their.forEach(({id, quantity}) => {
+      const catalogItem = state.catalogMap.get(id);
+      if (catalogItem) state.theirOffer.set(id, { ...catalogItem, quantity });
+    });
+  }
+
+  function showUndoRedoNotification(type) {
+    if (window.innerWidth < 768) return;
+    const t = translations[state.currentLang];
+    const msg = type === 'undo' ? t.undoBtnTitle : t.redoBtnTitle;
+    const container = document.getElementById('undoNotificationContainer');
+    if (!container) return;
+    const card = document.createElement('div');
+    card.className = 'undo-notification-card';
+    card.textContent = msg;
+    const existingCards = container.querySelectorAll('.undo-notification-card');
+    if (existingCards.length >= 3) {
+      existingCards[0].remove();
+    }
+    container.appendChild(card);
+    setTimeout(() => {
+      if (card.parentNode) card.remove();
+    }, 2000);
+  }
+
+  function pushUndoState() {
+    state.redoStack = [];
+    const snapshot = getCurrentSnapshot();
+    state.undoStack.push(snapshot);
+    if (state.undoStack.length > state.maxUndoSteps) state.undoStack.shift();
+    updateUndoRedoButtons();
+  }
+
+  function popUndoState() {
+    if (state.undoStack.length === 0) return;
+    const currentSnapshot = getCurrentSnapshot();
+    state.redoStack.push(currentSnapshot);
+    const previous = state.undoStack.pop();
+    restoreSnapshot(previous);
+    updateUI();
+    updateUndoRedoButtons();
+    showUndoRedoNotification('undo');
+  }
+
+  function popRedoState() {
+    if (state.redoStack.length === 0) return;
+    const currentSnapshot = getCurrentSnapshot();
+    state.undoStack.push(currentSnapshot);
+    const next = state.redoStack.pop();
+    restoreSnapshot(next);
+    updateUI();
+    updateUndoRedoButtons();
+    showUndoRedoNotification('redo');
+  }
+
+  function updateUndoRedoButtons() {
+    document.getElementById('undoBtn').disabled = state.undoStack.length === 0;
+    document.getElementById('redoBtn').disabled = state.redoStack.length === 0;
+  }
+
   function updateLanguage() {
     const t = translations[state.currentLang];
     document.getElementById('mainTitle').textContent = t.mainTitle;
@@ -181,8 +261,10 @@
     document.getElementById('creditsCloseBtn').textContent = t.closeBtn;
     document.getElementById('confirmTitle').textContent = t.confirmTitle;
     document.getElementById('confirmMessage').textContent = t.confirmMessage;
-    document.getElementById('calculatorChangelogTitle').textContent = state.currentLang === 'es' ? 'Actualizaciones de la Calculadora' : 'Calculator Updates';
+    document.getElementById('calculatorChangelogTitle').textContent = state.currentLang === 'es' ? 'Información de la Calculadora' : 'Calculator Info';
     document.getElementById('calculatorChangelogOkBtn').textContent = t.closeBtn;
+    document.getElementById('undoBtn').title = t.undoBtnTitle;
+    document.getElementById('redoBtn').title = t.redoBtnTitle;
     const swapBtn = document.getElementById('swapOffersBtn');
     if (swapBtn) swapBtn.textContent = t.swapBtn;
     const sortSelect = document.getElementById('sortSelect');
@@ -245,6 +327,9 @@
       state.orderedCategories = data.categories.map(cat => cat[state.currentLang]);
       state.changelogData = data.changelog;
       state.calculatorChangelogData = data.calculatorChangelog;
+      state.undoStack = [];
+      state.redoStack = [];
+      updateUndoRedoButtons();
       [state.yourOffer, state.theirOffer].forEach(map => {
         for (let [id, item] of map) {
           const updated = state.catalogMap.get(id);
@@ -290,7 +375,7 @@
       return line;
     }).join('\n');
     document.getElementById('calculatorChangelogBody').innerHTML = `<div class="changelog-text">${processText(text)}</div>`;
-    document.getElementById('calculatorChangelogTitle').textContent = state.currentLang === 'es' ? 'Actualizaciones de la Calculadora' : 'Calculator Updates';
+    document.getElementById('calculatorChangelogTitle').textContent = state.currentLang === 'es' ? 'Información de la Calculadora' : 'Calculator Info';
     document.getElementById('calculatorChangelogModal').style.display = 'flex';
   }
 
@@ -421,6 +506,7 @@
 
   function addItemFromCatalog(itemId) {
     const item = state.catalogMap.get(itemId); if (!item || item.isValuePending) return;
+    pushUndoState();
     const targetMap = state.currentTarget === 'your' ? state.yourOffer : state.theirOffer;
     const existing = targetMap.get(item.id);
     if (existing) { existing.quantity++; updateExistingItemInList(state.currentTarget, item.id, existing.quantity); }
@@ -475,6 +561,7 @@
   }
 
   function changeQuantityInOffer(target, itemId, delta) {
+    pushUndoState();
     const targetMap = target === 'your' ? state.yourOffer : state.theirOffer, item = targetMap.get(itemId);
     if (!item) return;
     item.quantity += delta;
@@ -485,6 +572,7 @@
   }
 
   function removeItem(target, itemId) {
+    pushUndoState();
     const targetMap = target === 'your' ? state.yourOffer : state.theirOffer;
     targetMap.delete(itemId);
     removeItemFromList(target, itemId);
@@ -642,6 +730,7 @@
   }
 
   function swapOffers() {
+    pushUndoState();
     const yourItems = new Map(state.yourOffer);
     const theirItems = new Map(state.theirOffer);
     state.yourOffer.clear();
@@ -671,6 +760,13 @@
       render('contributorsList', credits.contributors);
       render('qaTestersList', credits.qaTesters);
     } catch (e) {}
+  }
+
+  function clearAll() {
+    pushUndoState();
+    state.yourOffer.clear();
+    state.theirOffer.clear();
+    updateUI();
   }
 
   function initializeApp() {
@@ -706,6 +802,11 @@
   }
 
   function initializeEvents() {
+    const notifContainer = document.createElement('div');
+    notifContainer.id = 'undoNotificationContainer';
+    notifContainer.className = 'undo-notification-container';
+    document.body.appendChild(notifContainer);
+
     document.getElementById('langSelect').addEventListener('change', e => {
       state.currentLang = e.target.value;
       localStorage.setItem('sharkbite_lang', state.currentLang);
@@ -767,7 +868,9 @@
     document.getElementById('searchInput').addEventListener('input', filterAndSortCatalog);
     document.getElementById('categoryFilter').addEventListener('change', filterAndSortCatalog);
     document.getElementById('sortSelect').addEventListener('change', filterAndSortCatalog);
-    document.getElementById('clearBtn').addEventListener('click', () => { state.yourOffer.clear(); state.theirOffer.clear(); updateUI(); });
+    document.getElementById('clearBtn').addEventListener('click', clearAll);
+    document.getElementById('undoBtn').addEventListener('click', popUndoState);
+    document.getElementById('redoBtn').addEventListener('click', popRedoState);
     document.getElementById('swapOffersBtn').addEventListener('click', swapOffers);
     document.getElementById('catalogGrid').addEventListener('click', e => {
       const mag = e.target.closest('[data-action="magnify"]'); if (mag) { openDetailModal(mag.dataset.itemId); return; }
@@ -787,6 +890,19 @@
     document.getElementById('changelogModal').addEventListener('click', e => { if (e.target.id === 'changelogModal') document.getElementById('changelogModal').style.display = 'none'; });
     document.getElementById('creditsModal').addEventListener('click', e => { if (e.target.id === 'creditsModal') document.getElementById('creditsModal').style.display = 'none'; });
     document.getElementById('confirmModal').addEventListener('click', e => { if (e.target.id === 'confirmModal') document.getElementById('confirmModal').style.display = 'none'; });
+
+    document.addEventListener('keydown', (e) => {
+      const tag = document.activeElement?.tagName;
+      if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      if (e.key === 'z' || e.key === 'Z') {
+        e.preventDefault();
+        popUndoState();
+      } else if (e.key === 'x' || e.key === 'X') {
+        e.preventDefault();
+        popRedoState();
+      }
+    });
 
     const miniBtn = document.getElementById('openMiniBtn');
     if (miniBtn) {
