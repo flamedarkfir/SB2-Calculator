@@ -37,7 +37,7 @@
       detailNotesHeader: 'Notes:', detailPriceHeader: 'Price:', detailRarityHeader: 'Supply:', detailStabilityHeader: 'Stability:',
       creditsBtn: 'Credits', creditsTitle: 'Credits',
       confirmTitle: 'Are you sure?', confirmMessage: 'The changelog will no longer be displayed when you visit this site.',
-      notAvailable: 'Not available', valuePending: 'Value pending', valuePendingCategory: 'Value Pending Items',
+      notAvailable: 'Not available', valuePending: 'Value pending', valuePendingCategory: 'Value Pending',
       errorLoading: 'Error loading data. Please refresh.',
       showAlways: 'Show on startup',
       swapBtn: '⇄',
@@ -45,13 +45,13 @@
       tooltipTotalQty: 'Total quantity',
       tooltipAvgValue: 'Avg. value/item',
       tooltipTopItem: 'Top item',
-      excellentTrade: 'Excellent trade!', favorableTrade: 'Favorable trade',
-      slightlyFavorable: 'Slightly favorable', breakEvenTrade: 'Break Even',
+      excellentTrade: 'Great deal!', favorableTrade: 'Favorable trade',
+      slightlyFavorable: 'Slightly favorable', breakEvenTrade: 'Fair trade',
       slightlyUnfavorable: 'Slightly unfavorable', unfavorableTrade: 'Unfavorable trade',
-      veryUnfavorableTrade: 'Very unfavorable trade!',
-      excellentGift: 'Excellent gift!', favorableGift: 'Favorable gift', smallGift: 'Small gift',
-      costlyGift: 'Costly gift!', unfavorableGift: 'Unfavorable gift',
-      tooltipEffValue: 'Effective Value'  // nueva clave
+      veryUnfavorableTrade: 'Not a good trade',
+      excellentGift: 'Incredible gift!', favorableGift: 'Nice gift!', smallGift: 'Small gift',
+      costlyGift: 'Costly gift!', unfavorableGift: 'Not a good gift',
+      tooltipEffValue: 'Effective Value'
     },
     es: {
       mainTitle: 'SHARKBITE 2', mainSubtitle: 'CALCULADORA DE TRADEOS',
@@ -79,13 +79,13 @@
       tooltipTotalQty: 'Cantidad total',
       tooltipAvgValue: 'Valor prom./ítem',
       tooltipTopItem: 'Ítem principal',
-      excellentTrade: '¡Trade excelente!', favorableTrade: 'Trade favorable',
-      slightlyFavorable: 'Levemente favorable', breakEvenTrade: 'Equilibrado',
-      slightlyUnfavorable: 'Levemente desfavorable', unfavorableTrade: 'Trade desfavorable',
-      veryUnfavorableTrade: '¡Trade muy desfavorable!',
-      excellentGift: '¡Regalo excelente!', favorableGift: 'Regalo favorable', smallGift: 'Regalo pequeño',
-      costlyGift: '¡Regalo costoso!', unfavorableGift: 'Regalo desfavorable',
-      tooltipEffValue: 'Valor Efectivo'  // nueva clave
+      excellentTrade: '¡Buen trato!', favorableTrade: 'Trato favorable',
+      slightlyFavorable: 'Ligeramente favorable', breakEvenTrade: 'Trato justo',
+      slightlyUnfavorable: 'Ligeramente desfavorable', unfavorableTrade: 'Trato desfavorable',
+      veryUnfavorableTrade: 'No es un buen trato',
+      excellentGift: '¡Regalo increíble!', favorableGift: 'Buen regalo', smallGift: 'Regalo pequeño',
+      costlyGift: 'Regalo costoso', unfavorableGift: 'Regalo desfavorable',
+      tooltipEffValue: 'Valor Efectivo'
     }
   };
 
@@ -95,7 +95,7 @@
     filteredCatalog: [],
     yourOffer: new Map(),
     theirOffer: new Map(),
-    categories: new Set(),
+    orderedCategories: [],
     currentLang: 'en',
     currentTarget: null,
     lastCategoryFilter: '',
@@ -127,6 +127,10 @@
   function normalizeString(str) {
     const accents = {'á':'a','é':'e','í':'i','ó':'o','ú':'u','à':'a','è':'e','ì':'i','ò':'o','ù':'u','ä':'a','ë':'e','ï':'i','ö':'o','ü':'u','ñ':'n','ç':'c'};
     return str.toLowerCase().replace(/[áéíóúàèìòùäëïöüñç]/g, c => accents[c] || c);
+  }
+
+  function cleanDemandKey(demandEn) {
+    return demandEn.replace(/\s*\(C\)\s*/i, '').trim();
   }
 
   function calculateRelevanceScore(item, searchTerm) {
@@ -196,9 +200,15 @@
   function updateCategoryFilter() {
     const filter = document.getElementById('categoryFilter');
     const t = translations[state.currentLang];
-    const categories = Array.from(state.categories).sort();
     filter.innerHTML = `<option value="">${t.allCategories}</option>`;
-    categories.forEach(cat => { if (cat) { const o = document.createElement('option'); o.value = cat; o.textContent = cat; filter.appendChild(o); } });
+    state.orderedCategories.forEach(cat => {
+      const o = document.createElement('option');
+      o.value = cat;
+      o.textContent = cat;
+      filter.appendChild(o);
+    });
+    filter.appendChild(document.createElement('option')).textContent = state.currentLang === 'es' ? 'Coleccionista' : 'Collector';
+    filter.appendChild(document.createElement('option')).textContent = t.valuePendingCategory;
     filter.value = '';
     state.lastCategoryFilter = '';
   }
@@ -232,17 +242,7 @@
       });
       state.catalogMap.clear();
       state.catalog.forEach(item => state.catalogMap.set(item.id, item));
-      if (data.categories && Array.isArray(data.categories)) {
-        state.categories = new Set(data.categories.map(cat => cat[state.currentLang]));
-      } else {
-        const catSet = new Set();
-        state.catalog.forEach(item => {
-          catSet.add(item.category);
-          if (item.isCollector) catSet.add(state.currentLang === 'es' ? 'Coleccionista' : 'Collector');
-          if (item.isValuePending) catSet.add(translations[state.currentLang].valuePendingCategory);
-        });
-        state.categories = catSet;
-      }
+      state.orderedCategories = data.categories.map(cat => cat[state.currentLang]);
       state.changelogData = data.changelog;
       state.calculatorChangelogData = data.calculatorChangelog;
       [state.yourOffer, state.theirOffer].forEach(map => {
@@ -265,7 +265,7 @@
     if (!state.changelogData) return;
     const t = translations[state.currentLang];
     const text = state.changelogData.entries[state.currentLang];
-    const processText = (t) => t.split('\n').map(line => {
+    const processText = (txt) => txt.split('\n').map(line => {
       line = line.replace(/:([a-zA-Z0-9_]+):/g, (m, f) => `<img class="emoji" src="images/${f}.webp" alt="${f}" style="vertical-align:middle;">`);
       line = line.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>');
       return line;
@@ -300,6 +300,7 @@
     const sortOption = document.getElementById('sortSelect').value;
     state.lastCategoryFilter = categoryFilter;
     state.lastSortOption = sortOption;
+
     state.filteredCatalog = state.catalog.filter(item => {
       const matchesSearch = !searchTerm ||
         normalizeString(item.name).includes(searchTerm) ||
@@ -308,36 +309,46 @@
         normalizeString(item.category).includes(searchTerm);
       const matchesCategory = !categoryFilter ||
         item.categories.includes(categoryFilter) ||
-        (item.isValuePending && categoryFilter === translations[state.currentLang].valuePendingCategory);
+        (item.isValuePending && categoryFilter === translations[state.currentLang].valuePendingCategory) ||
+        (item.isCollector && categoryFilter === (state.currentLang === 'es' ? 'Coleccionista' : 'Collector'));
       return matchesSearch && matchesCategory;
     });
-    if (searchTerm) {
-      state.filteredCatalog.forEach(item => item.relevanceScore = calculateRelevanceScore(item, searchTerm));
-      state.filteredCatalog.sort((a, b) => {
-        if (a.isValuePending && !b.isValuePending) return 1;
-        if (!a.isValuePending && b.isValuePending) return -1;
-        const sd = b.relevanceScore - a.relevanceScore;
-        if (sd !== 0) return sd;
-        return applySort(a, b, sortOption);
-      });
-    } else {
-      state.filteredCatalog.sort((a, b) => {
-        if (a.isValuePending && !b.isValuePending) return 1;
-        if (!a.isValuePending && b.isValuePending) return -1;
-        return applySort(a, b, sortOption);
-      });
-    }
-    renderCatalog();
-  }
 
-  function applySort(a, b, sortOption) {
-    switch (sortOption) {
-      case 'price-high': return b.price - a.price;
-      case 'price-low': return a.price - b.price;
-      case 'demand': return (demandRanks[b.demand.toLowerCase()] || 1) - (demandRanks[a.demand.toLowerCase()] || 1);
-      case 'name': return a.name.localeCompare(b.name);
-      default: return 0;
+    if (searchTerm) {
+      state.filteredCatalog.forEach(item => {
+        item.relevanceScore = calculateRelevanceScore(item, searchTerm);
+      });
     }
+
+    state.filteredCatalog.sort((a, b) => {
+      if (a.isValuePending && !b.isValuePending) return 1;
+      if (!a.isValuePending && b.isValuePending) return -1;
+
+      let primary = 0;
+      switch (sortOption) {
+        case 'price-high': primary = b.price - a.price; break;
+        case 'price-low': primary = a.price - b.price; break;
+        case 'demand': {
+          const ra = demandRanks[cleanDemandKey(a.demandEn).toLowerCase()] || 0;
+          const rb = demandRanks[cleanDemandKey(b.demandEn).toLowerCase()] || 0;
+          primary = rb - ra;
+          break;
+        }
+        case 'name': primary = a.name.localeCompare(b.name); break;
+      }
+
+      if (primary !== 0) return primary;
+
+      if (searchTerm) {
+        const ra = a.relevanceScore || 0;
+        const rb = b.relevanceScore || 0;
+        if (ra !== rb) return rb - ra;
+      }
+
+      return a.name.localeCompare(b.name);
+    });
+
+    renderCatalog();
   }
 
   function renderCatalog() {
@@ -352,12 +363,13 @@
     }
     state.filteredCatalog.forEach(item => {
       const card = document.createElement('div');
-      card.className = 'catalog-card' + (item.isCollector ? ' collector' : '') + (item.isValuePending ? ' value-pending' : '');
+      card.className = 'catalog-card' + (item.isValuePending ? ' value-pending' : '');
       card.dataset.itemId = item.id;
       const priceDisplay = item.isValuePending ? `<div class="catalog-price value-pending-text">${t.valuePending}</div>` : `<div class="catalog-price">${formatNumber(item.price)}</div>`;
       const catBadges = item.isCollector ? `<div class="catalog-category">${item.category}</div><div class="catalog-category collector-category">${state.currentLang==='es'?'Coleccionista':'Collector'}</div>` : `<div class="catalog-category">${item.category}</div>`;
       card.innerHTML = `
         <div class="catalog-magnifier" data-action="magnify" data-item-id="${item.id}"><img src="images/lupa.webp" alt="Magnifier" class="magnifier-img"></div>
+        ${item.isCollector ? '<div class="catalog-collector-badge">C</div>' : ''}
         <img class="catalog-img" src="${item.image}" alt="${item.name}" loading="lazy" onerror="this.src='images/logo.webp'">
         <div class="catalog-info">
           ${catBadges}
@@ -371,7 +383,7 @@
           ${priceDisplay}
         </div>
       `;
-      if (item.isValuePending) { card.style.pointerEvents = 'none'; card.style.opacity = '0.6'; card.querySelector('.catalog-magnifier').style.pointerEvents = 'auto'; }
+      if (item.isValuePending) { card.style.pointerEvents = 'none'; card.style.opacity = '0.6'; }
       frag.appendChild(card);
     });
     grid.replaceChildren(frag);
@@ -395,7 +407,7 @@
     document.getElementById('detailTitle').textContent = item.name;
     document.getElementById('detailCategory').textContent = item.category;
     document.getElementById('detailDemand').textContent = item.demand;
-    document.getElementById('detailRarity').textContent = item.rarity;
+    document.getElementById('detailRarity').textContent = item.rarity === 'None' ? '-' : item.rarity;
     document.getElementById('detailStability').textContent = item.stability;
     document.getElementById('detailAvailability').textContent = item.availability;
     document.getElementById('detailNotes').textContent = item.notes || '-';
@@ -430,7 +442,7 @@
     const listEl = document.getElementById(target+'List'), t = translations[state.currentLang];
     if (listEl.querySelector('.empty-state')) listEl.querySelector('.empty-state').remove();
     const card = document.createElement('div');
-    card.className = 'item-card' + (item.isCollector ? ' collector' : '');
+    card.className = 'item-card';
     card.dataset.itemId = item.id;
     card.innerHTML = `
       <div class="item-img-container">
@@ -440,7 +452,7 @@
       </div>
       <div class="item-info">
         <div class="item-name">${item.name}</div>
-        <div class="item-demand">${item.demand}${item.rarity!==t.notAvailable?' · '+item.rarity:''}</div>
+        <div class="item-demand">${item.demand}${item.rarity!=='None' && item.rarity!==t.notAvailable ? ' · '+item.rarity : ''}</div>
       </div>
       <div class="qty-controls">
         <button class="qty-btn" data-action="dec" data-target="${target}" data-id="${item.id}">−</button>
@@ -526,7 +538,7 @@
     }
     items.forEach(item => {
       const card = document.createElement('div');
-      card.className = 'item-card' + (item.isCollector ? ' collector' : '');
+      card.className = 'item-card';
       card.dataset.itemId = item.id;
       card.innerHTML = `
         <div class="item-img-container">
@@ -536,7 +548,7 @@
         </div>
         <div class="item-info">
           <div class="item-name">${item.name}</div>
-          <div class="item-demand">${item.demand}${item.rarity!==t.notAvailable?' · '+item.rarity:''}</div>
+          <div class="item-demand">${item.demand}${item.rarity!=='None' && item.rarity!==t.notAvailable ? ' · '+item.rarity : ''}</div>
         </div>
         <div class="qty-controls">
           <button class="qty-btn" data-action="dec" data-target="${target}" data-id="${item.id}">−</button>
@@ -550,16 +562,17 @@
     listEl.replaceChildren(frag);
   }
 
-  // ---------- INICIO DE CAMBIOS ----------
   function calculateIntelligentAnalysis() {
     const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values());
     let yEff = 0, tEff = 0;
     your.forEach(i => {
-      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[i.demandEn] || 1), r = (supplyMult[i.rarityEn] || 1);
+      const cleanedDemand = cleanDemandKey(i.demandEn);
+      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1), r = (supplyMult[i.rarityEn] || 1);
       yEff += i.price * i.quantity * s * d * r;
     });
     their.forEach(i => {
-      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[i.demandEn] || 1), r = (supplyMult[i.rarityEn] || 1);
+      const cleanedDemand = cleanDemandKey(i.demandEn);
+      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1), r = (supplyMult[i.rarityEn] || 1);
       tEff += i.price * i.quantity * s * d * r;
     });
     const t = translations[state.currentLang];
@@ -582,10 +595,14 @@
     }
     let verdict, color;
     if (freeYou) {
-      verdict = tEff >= 10000000 ? t.excellentGift : tEff >= 1000000 ? t.favorableGift : t.smallGift;
+      if (tEff >= 10000000) { verdict = t.excellentGift; }
+      else if (tEff >= 1000000) { verdict = t.favorableGift; }
+      else { verdict = t.smallGift; }
       color = 'profit-win';
     } else if (freeThem) {
-      verdict = yEff >= 10000000 ? t.costlyGift : yEff >= 1000000 ? t.unfavorableGift : t.smallGift;
+      if (yEff >= 10000000) { verdict = t.costlyGift; }
+      else if (yEff >= 1000000) { verdict = t.unfavorableGift; }
+      else { verdict = t.smallGift; }
       color = 'profit-lose';
     } else {
       if (Math.abs(vScore) <= 5) { verdict = t.breakEvenTrade; color = 'profit-even'; }
@@ -616,19 +633,13 @@
     if (diff > 0) { vClass = 'profit-win'; vLabel = t.youGain; vAmount = '+'+formatNumberWithCommas(diff); }
     else if (diff < 0) { vClass = 'profit-lose'; vLabel = t.youLose; vAmount = formatNumberWithCommas(Math.abs(diff)); }
     const intel = calculateIntelligentAnalysis();
-
-    // Tooltip para el análisis de valor
     const valueTooltip = `${t.summaryYourLabel}: ${formatNumberWithCommas(yTot)}\n${t.summaryTheirLabel}: ${formatNumberWithCommas(tTot)}\n${t.valueAnalysis}: ${diff > 0 ? '+' : ''}${formatNumberWithCommas(diff)} ${vLabel}`;
-
-    // Tooltip para el análisis inteligente
     const intelTooltip = `${t.tooltipEffValue} (${t.summaryYourLabel}): ${formatNumberWithCommas(intel.yourEff)}\n${t.tooltipEffValue} (${t.summaryTheirLabel}): ${formatNumberWithCommas(intel.theirEff)}\nScore: ${intel.score}/100 → ${intel.verdict}\n(${state.currentLang === 'es' ? 'Basado en estabilidad, demanda y rareza' : 'Based on stability, demand and rarity'})`;
-
     boxes.innerHTML = `
-      <div class="analysis-box ${vClass}" title="${valueTooltip.replace(/\n/g, '&#10;')}"><h3>${t.valueAnalysis}</h3><div class="value">${vAmount}</div><div class="label">${vLabel}</div></div>
-      <div class="analysis-box ${intel.color}" title="${intelTooltip.replace(/\n/g, '&#10;')}"><h3>${t.demandAnalysis}</h3><div class="value" style="font-size:${intel.verdict.length>15?'16px':'20px'}">${intel.verdict}</div><div class="label">${state.currentLang === 'es' ? 'Puntuación' : 'Score'}: ${intel.score}/100</div></div>
+      <div class="analysis-box ${vClass}" title="${valueTooltip}"><h3>${t.valueAnalysis}</h3><div class="value">${vAmount}</div><div class="label">${vLabel}</div></div>
+      <div class="analysis-box ${intel.color}" title="${intelTooltip}"><h3>${t.demandAnalysis}</h3><div class="value" style="font-size:${intel.verdict.length>15?'16px':'20px'}">${intel.verdict}</div><div class="label">${state.currentLang === 'es' ? 'Puntuación' : 'Score'}: ${intel.score}/100</div></div>
     `;
   }
-  // ---------- FIN DE CAMBIOS ----------
 
   function swapOffers() {
     const yourItems = new Map(state.yourOffer);
@@ -656,8 +667,6 @@
         }).join('');
       };
       render('developersList', credits.developers);
-      //render('staffMembersList', credits.staffMembers);
-      //render('valueTeamList', credits.valueTeam);
       render('valuesCalculatorList', credits.valuesCalculator);
       render('contributorsList', credits.contributors);
       render('qaTestersList', credits.qaTesters);
@@ -787,48 +796,28 @@
             const pipWindow = await window.documentPictureInPicture.requestWindow({
               width: 400, height: 650, preferInitialWindowPlacement: true
             });
+            const baseUrl = window.location.origin;
+            pipWindow.document.write(`<!DOCTYPE html><html><head><base href="${baseUrl}/"><meta charset="UTF-8"><title>SB2 Mini Trade</title></head><body></body></html>`);
+            pipWindow.document.close();
+            const link = pipWindow.document.createElement('link');
+            link.rel = 'stylesheet'; link.href = 'css/mini.css';
+            pipWindow.document.head.appendChild(link);
             const response = await fetch('mini.html');
             const htmlText = await response.text();
             const parser = new DOMParser();
             const doc = parser.parseFromString(htmlText, 'text/html');
-            const styles = doc.querySelectorAll('link[rel="stylesheet"], style');
-            const scripts = doc.querySelectorAll('script');
             const bodyContent = doc.body.innerHTML;
-            pipWindow.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>SB2 Mini Trade</title></head><body></body></html>');
-            pipWindow.document.close();
-            styles.forEach(style => {
-              if (style.tagName === 'LINK') {
-                const link = pipWindow.document.createElement('link');
-                link.rel = 'stylesheet'; link.href = style.href;
-                pipWindow.document.head.appendChild(link);
-              } else if (style.tagName === 'STYLE') {
-                const newStyle = pipWindow.document.createElement('style');
-                newStyle.textContent = style.textContent;
-                pipWindow.document.head.appendChild(newStyle);
-              }
-            });
-            scripts.forEach(script => {
-              if (script.src) {
-                const newScript = pipWindow.document.createElement('script');
-                newScript.src = script.src;
-                pipWindow.document.head.appendChild(newScript);
-              } else if (script.textContent && !script.textContent.includes('mini.js')) {
-                const inlineScript = pipWindow.document.createElement('script');
-                inlineScript.textContent = script.textContent;
-                pipWindow.document.head.appendChild(inlineScript);
-              }
-            });
             pipWindow.document.body.innerHTML = bodyContent;
             const currentLang = localStorage.getItem('sharkbite_lang') || 'en';
             pipWindow.localStorage.setItem('sharkbite_lang', currentLang);
-            const miniScript = pipWindow.document.createElement('script');
-            miniScript.src = 'javascript/mini.js';
-            pipWindow.document.head.appendChild(miniScript);
+            const script = pipWindow.document.createElement('script');
+            script.src = 'javascript/mini.js';
+            pipWindow.document.head.appendChild(script);
           } catch (err) {
-            alert('No se pudo abrir la ventana flotante. Intenta de nuevo.');
+            window.open('mini.html', '_blank');
           }
         } else {
-          alert('Tu navegador no soporta ventanas flotantes (Picture-in-Picture). Usa Chrome o Edge actualizados.');
+          window.open('mini.html', '_blank');
         }
       });
     }
