@@ -1627,7 +1627,7 @@ h1 {
     display: flex !important;
     flex-direction: row !important;
     align-items: center;
-    gap: 6px;
+    gap: 12px;
     margin-top: 0 !important;
     width: auto !important;
     justify-content: flex-start;
@@ -1639,7 +1639,7 @@ h1 {
     background: rgba(59, 130, 246, 0.3);
   }
   .remove-btn {
-    margin-left: 0 !important;
+    margin-left: 12px !important;
   }
   .offer-footer {
     font-size: 12px;
