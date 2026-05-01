@@ -11134,10 +11134,10 @@
     }
   },
   "calculatorChangelog": {
-    "lastUpdated": "2026-04-18",
+    "lastUpdated": "2026-05-01",
     "entries": {
-      "en": "**Calculator Updates:**\n- Added permanent changelog button\n- Added this calculator-specific changelog\n- Improved search performance\n- Mobile layout optimizations",
-      "es": "**Actualizaciones de la Calculadora:**\n- Botón de changelog permanente añadido\n- Añadido este registro de cambios de la calculadora\n- Mejora en rendimiento de búsqueda\n- Optimizaciones para móvil"
+      "en": "**Calculator Updates:**\n- Added permanent changelog button\n- Added this calculator-specific changelog\n- Improved search performance\n- Mobile layout optimizations\n\n**v1.211**\n- Undo/Redo system with full history (up to 50 steps)\n- Desktop: keyboard shortcuts (Z = Undo, X = Redo)\n- Desktop: floating toast notifications for undo/redo actions\n- Mobile: on-screen undo/redo buttons above offers\n- Visual polish and minor bug fixes",
+      "es": "**Actualizaciones de la Calculadora:**\n- Botón de changelog permanente añadido\n- Añadido este registro de cambios de la calculadora\n- Mejora en rendimiento de búsqueda\n- Optimizaciones para móvil\n\n**v1.211**\n- Sistema de Deshacer/Rehacer con historial (hasta 50 pasos)\n- Escritorio: atajos de teclado (Z = Deshacer, X = Rehacer)\n- Escritorio: notificaciones flotantes para acciones de deshacer/rehacer\n- Móvil: botones de deshacer/rehacer en pantalla sobre las ofertas\n- Pulido visual y correcciones menores"
     }
   }
 }
