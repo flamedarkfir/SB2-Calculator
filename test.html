@@ -69,7 +69,7 @@
   <div class="lang-prompt-modal" id="langPromptModal" style="display: none;">
     <div class="lang-prompt-content">
       <img class="logo" id="langLogo" src="images/logo_trade_empire.webp" alt="SharkBite 2 Logo" loading="lazy" onerror="this.style.display='none'">
-      <div class="lang-prompt-title" id="langPromptTitle">Select Language / Seleccionar Idioma</div>
+      <div class="lang-prompt-title" id="langPromptTitle">Select Language / Seleccion ar Idioma</div>
       <select id="langPromptSelect" class="lang-prompt-select">
         <option value="en" selected>English</option>
         <option value="es">Español</option>
@@ -87,7 +87,7 @@
       <div class="header-buttons">
         <button class="credits-btn" id="creditsBtn">Credits</button>
         <button class="credits-btn" id="changelogBtn">Changelog</button>
-        <button class="credits-btn" id="calcChangelogBtn">Calc Updates</button>
+        <button class="credits-btn" id="calcChangelogBtn">Calc Info</button>
         <button id="openMiniBtn" class="credits-btn">Mini</button>
         <select id="langSelect" class="lang-select">
           <option value="en" selected>English</option>
@@ -97,30 +97,36 @@
     </header>
     <div class="main-layout">
       <div class="card">
-        <div class="offers-grid">
-          <div class="offer-panel">
-            <div class="offer-header">
-              <div class="offer-title" id="yourOfferTitle">YOUR OFFER</div>
-              <button class="add-btn" id="addYourBtn" aria-label="Add to your offer">+</button>
+        <div class="undo-container">
+          <button id="undoBtn" class="undo-btn" title="Undo" disabled>↩</button>
+          <button id="redoBtn" class="undo-btn" title="Redo" disabled>↪</button>
+        </div>
+        <div class="offers-wrapper">
+          <div class="offers-grid">
+            <div class="offer-panel">
+              <div class="offer-header">
+                <div class="offer-title" id="yourOfferTitle">YOUR OFFER</div>
+                <button class="add-btn" id="addYourBtn" aria-label="Add to your offer">+</button>
+              </div>
+              <div class="items-list" id="yourList"></div>
+              <div class="offer-footer">
+                <div style="color: var(--text-secondary);" id="yourCountLabel"></div>
+                <div class="footer-value" id="yourValueLabel"></div>
+              </div>
             </div>
-            <div class="items-list" id="yourList"></div>
-            <div class="offer-footer">
-              <div style="color: var(--text-secondary);" id="yourCountLabel"></div>
-              <div class="footer-value" id="yourValueLabel"></div>
+            <div class="swap-column">
+              <button class="swap-btn" id="swapOffersBtn" aria-label="Swap offers">⇄</button>
             </div>
-          </div>
-          <div class="swap-column">
-            <button class="swap-btn" id="swapOffersBtn" aria-label="Swap offers">⇄</button>
-          </div>
-          <div class="offer-panel">
-            <div class="offer-header">
-              <div class="offer-title" id="theirOfferTitle">THEIR OFFER</div>
-              <button class="add-btn" id="addTheirBtn" aria-label="Add to their offer">+</button>
-            </div>
-            <div class="items-list" id="theirList"></div>
-            <div class="offer-footer">
-              <div style="color: var(--text-secondary);" id="theirCountLabel"></div>
-              <div class="footer-value" id="theirValueLabel"></div>
+            <div class="offer-panel">
+              <div class="offer-header">
+                <div class="offer-title" id="theirOfferTitle">THEIR OFFER</div>
+                <button class="add-btn" id="addTheirBtn" aria-label="Add to their offer">+</button>
+              </div>
+              <div class="items-list" id="theirList"></div>
+              <div class="offer-footer">
+                <div style="color: var(--text-secondary);" id="theirCountLabel"></div>
+                <div class="footer-value" id="theirValueLabel"></div>
+              </div>
             </div>
           </div>
         </div>
@@ -195,7 +201,7 @@
     <div class="changelog-modal" id="calculatorChangelogModal">
       <div class="changelog-content">
         <div class="changelog-header">
-          <div class="changelog-title" id="calculatorChangelogTitle">Calculator Updates</div>
+          <div class="changelog-title" id="calculatorChangelogTitle">Calculator Info</div>
         </div>
         <div class="changelog-body" id="calculatorChangelogBody"></div>
         <div class="changelog-footer">
