@@ -8681,6 +8681,531 @@
       "isValuePending": true
     },
     {
+      "id": "kgch",
+      "name": {
+        "es": "King´s Chair",
+        "en": "King´s Chair"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "kingsChair.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "kgsf",
+      "name": {
+        "es": "King´s Sofa",
+        "en": "King´s Sofa"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "kingssofa.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "kglmp",
+      "name": {
+        "es": "King´s Lamp",
+        "en": "King´s Lamp"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "kingslamp.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "kglbed",
+      "name": {
+        "es": "King´s Bed",
+        "en": "King´s Bed"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "kingsbed.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "kgltbl",
+      "name": {
+        "es": "King´s Table",
+        "en": "King´s Table"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "kingstable.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "kgstnd",
+      "name": {
+        "es": "King´s Stand",
+        "en": "King´s Stand"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "kingstand.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "prssfa",
+      "name": {
+        "es": "Princess Sofa",
+        "en": "Princess Sofa"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "princesssofa.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "prsstbl",
+      "name": {
+        "es": "Princess Table",
+        "en": "Princess Table"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "princesstable.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "prsslamp",
+      "name": {
+        "es": "Princess Lamp",
+        "en": "Princess Lamp"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "princesslamp.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "prsbd",
+      "name": {
+        "es": "Princess Bed",
+        "en": "Princess Bed"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "princessbed.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "prschr",
+      "name": {
+        "es": "Princess Chair",
+        "en": "Princess Chair"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "princeschair.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "prsstnd",
+      "name": {
+        "es": "Princess Stand",
+        "en": "Princess Stand"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "princessstand.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "swst",
+      "name": {
+        "es": "Swingset",
+        "en": "Swingset"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "Swingset.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "mrgrnd",
+      "name": {
+        "es": "Merry Go Round",
+        "en": "Merry Go Round"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "merrygr.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
+      "id": "stlmp",
+      "name": {
+        "es": "Star Lamp",
+        "en": "Star Lamp"
+      },
+      "category": {
+        "es": "Assets",
+        "en": "Boat Builder Assets"
+      },
+      "image": "starlamp.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 0,
+      "demand": {
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
       "id": "lhl",
       "name": {
         "es": "Large Hallowed Lights",
@@ -10581,6 +11106,181 @@
         "en": "Boat Builder Paint"
       },
       "image": "tiger.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 50,
+      "demand": {
+        "es": "Sin demanda",
+        "en": "No Demand"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
+      "id": "grft",
+      "name": {
+        "es": "Graffiti",
+        "en": "Graffiti"
+      },
+      "category": {
+        "es": "Pinturas",
+        "en": "Boat Builder Paint"
+      },
+      "image": "graffiti.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 50,
+      "demand": {
+        "es": "Sin demanda",
+        "en": "No Demand"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
+      "id": "blhexx",
+      "name": {
+        "es": "Black Hex",
+        "en": "Black Hex"
+      },
+      "category": {
+        "es": "Pinturas",
+        "en": "Boat Builder Paint"
+      },
+      "image": "black_hex.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 50,
+      "demand": {
+        "es": "Sin demanda",
+        "en": "No Demand"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
+      "id": "wtml",
+      "name": {
+        "es": "Watermelon",
+        "en": "Watermelon"
+      },
+      "category": {
+        "es": "Pinturas",
+        "en": "Boat Builder Paint"
+      },
+      "image": "watermelon.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 50,
+      "demand": {
+        "es": "Sin demanda",
+        "en": "No Demand"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
+      "id": "pzz",
+      "name": {
+        "es": "PIZZA",
+        "en": "PIZZA"
+      },
+      "category": {
+        "es": "Pinturas",
+        "en": "Boat Builder Paint"
+      },
+      "image": "pizza.webp",
+      "notes": {
+        "es": "Sin notas",
+        "en": "No notes"
+      },
+      "price": 50,
+      "demand": {
+        "es": "Sin demanda",
+        "en": "No Demand"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "stability": {
+        "es": "No disponible",
+        "en": "None"
+      },
+      "isCollector": false,
+      "isValuePending": false
+    },
+    {
+      "id": "cltr",
+      "name": {
+        "es": "Chocolateir",
+        "en": "Chocolateir"
+      },
+      "category": {
+        "es": "Pinturas",
+        "en": "Boat Builder Paint"
+      },
+      "image": "chocolateir.webp",
       "notes": {
         "es": "Sin notas",
         "en": "No notes"
