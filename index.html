@@ -337,7 +337,7 @@
         function loadCredits() {
             let html = '';
             Object.keys(GROUPS).forEach(g => {
-                html += `<h3 style="color:#60a5fa;margin:18px 0 8px;font-size:0.95rem;letter-spacing:1px;">${g.toUpperCase().replace(/([A-Z])/g, ' $1')}</h3>`;
+                html += `<h3 style="color:#60a5fa;margin:18px 0 8px;font-size:0.95rem;letter-spacing:1px;">${g.replace(/([a-z])([A-Z])/g, '$1|$2').toUpperCase().split('').join(' ').replace('|', ' - ')}</h3>`;
                 GROUPS[g].forEach(id => {
                     const u = STATIC[id] || { u: id, a: 'images/logo.webp' };
                     html += `<div class="credits-user"><img class="credits-avatar" src="${u.a}" onerror="this.src='images/logo.webp'"><div>${u.u}</div></div>`;
