@@ -3,7 +3,7 @@
     { "userId": "2213195935", "username": "ベンディ", "avatar": "images/nooberto1902.webp", "role": "Lead Developer" }
   ],
   "valuesCalculator": [
-    { "userId": "1296852056", "username": "Meow", "avatar": "images/meow.webp", "role": "Values Calculator Lead" }
+    { "userId": "1296852056", "username": "Meow", "avatar": "images/meow.webp", "role": "Value Calculator Lead" }
   ],
   "contributors": [
     { "userId": "", "username": "Lord nooby", "avatar": "images/bumi.webp", "role": "Data Publisher & Analyst" }
