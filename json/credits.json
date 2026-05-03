@@ -3,10 +3,10 @@
     { "userId": "2213195935", "username": "ベンディ", "avatar": "images/nooberto1902.webp", "role": "Lead Developer" }
   ],
   "valuesCalculator": [
-    { "userId": "1296852056", "username": "Meow", "avatar": "images/meow.webp", "role": "Values Calculator" }
+    { "userId": "1296852056", "username": "Meow", "avatar": "images/meow.webp", "role": "Values Calculator Lead" }
   ],
   "contributors": [
-    { "userId": "", "username": "Lord nooby", "avatar": "images/bumi.webp", "role": "Contributor" }
+    { "userId": "", "username": "Lord nooby", "avatar": "images/bumi.webp", "role": "Data Publisher & Analyst" }
   ],
   "qaTesters": [
     { "userId": "882402465", "username": "JesusGames", "avatar": "images/jesusGamesxD0625.webp", "role": "QA Tester" },
