@@ -1,6 +1,6 @@
 {
   "developers": [
-    { "userId": "2213195935", "username": "ベンディ", "avatar": "images/nooberto1902.webp", "role": "Developer" }
+    { "userId": "2213195935", "username": "ベンディ", "avatar": "images/nooberto1902.webp", "role": "Lead Developer" }
   ],
   "valuesCalculator": [
     { "userId": "1296852056", "username": "Meow", "avatar": "images/meow.webp", "role": "Values Calculator" }
