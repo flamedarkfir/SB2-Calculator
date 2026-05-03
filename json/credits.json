@@ -10,7 +10,6 @@
   ],
   "qaTesters": [
     { "userId": "882402465", "username": "JesusGames", "avatar": "images/jesusGamesxD0625.webp", "role": "QA Tester" },
-    { "userId": "3727388679", "username": "Wintey", "avatar": "images/wintey.webp", "role": "QA Tester" },
-    { "userId": "", "username": "Lord nooby", "avatar": "images/bumi.webp", "role": "QA Tester" }
+    { "userId": "3727388679", "username": "Wintey", "avatar": "images/wintey.webp", "role": "QA Tester" }    
   ]
 }
