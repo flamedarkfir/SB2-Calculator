@@ -11145,7 +11145,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 50,
+      "price": 0,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -11163,7 +11163,7 @@
         "en": "None"
       },
       "isCollector": false,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "blhexx",
@@ -11180,7 +11180,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 50,
+      "price": 0,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -11198,7 +11198,7 @@
         "en": "None"
       },
       "isCollector": false,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "wtml",
@@ -11215,7 +11215,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 50,
+      "price": 0,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -11233,7 +11233,7 @@
         "en": "None"
       },
       "isCollector": false,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "pzz",
@@ -11250,7 +11250,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 50,
+      "price": 0,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -11268,7 +11268,7 @@
         "en": "None"
       },
       "isCollector": false,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "cltr",
@@ -11285,7 +11285,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 50,
+      "price": 0,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -11303,7 +11303,7 @@
         "en": "None"
       },
       "isCollector": false,
-      "isValuePending": false
+      "isValuePending": true
     },
     {
       "id": "zeb",
