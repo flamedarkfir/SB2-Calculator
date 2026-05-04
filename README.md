@@ -2,6 +2,37 @@
   <img src="images/logo_trade_empire.webp" width="60" height="60"> <h1 style="margin: 0;">SharkBite 2 Calculator</h1>
 </div>
 
+
+### EN
+--
+## Main Structure
+
+- `index.html` → Main application
+- `json/data.json` → Item values
+- `javascript/` → Main logic
+- `css/` → Styles
+- `images/` → Resources
+
+---
+
+## Extras
+
+- `pr.html` → Privacy policy
+- `trm.html` → Terms and conditions
+- `json/credits.json` → Credits
+- `mini.html` → Main application in mini version
+
+---
+
+## Notes
+
+- Community-based values
+- Market value uses supply, demand, and stability
+- Works on mobile and PC
+
+---
+
+### ES
 ---
 
 ## Estructura Principal
