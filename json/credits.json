@@ -10,6 +10,8 @@
   ],
   "qaTesters": [
     { "userId": "882402465", "username": "JesusGames", "avatar": "images/jesusGamesxD0625.webp", "role": "QA Tester" },
-    { "userId": "3727388679", "username": "Wintey", "avatar": "images/wintey.webp", "role": "QA Tester" }    
+    { "userId": "3727388679", "username": "Wintey", "avatar": "images/wintey.webp", "role": "QA Tester" },    
+    { "userId": "1432376052", "username": "Etired Rader", "avatar": "images/etiredrader.webp", "role": "QA Tester" },
+    { "userId": "2041961343", "username": "Iloveturtles", "avatar": "images/iloveturtles.webp", "role": "QA Tester" }
   ]
 }
