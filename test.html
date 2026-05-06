@@ -87,7 +87,7 @@
       <div class="header-buttons">
         <button class="credits-btn" id="creditsBtn">Credits</button>
         <button class="credits-btn" id="changelogBtn">Changelog</button>
-        <button class="credits-btn" id="calcChangelogBtn">Calc Info</button>
+        <button class="credits-btn" id="infoBtn">Info</button>
         <button id="openMiniBtn" class="credits-btn">Mini</button>
         <select id="langSelect" class="lang-select">
           <option value="en" selected>English</option>
@@ -198,14 +198,24 @@
         </div>
       </div>
     </div>
-    <div class="changelog-modal" id="calculatorChangelogModal">
-      <div class="changelog-content">
-        <div class="changelog-header">
-          <div class="changelog-title" id="calculatorChangelogTitle">Calculator Info</div>
+    <div class="info-modal" id="infoModal">
+      <div class="info-content">
+        <div class="info-header">
+          <div class="info-title" id="infoTitle">Information</div>
+          <button class="info-close" id="infoCloseBtn">&times;</button>
         </div>
-        <div class="changelog-body" id="calculatorChangelogBody"></div>
-        <div class="changelog-footer">
-          <button class="ok-btn" id="calculatorChangelogOkBtn">OK</button>
+        <div class="info-menu">
+          <button class="info-menu-btn" data-section="faq">Preguntas Frecuentes</button>
+          <button class="info-menu-btn" data-section="version">Versión</button>
+          <button class="info-menu-btn" data-section="changes">Cambios en la calculadora</button>
+        </div>
+        <div class="info-body" id="infoBody">
+          <div class="info-section" id="infoFaq" style="display: none;"></div>
+          <div class="info-section" id="infoVersion" style="display: none;"></div>
+          <div class="info-section" id="infoChanges" style="display: none;"></div>
+        </div>
+        <div class="info-footer">
+          <button class="ok-btn" id="infoOkBtn">Close</button>
         </div>
       </div>
     </div>
