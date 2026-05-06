@@ -1,0 +1,54 @@
+{
+  "en": [
+    {
+      "question": "What is the Intelligent Calculator?",
+      "answer": "It is an advanced tool that analyzes trades not only by raw price, but also considering demand, supply (rarity) and stability of each item, giving you a more realistic view of the trade's fairness."
+    },
+    {
+      "question": "How does the Intelligent Calculator work?",
+      "answer": "Each item has a base price. We apply multipliers based on its demand (from Extremely High to No Demand), its rarity (Mythic to Abundant) and its stability (Hyped to Underpaid for). The effective value helps you see beyond the simple price sum."
+    },
+    {
+      "question": "Is the calculator safe to use?",
+      "answer": "Yes, it runs entirely in your browser. No data is sent to any server. Your trades, items and preferences are stored only locally on your device."
+    },
+    {
+      "question": "How accurate are the values?",
+      "answer": "Values are updated by the community data team based on market trends and trades. They are a reference to help you make better decisions, but always use your own judgment."
+    },
+    {
+      "question": "Does the calculator work on mobile?",
+      "answer": "Yes, the interface is fully responsive and optimized for mobile devices. You can also use the Mini mode (floating window) on supported browsers."
+    },
+    {
+      "question": "What are the keyboard shortcuts?",
+      "answer": "On desktop, press Z to undo and X to redo your last actions. This works throughout the trade building process."
+    }
+  ],
+  "es": [
+    {
+      "question": "¿Qué es la Calculadora Inteligente?",
+      "answer": "Es una herramienta avanzada que analiza los tradeos no solo por el precio bruto, sino también considerando la demanda, la oferta (rareza) y la estabilidad de cada ítem, dándote una visión más realista de la equidad del intercambio."
+    },
+    {
+      "question": "¿Cómo funciona la Calculadora Inteligente?",
+      "answer": "Cada ítem tiene un precio base. Aplicamos multiplicadores según su demanda (de Muy Alta a Sin Demanda), su rareza (Mítico a Abundante) y su estabilidad (Sobrevalorado a Infrapagado). El valor efectivo te ayuda a ver más allá de la simple suma de precios."
+    },
+    {
+      "question": "¿Es segura la calculadora?",
+      "answer": "Sí, funciona completamente en tu navegador. No se envía ningún dato a ningún servidor. Tus tradeos, ítems y preferencias se almacenan solo localmente en tu dispositivo."
+    },
+    {
+      "question": "¿Qué precisión tienen los valores?",
+      "answer": "Los valores son actualizados por el equipo de datos de la comunidad basándose en las tendencias del mercado y los tradeos. Son una referencia para ayudarte a tomar mejores decisiones, pero siempre usa tu propio criterio."
+    },
+    {
+      "question": "¿Funciona la calculadora en móvil?",
+      "answer": "Sí, la interfaz es totalmente responsiva y está optimizada para dispositivos móviles. También puedes usar el modo Mini (ventana flotante) en navegadores compatibles."
+    },
+    {
+      "question": "¿Cuáles son los atajos de teclado?",
+      "answer": "En ordenador, presiona Z para deshacer y X para rehacer tus últimas acciones. Esto funciona durante todo el proceso de construcción del tradeo."
+    }
+  ]
+}
