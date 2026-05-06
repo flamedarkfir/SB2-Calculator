@@ -787,8 +787,8 @@
       },
       "price": 15000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Baja",
+        "en": "Low"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
