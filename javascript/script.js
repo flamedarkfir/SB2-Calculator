@@ -53,7 +53,11 @@
       costlyGift: 'Costly gift!', unfavorableGift: 'Not a good gift',
       tooltipEffValue: 'Effective Value',
       undoBtnTitle: 'Undo',
-      redoBtnTitle: 'Redo'
+      redoBtnTitle: 'Redo',
+      infoTitle: 'Information',
+      infoFaq: 'Frequently Asked Questions',
+      infoVersion: 'Version',
+      infoChanges: 'Calculator Changelog'
     },
     es: {
       mainTitle: 'SHARKBITE 2', mainSubtitle: 'CALCULADORA DE TRADEOS',
@@ -89,7 +93,11 @@
       costlyGift: 'Regalo costoso', unfavorableGift: 'Regalo desfavorable',
       tooltipEffValue: 'Valor Efectivo',
       undoBtnTitle: 'Deshacer',
-      redoBtnTitle: 'Rehacer'
+      redoBtnTitle: 'Rehacer',
+      infoTitle: 'Información',
+      infoFaq: 'Preguntas Frecuentes',
+      infoVersion: 'Versión',
+      infoChanges: 'Cambios en la calculadora'
     }
   };
 
@@ -106,6 +114,8 @@
     lastSortOption: 'price-high',
     changelogData: null,
     calculatorChangelogData: null,
+    faqData: null,
+    calcVersion: null,
     undoStack: [],
     redoStack: [],
     maxUndoSteps: 50
@@ -261,10 +271,9 @@
     document.getElementById('creditsCloseBtn').textContent = t.closeBtn;
     document.getElementById('confirmTitle').textContent = t.confirmTitle;
     document.getElementById('confirmMessage').textContent = t.confirmMessage;
-    document.getElementById('calculatorChangelogTitle').textContent = state.currentLang === 'es' ? 'Información de la Calculadora' : 'Calculator Info';
-    document.getElementById('calculatorChangelogOkBtn').textContent = t.closeBtn;
     document.getElementById('undoBtn').title = t.undoBtnTitle;
     document.getElementById('redoBtn').title = t.redoBtnTitle;
+    document.getElementById('infoTitle').textContent = t.infoTitle;
     const swapBtn = document.getElementById('swapOffersBtn');
     if (swapBtn) swapBtn.textContent = t.swapBtn;
     const sortSelect = document.getElementById('sortSelect');
@@ -274,6 +283,12 @@
       <option value="demand">${t.sortDemand}</option>
       <option value="name">${t.sortName}</option>
     `;
+    const menuBtns = document.querySelectorAll('.info-menu-btn');
+    if (menuBtns.length >= 3) {
+      menuBtns[0].textContent = t.infoFaq;
+      menuBtns[1].textContent = t.infoVersion;
+      menuBtns[2].textContent = t.infoChanges;
+    }
     updateCategoryFilter();
     updateUI();
     filterAndSortCatalog();
@@ -325,8 +340,6 @@
       state.catalogMap.clear();
       state.catalog.forEach(item => state.catalogMap.set(item.id, item));
       state.orderedCategories = data.categories.map(cat => cat[state.currentLang]);
-      state.changelogData = data.changelog;
-      state.calculatorChangelogData = data.calculatorChangelog;
       state.undoStack = [];
       state.redoStack = [];
       updateUndoRedoButtons();
@@ -343,6 +356,29 @@
       const grid = document.getElementById('catalogGrid');
       grid.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:40px;color:var(--text-secondary);">${t.errorLoading}</div>`;
     }
+  }
+
+  async function loadChangelogData() {
+    try {
+      const res = await fetch('json/changelog.json');
+      state.changelogData = await res.json();
+    } catch(e) { console.error(e); }
+  }
+
+  async function loadCalcInfo() {
+    try {
+      const res = await fetch('json/calcInfo.json');
+      const data = await res.json();
+      state.calcVersion = data.version;
+      state.calculatorChangelogData = data.changelog;
+    } catch(e) { console.error(e); }
+  }
+
+  async function loadFaq() {
+    try {
+      const res = await fetch('json/faq.json');
+      state.faqData = await res.json();
+    } catch(e) { console.error(e); }
   }
 
   function loadChangelog(manual = false) {
@@ -365,18 +401,50 @@
     document.getElementById('changelogModal').style.display = 'flex';
   }
 
-  function showCalculatorChangelog() {
-    if (!state.calculatorChangelogData) return;
+  function showInfoModal() {
+    document.getElementById('infoModal').style.display = 'flex';
+    showInfoSection('faq');
+  }
+
+  function showInfoSection(section) {
     const t = translations[state.currentLang];
-    const text = state.calculatorChangelogData.entries[state.currentLang];
-    const processText = (txt) => txt.split('\n').map(line => {
-      line = line.replace(/:([a-zA-Z0-9_]+):/g, (m, f) => `<img class="emoji" src="images/${f}.webp" alt="${f}" style="vertical-align:middle;">`);
-      line = line.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>');
-      return line;
-    }).join('\n');
-    document.getElementById('calculatorChangelogBody').innerHTML = `<div class="changelog-text">${processText(text)}</div>`;
-    document.getElementById('calculatorChangelogTitle').textContent = state.currentLang === 'es' ? 'Información de la Calculadora' : 'Calculator Info';
-    document.getElementById('calculatorChangelogModal').style.display = 'flex';
+    const faqDiv = document.getElementById('infoFaq');
+    const versionDiv = document.getElementById('infoVersion');
+    const changesDiv = document.getElementById('infoChanges');
+
+    faqDiv.style.display = 'none';
+    versionDiv.style.display = 'none';
+    changesDiv.style.display = 'none';
+
+    if (section === 'faq') {
+      faqDiv.style.display = 'block';
+      if (state.faqData) {
+        const faqs = state.faqData[state.currentLang];
+        let html = '';
+        for (const faq of faqs) {
+          html += `<div class="faq-item"><div class="faq-question">${faq.question}</div><div class="faq-answer">${faq.answer}</div></div>`;
+        }
+        faqDiv.innerHTML = html;
+      } else {
+        faqDiv.innerHTML = '<p>Loading...</p>';
+      }
+    } else if (section === 'version') {
+      versionDiv.style.display = 'block';
+      versionDiv.innerHTML = `<div class="version-number">${state.calcVersion || 'v1.2'}</div>`;
+    } else if (section === 'changes') {
+      changesDiv.style.display = 'block';
+      if (state.calculatorChangelogData) {
+        const text = state.calculatorChangelogData.entries[state.currentLang];
+        const processText = (txt) => txt.split('\n').map(line => {
+          line = line.replace(/:([a-zA-Z0-9_]+):/g, (m, f) => `<img class="emoji" src="images/${f}.webp" alt="${f}" style="vertical-align:middle;">`);
+          line = line.replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>').replace(/\*(.*?)\*/g, '<em>$1</em>');
+          return line;
+        }).join('\n');
+        changesDiv.innerHTML = `<div class="changelog-text">${processText(text)}</div>`;
+      } else {
+        changesDiv.innerHTML = '<p>No data available.</p>';
+      }
+    }
   }
 
   function filterAndSortCatalog() {
@@ -780,7 +848,7 @@
     document.getElementById('langSelect').value = state.currentLang;
     document.getElementById('mainContent').style.display = 'block';
     updateLanguage();
-    loadData().then(() => {
+    Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq()]).then(() => {
       if (localStorage.getItem('hideChangelog') !== 'true') {
         loadChangelog();
       }
@@ -794,7 +862,7 @@
     document.getElementById('mainContent').style.display = 'block';
     document.getElementById('langSelect').value = state.currentLang;
     updateLanguage();
-    loadData().then(() => {
+    Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq()]).then(() => {
       if (localStorage.getItem('hideChangelog') !== 'true') {
         loadChangelog();
       }
@@ -811,7 +879,7 @@
       state.currentLang = e.target.value;
       localStorage.setItem('sharkbite_lang', state.currentLang);
       updateLanguage();
-      loadData().then(() => {
+      Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq()]).then(() => {
         if (localStorage.getItem('hideChangelog') !== 'true') {
           loadChangelog();
         }
@@ -822,19 +890,27 @@
     document.getElementById('creditsCloseBtn').addEventListener('click', () => document.getElementById('creditsModal').style.display = 'none');
     document.getElementById('changelogBtn').addEventListener('click', () => {
       if (state.changelogData) loadChangelog(true);
-      else loadData().then(() => loadChangelog(true));
+      else loadChangelogData().then(() => loadChangelog(true));
     });
-    document.getElementById('calcChangelogBtn').addEventListener('click', () => {
-      if (state.calculatorChangelogData) showCalculatorChangelog();
-      else loadData().then(() => showCalculatorChangelog());
+    document.getElementById('infoBtn').addEventListener('click', () => {
+      showInfoModal();
     });
-    document.getElementById('calculatorChangelogOkBtn').addEventListener('click', () => {
-      document.getElementById('calculatorChangelogModal').style.display = 'none';
+    document.getElementById('infoCloseBtn').addEventListener('click', () => {
+      document.getElementById('infoModal').style.display = 'none';
     });
-    document.getElementById('calculatorChangelogModal').addEventListener('click', (e) => {
-      if (e.target.id === 'calculatorChangelogModal') {
-        document.getElementById('calculatorChangelogModal').style.display = 'none';
+    document.getElementById('infoOkBtn').addEventListener('click', () => {
+      document.getElementById('infoModal').style.display = 'none';
+    });
+    document.getElementById('infoModal').addEventListener('click', (e) => {
+      if (e.target.id === 'infoModal') {
+        document.getElementById('infoModal').style.display = 'none';
       }
+    });
+    document.querySelectorAll('.info-menu-btn').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        const section = e.target.dataset.section;
+        if (section) showInfoSection(section);
+      });
     });
     document.getElementById('addYourBtn').addEventListener('click', () => openModal('your'));
     document.getElementById('addTheirBtn').addEventListener('click', () => openModal('their'));
