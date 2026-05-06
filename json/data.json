@@ -50,7 +50,7 @@
         "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
         "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event."
       },
-      "price": 4400000,
+      "price": 4500000,
       "demand": {
         "es": "Sobre el promedio",
         "en": "Above Average"
@@ -64,8 +64,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Bien",
-        "en": "Doing Well"
+        "es": "Bien pagado",
+        "en": "Overpaid For"
       },
       "isCollector": false,
       "isValuePending": false
@@ -120,7 +120,7 @@
         "es": "El Arctic Assault Boat se obtuvo por 5,000 regalos en el Evento de Navidad 2024.",
         "en": "The Arctic Assault Boat was obtained for 5,000 gifts in the 2024 Christmas Event."
       },
-      "price": 1200000,
+      "price": 1000000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -134,8 +134,8 @@
         "en": "Moderate"
       },
       "stability": {
-        "es": "Declinante",
-        "en": "Declining"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -297,8 +297,8 @@
       },
       "price": 315000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Bajo el promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
@@ -309,8 +309,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
