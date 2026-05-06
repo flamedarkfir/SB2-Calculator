@@ -102,18 +102,30 @@
   async function load(){
     const tx = t[lang];
     try{
-      const r=await fetch('../json/data.json'), d=await r.json();
+      const r=await fetch('json/data.json');
+      const d=await r.json();
       catalog=d.items.map((item, idx)=>({
-        id: item.id+'-'+idx, name: item.name[lang], price: item.isValuePending?0:item.price,
-        demand: item.demand[lang], demandEn: item.demand.en,
-        notes: item.notes[lang], image:`../images/${item.image}`,
-        category: item.category[lang], availability: item.availability[lang],
-        rarity: item.rarity[lang], rarityEn: item.rarity.en,
-        stability: item.stability[lang], stabilityEn: item.stability.en,
-        isValuePending: item.isValuePending, isCollector: item.isCollector
+        id: item.id+'-'+idx,
+        name: item.name[lang],
+        price: item.isValuePending?0:item.price,
+        demand: item.demand[lang],
+        demandEn: item.demand.en,
+        notes: item.notes[lang],
+        image:`images/${item.image}`,
+        category: item.category[lang],
+        availability: item.availability[lang],
+        rarity: item.rarity[lang],
+        rarityEn: item.rarity.en,
+        stability: item.stability[lang],
+        stabilityEn: item.stability.en,
+        isValuePending: item.isValuePending,
+        isCollector: item.isCollector
       }));
-      catMap.clear(); catalog.forEach(item=>catMap.set(item.id, item));
-      updateCats(); filterSort(); updateUI();
+      catMap.clear();
+      catalog.forEach(item=>catMap.set(item.id, item));
+      updateCats();
+      filterSort();
+      updateUI();
     }catch(e){
       const g = document.getElementById('catalogGridMini');
       g.innerHTML = `<div style="grid-column:1/-1;text-align:center;padding:12px;color:var(--text-sec);">${tx.errorLoading}</div>`;
@@ -121,7 +133,8 @@
   }
 
   function updateCats(){
-    cats.clear(); catalog.forEach(item=>cats.add(item.category));
+    cats.clear();
+    catalog.forEach(item=>cats.add(item.category));
     const sel=document.getElementById('categoryMini'), tx=t[lang];
     sel.innerHTML=`<option value="">${tx.allCategories}</option>`;
     const collectorCat = lang==='en'?'Collector':'Coleccionista';
@@ -186,7 +199,7 @@
       c.className='catalog-card'+(item.isCollector?' collector':'')+(item.isValuePending?' value-pending':'');
       c.dataset.id=item.id;
       c.innerHTML=`
-        <img class="catalog-img" src="${item.image}" alt="${item.name}" onerror="this.src='../images/logo.webp'">
+        <img class="catalog-img" src="${item.image}" alt="${item.name}" onerror="this.src='images/logo.webp'">
         ${item.isCollector ? '<div class="mini-collector-badge">C</div>' : ''}
         <div class="catalog-category">${item.category}${item.isCollector?' · '+tx.collectorCat:''}</div>
         <div class="catalog-name">${item.name}</div>
