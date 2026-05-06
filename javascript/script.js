@@ -1,4 +1,5 @@
 (function(){
+  // no mover esto
   const demandRanks = {
     'extremely high': 300, 'very high': 200, 'high': 125, 'above average': 75, 'medium': 50,
     'below average': 20, 'low': 10, 'very low': 5, 'extremely low': 3, 'no demand': 0
