@@ -1767,8 +1767,8 @@
       },
       "price": 50000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Extremadamente baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "No limitado",
@@ -1802,8 +1802,8 @@
       },
       "price": 30000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Extremadamente baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "No limitado",
@@ -1837,8 +1837,8 @@
       },
       "price": 27000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Extremadamente baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "Disponible",
@@ -1872,8 +1872,8 @@
       },
       "price": 25000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Extremadamente baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "No limitado",
@@ -1907,8 +1907,8 @@
       },
       "price": 20000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Extremadamente baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "No limitado",
@@ -1942,8 +1942,8 @@
       },
       "price": 17000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Extremadamente baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "No limitado",
@@ -1977,8 +1977,8 @@
       },
       "price": 15000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Extremadamente baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "No limitado",
@@ -2012,8 +2012,8 @@
       },
       "price": 12000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Extremadamente baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "No limitado",
@@ -2047,8 +2047,8 @@
       },
       "price": 9000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Extremadamente baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "No limitado",
