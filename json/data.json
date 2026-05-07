@@ -1450,10 +1450,10 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 3000000,
+      "price": 3100000,
       "demand": {
-        "es": "Sobre el promedio (C)",
-        "en": "Above Average (C)"
+        "es": "Media (C)",
+        "en": "Medium (C)"
       },
       "availability": {
         "es": "No limitado",
@@ -1464,8 +1464,8 @@
         "en": "Mythic"
       },
       "stability": {
-        "es": "Sobrepagado",
-        "en": "Overpaid for"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": true,
       "isValuePending": false
