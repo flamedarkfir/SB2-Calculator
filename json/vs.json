@@ -1,0 +1,15 @@
+{
+  "currentVersion": "v1.3",
+  "versions": [
+    {
+      "version": "v1.2",
+      "date": "2026-05-03",
+      "label": { "en": "Ancient", "es": "Antigua" }
+    },
+    {
+      "version": "v1.1",
+      "date": "2026-04-20",
+      "label": { "en": "Ancient", "es": "Antigua" }
+    }
+  ]
+}

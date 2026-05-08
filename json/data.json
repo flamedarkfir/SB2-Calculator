@@ -50,7 +50,7 @@
         "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
         "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event."
       },
-      "price": 4500000,
+      "price": 4400000,
       "demand": {
         "es": "Sobre el promedio",
         "en": "Above Average"
@@ -64,8 +64,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Bien pagado",
-        "en": "Overpaid For"
+        "es": "Bien",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -120,7 +120,7 @@
         "es": "El Arctic Assault Boat se obtuvo por 5,000 regalos en el Evento de Navidad 2024.",
         "en": "The Arctic Assault Boat was obtained for 5,000 gifts in the 2024 Christmas Event."
       },
-      "price": 1000000,
+      "price": 1200000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -134,8 +134,8 @@
         "en": "Moderate"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Declinante",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -297,8 +297,8 @@
       },
       "price": 315000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
@@ -309,8 +309,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -666,6 +666,41 @@
       "isValuePending": false
     },
     {
+      "id": "ad",
+      "name": {
+        "es": "Bunling",
+        "en": "Bunling"
+      },
+      "category": {
+        "es": "Botes",
+        "en": "Boats"
+      },
+      "image": "bunling.webp",
+      "notes": {
+        "es": "Edición limitada",
+        "en": "Limited edition"
+      },
+      "price": 25000,
+      "demand": {
+        "es": "Bajo el promedio",
+        "en": "Below Average"
+      },
+      "availability": {
+        "es": "Limitado",
+        "en": "Limited"
+      },
+      "rarity": {
+        "es": "Común",
+        "en": "Common"
+      },
+      "stability": {
+        "es": "Estable",
+        "en": "Stable"
+      },
+      "isCollector": false,
+      "isValuePending": true
+    },
+    {
       "id": "fw",
       "name": {
         "es": "Ferris Wheel Boat",
@@ -787,8 +822,8 @@
       },
       "price": 15000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Bajo el promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -1450,10 +1485,10 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 3100000,
+      "price": 3000000,
       "demand": {
-        "es": "Media (C)",
-        "en": "Medium (C)"
+        "es": "Sobre el promedio (C)",
+        "en": "Above Average (C)"
       },
       "availability": {
         "es": "No limitado",
@@ -1464,8 +1499,8 @@
         "en": "Mythic"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Sobrepagado",
+        "en": "Overpaid for"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1767,8 +1802,8 @@
       },
       "price": 50000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Muy baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "No limitado",
@@ -1802,8 +1837,8 @@
       },
       "price": 30000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Muy baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "No limitado",
@@ -1837,8 +1872,8 @@
       },
       "price": 27000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Muy baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Disponible",
@@ -1872,8 +1907,8 @@
       },
       "price": 25000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Muy baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "No limitado",
@@ -1907,8 +1942,8 @@
       },
       "price": 20000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Muy baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "No limitado",
@@ -1942,8 +1977,8 @@
       },
       "price": 17000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Muy baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "No limitado",
@@ -1977,8 +2012,8 @@
       },
       "price": 15000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Muy baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "No limitado",
@@ -2012,8 +2047,8 @@
       },
       "price": 12000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Muy baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "No limitado",
@@ -2047,8 +2082,8 @@
       },
       "price": 9000,
       "demand": {
-        "es": "Extremadamente baja",
-        "en": "Extremely Low"
+        "es": "Muy baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "No limitado",
@@ -4320,7 +4355,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 675000,
+      "price": 600000,
       "demand": {
         "es": "Sobre el promedio",
         "en": "Above Average"
@@ -4330,12 +4365,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Escaso",
-        "en": "Scarce"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Sobrepagado",
+        "en": "Overpaid for"
       },
       "isCollector": false,
       "isValuePending": false
@@ -9572,8 +9607,8 @@
       },
       "price": 210000,
       "demand": {
-        "es": "Sin Demanda",
-        "en": "No Demand"
+        "es": "Extremadamente baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Limitado",
@@ -9584,8 +9619,8 @@
         "en": "Mythic"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -9677,8 +9712,8 @@
       },
       "price": 80000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (C)"
+        "es": "Muy baja (C)",
+        "en": "Very Low (C)"
       },
       "availability": {
         "es": "Limitado",
@@ -9825,8 +9860,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Moderado",
+        "en": "Moderate"
       },
       "stability": {
         "es": "Estable",
@@ -9860,8 +9895,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Moderado",
+        "en": "Moderate"
       },
       "stability": {
         "es": "Estable",
