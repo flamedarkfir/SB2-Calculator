@@ -1,5 +1,4 @@
 (function(){
-  // no mover esto
   const demandRanks = {
     'extremely high': 300, 'very high': 200, 'high': 125, 'above average': 75, 'medium': 50,
     'below average': 20, 'low': 10, 'very low': 5, 'extremely low': 3, 'no demand': 0
@@ -58,7 +57,15 @@
       infoTitle: 'Information',
       infoFaq: 'Frequently Asked Questions',
       infoVersion: 'Version',
-      infoChanges: 'Calculator Changelog'
+      infoChanges: 'Calculator Changelog',
+      versionCurrent: 'Current Version',
+      versionLastUpdate: 'Last Updated',
+      versionStatus: 'Up to date',
+      versionDaysAgo: 'days ago',
+      versionToday: 'Today',
+      versionYesterday: 'Yesterday',
+      versionHistory: 'Version History',
+      versionCurrentLabel: 'CURRENT'
     },
     es: {
       mainTitle: 'SHARKBITE 2', mainSubtitle: 'CALCULADORA DE TRADEOS',
@@ -98,7 +105,15 @@
       infoTitle: 'Información',
       infoFaq: 'Preguntas Frecuentes',
       infoVersion: 'Versión',
-      infoChanges: 'Cambios en la calculadora'
+      infoChanges: 'Cambios en la calculadora',
+      versionCurrent: 'Versión Actual',
+      versionLastUpdate: 'Última Actualización',
+      versionStatus: 'Al día',
+      versionDaysAgo: 'días atrás',
+      versionToday: 'Hoy',
+      versionYesterday: 'Ayer',
+      versionHistory: 'Historial de Versiones',
+      versionCurrentLabel: 'ACTUAL'
     }
   };
 
@@ -117,6 +132,8 @@
     calculatorChangelogData: null,
     faqData: null,
     calcVersion: null,
+    calcLastUpdated: null,
+    versionHistory: [],
     undoStack: [],
     redoStack: [],
     maxUndoSteps: 50
@@ -370,8 +387,17 @@
     try {
       const res = await fetch('json/calcInfo.json');
       const data = await res.json();
-      state.calcVersion = data.version;
+      state.calcLastUpdated = data.changelog.lastUpdated;
       state.calculatorChangelogData = data.changelog;
+    } catch(e) { console.error(e); }
+  }
+
+  async function loadVersionHistory() {
+    try {
+      const res = await fetch('json/vs.json');
+      const data = await res.json();
+      state.calcVersion = data.currentVersion;
+      state.versionHistory = data.versions || [];
     } catch(e) { console.error(e); }
   }
 
@@ -431,7 +457,73 @@
       }
     } else if (section === 'version') {
       versionDiv.style.display = 'block';
-      versionDiv.innerHTML = `<div class="version-number">${state.calcVersion || 'v1.2'}</div>`;
+      const t = translations[state.currentLang];
+      const version = state.calcVersion || 'v1.3';
+      const lastUpdated = state.calcLastUpdated || null;
+
+      function getDaysText(dateStr) {
+        if (!dateStr) return '';
+        const updated = new Date(dateStr + 'T00:00:00');
+        const now = new Date();
+        now.setHours(0,0,0,0);
+        updated.setHours(0,0,0,0);
+        const diffDays = Math.round((now - updated) / (1000 * 60 * 60 * 24));
+        if (diffDays === 0) return t.versionToday;
+        if (diffDays === 1) return t.versionYesterday;
+        return `${diffDays} ${t.versionDaysAgo}`;
+      }
+
+      function formatDate(dateStr) {
+        if (!dateStr) return '—';
+        return new Date(dateStr + 'T00:00:00').toLocaleDateString(
+          state.currentLang === 'es' ? 'es-ES' : 'en-US',
+          { year: 'numeric', month: 'long', day: 'numeric' }
+        );
+      }
+
+      const daysText = getDaysText(lastUpdated);
+
+      const historyHTML = state.versionHistory.length > 0 ? `
+        <div class="version-history-section">
+          <div class="version-history-title">${t.versionHistory}</div>
+          <div class="version-history-list">
+            ${state.versionHistory.map(v => `
+              <div class="version-history-item">
+                <div class="version-history-left">
+                  <span class="version-history-num">${v.version}</span>
+                  <span class="version-history-label">${v.label[state.currentLang] || v.label.en}</span>
+                </div>
+                <span class="version-history-date">${formatDate(v.date)}</span>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      ` : '';
+
+      versionDiv.innerHTML = `
+        <div class="version-card">
+          <div class="version-badge-row">
+            <span class="version-badge">${version}</span>
+            <span class="version-current-chip">${t.versionCurrentLabel}</span>
+            <span class="version-status-chip">${t.versionStatus}</span>
+          </div>
+          <div class="version-meta">
+            <div class="version-meta-item">
+              <span class="version-meta-label">${t.versionCurrent}</span>
+              <span class="version-meta-value">${version}</span>
+            </div>
+            <div class="version-meta-item">
+              <span class="version-meta-label">${t.versionLastUpdate}</span>
+              <span class="version-meta-value">${formatDate(lastUpdated)}</span>
+            </div>
+            ${daysText ? `<div class="version-meta-item">
+              <span class="version-meta-label"></span>
+              <span class="version-days-chip">${daysText}</span>
+            </div>` : ''}
+          </div>
+          ${historyHTML}
+        </div>
+      `;
     } else if (section === 'changes') {
       changesDiv.style.display = 'block';
       if (state.calculatorChangelogData) {
@@ -849,7 +941,7 @@
     document.getElementById('langSelect').value = state.currentLang;
     document.getElementById('mainContent').style.display = 'block';
     updateLanguage();
-    Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq()]).then(() => {
+    Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq(), loadVersionHistory()]).then(() => {
       if (localStorage.getItem('hideChangelog') !== 'true') {
         loadChangelog();
       }
@@ -863,7 +955,7 @@
     document.getElementById('mainContent').style.display = 'block';
     document.getElementById('langSelect').value = state.currentLang;
     updateLanguage();
-    Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq()]).then(() => {
+    Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq(), loadVersionHistory()]).then(() => {
       if (localStorage.getItem('hideChangelog') !== 'true') {
         loadChangelog();
       }
@@ -880,7 +972,7 @@
       state.currentLang = e.target.value;
       localStorage.setItem('sharkbite_lang', state.currentLang);
       updateLanguage();
-      Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq()]).then(() => {
+      Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq(), loadVersionHistory()]).then(() => {
         if (localStorage.getItem('hideChangelog') !== 'true') {
           loadChangelog();
         }
