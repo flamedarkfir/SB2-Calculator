@@ -694,11 +694,11 @@
         "en": "Common"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
-      "isValuePending": true
+      "isValuePending": false
     },
     {
       "id": "fw",
