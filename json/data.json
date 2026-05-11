@@ -85,10 +85,10 @@
         "es": "El RGB Turret Sleigh se obtuvo por 5,000 regalos en el Evento de Navidad 2023 y solo cuenta con 3,000 copias.",
         "en": "The RGB Turret Sleigh was obtained for 5,000 gifts in the 2023 Christmas Event and only has 3,000 copies."
       },
-      "price": 3650000,
+      "price": 3750000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Sobre el promedio",
+        "en": "Above Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -99,8 +99,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
