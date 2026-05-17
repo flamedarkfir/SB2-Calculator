@@ -401,13 +401,30 @@
     } catch(e) { console.error(e); }
   }
 
+/*
   async function loadFaq() {
     try {
       const res = await fetch('json/faq.json');
       state.faqData = await res.json();
     } catch(e) { console.error(e); }
   }
-
+*/
+  async function loadFaq() {
+    try {
+      const res = await fetch('json/faq.json');
+    if (!res.ok) {
+      throw new Error(`FAQ failed to load: ${res.status}`);
+    }
+    state.faqData = await res.json();
+    const faqDiv = document.getElementById('infoFaq');
+    if (faqDiv && faqDiv.style.display === 'block') {
+      showInfoSection('faq');
+    }
+  } catch(e) {
+    console.error('FAQ loading error:', e);
+  }
+}
+  
   function loadChangelog(manual = false) {
     if (!manual && localStorage.getItem('hideChangelog') === 'true') return;
     if (!state.changelogData) return;
