@@ -1,11 +1,11 @@
 {
   "en": [
     {
-      "question": "What is the Intelligent Calculator?",
-      "answer": "It is an advanced tool that analyzes trades not only by raw price, but also considering demand, supply (rarity) and stability of each item, giving you a more realistic view of the trade's fairness."
+      "question": "What is the Trade Value Calculator?",
+      "answer": "The Trade Value Calculator is a helpful tool for comparing SharkBite 2 trades.<br/>It adds up the estimated value of each side of the trade and gives a suggestion based on item value, supply, demand, and stability ratings.<br/>It is meant to help players make better trading decisions, but it should not be treated as a guaranteed answer."
     },
     {
-      "question": "How does the Intelligent Calculator work?",
+      "question": "How does the Calculator work?",
       "answer": "Each item has a base price. We apply multipliers based on its demand (from Extremely High to No Demand), its rarity (Mythic to Abundant) and its stability (Hyped to Underpaid for). The effective value helps you see beyond the simple price sum."
     },
     {
