@@ -39,7 +39,7 @@
     {
       "question": "What are the keyboard shortcuts?",
       "answer": "On desktop, press Z to undo and X to redo your last actions. This works throughout the trade building process."
-    }
+    },
     {
     "question": "Disclaimer",
     "answer": "<p>This calculator is a community-made tool for SharkBite 2 trading. Values, ratings, and trade suggestions are estimates and may not always reflect the current market perfectly.</p><p>Always use your own judgment before making a trade.</p>"
@@ -85,7 +85,7 @@
     {
       "question": "¿Cuáles son los atajos de teclado?",
       "answer": "En ordenador, presiona Z para deshacer y X para rehacer tus últimas acciones. Esto funciona durante todo el proceso de construcción del tradeo."
-    }
+    },
     {
     "question": "Aviso Legal",
     "answer": "<p>Esta calculadora es una herramienta comunitaria para intercambios de SharkBite 2. Los valores, calificaciones y sugerencias son estimaciones y puede que no siempre reflejen perfectamente el mercado actual.</p><p>Usa siempre tu propio criterio antes de hacer un intercambio.</p>"
