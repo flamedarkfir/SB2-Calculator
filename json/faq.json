@@ -2,53 +2,93 @@
   "en": [
     {
       "question": "What is the Trade Value Calculator?",
-      "answer": "The Trade Value Calculator is a helpful tool for comparing SharkBite 2 trades.<br/>It adds up the estimated value of each side of the trade and gives a suggestion based on item value, supply, demand, and stability ratings.<br/>It is meant to help players make better trading decisions, but it should not be treated as a guaranteed answer."
+      "answer": "<p>The Trade Value Calculator is a helpful tool for comparing SharkBite 2 trades.</p><p>It adds up the estimated value of each side of the trade and gives a suggestion based on item value, supply, demand, and stability ratings.</p><p>It is designed to help players make better trading decisions, but it should not be treated as a guaranteed answer.</p>"
     },
     {
       "question": "How does the Calculator work?",
-      "answer": "Each item has a base price. We apply multipliers based on its demand (from Extremely High to No Demand), its rarity (Mythic to Abundant) and its stability (Hyped to Underpaid for). The effective value helps you see beyond the simple price sum."
+      "answer": "<p>Each item has a listed value. When you add items to <strong>Your Offer</strong> and <strong>Their Offer</strong>, the calculator compares both sides and shows the total value difference.</p><p>The calculator also considers extra market factors: <strong>Supply</strong>, how common or rare the item is; <strong>Demand</strong>, how much players currently want the item; and <strong>Stability</strong>, how steady or risky the item’s value is.</p>"
     },
     {
-      "question": "Is the calculator safe to use?",
-      "answer": "Yes, it runs entirely in your browser. No data is sent to any server. Your trades, items and preferences are stored only locally on your device."
+      "question": "What is Value Analysis?",
+      "answer": "<p><strong>Value Analysis</strong> compares the raw total value of both offers.</p><p>If the other player’s offer is worth more than yours, the calculator may show that you gain value. If your offer is worth more, it may show that you are overpaying.</p><p>This is based mainly on the listed values of the items in the trade.</p>"
+    },
+    {
+      "question": "What is Market Analysis?",
+      "answer": "<p><strong>Market Analysis</strong> looks beyond the raw value total.</p><p>It considers supply, demand, and stability to estimate whether the trade is favorable, fair, or unfavorable in the current market.</p><p>Because of this, a trade with a higher total value is not always automatically a good trade.</p>"
+    },
+    {
+      "question": "Why can a trade show “You Gain” but still be unfavorable?",
+      "answer": "<p>Because value is not the only thing that matters.</p><p>Some items may have high listed value but poor demand, unstable value, or weak tradeability. That means they can be harder to trade later, even if they look valuable on paper.</p><p>The calculator tries to account for this by looking at both the value difference and the quality of the items being traded.</p>"
     },
     {
       "question": "How accurate are the values?",
-      "answer": "Values are updated by the community data team based on market trends and trades. They are a reference to help you make better decisions, but always use your own judgment."
+      "answer": "<p>Values are estimates based on community data, market trends, item demand, supply, and trading behavior.</p><p>They are updated as the market changes, but no value list can be perfect. SharkBite 2 trading is player-driven, so different players may value items differently.</p><p>Use the calculator as a guide, not as a rulebook.</p>"
     },
     {
-      "question": "Does the calculator work on mobile?",
-      "answer": "Yes, the interface is fully responsive and optimized for mobile devices. You can also use the Mini mode (floating window) on supported browsers."
+    "question": "What devices does the calculator work on?",
+    "answer": "<p>The calculator works on both desktop and mobile.</p><p>On desktop, you can use the regular full-size calculator or switch to <strong>Mini Mode</strong> for a smaller floating version while trading.</p><p>On mobile, the layout is designed to work on smaller screens so you can compare trades more easily.</p>"
+    },   
+    {
+      "question": "Is the calculator safe to use?",
+      "answer": "<p>Yes. The calculator does not require your Roblox password, login, or personal account information.</p><p>Never enter your Roblox password into any trade calculator, value list, or third-party website.</p><p>Also be careful with players who rush you, ask for trust trades, promise future items, offer outside payments, or send suspicious links.</p>"
+    },
+    {
+      "question": "Is this calculator official?",
+      "answer": "<p>This is a community-made SharkBite 2 trade calculator.</p><p>It is not officially affiliated with Roblox, Abracadabra, or the SharkBite 2 developers.</p><p>All values, ratings, and trade suggestions are estimates.</p>"
     },
     {
       "question": "What are the keyboard shortcuts?",
       "answer": "On desktop, press Z to undo and X to redo your last actions. This works throughout the trade building process."
     }
+    {
+    "question": "Disclaimer",
+    "answer": "<p>This calculator is a community-made tool for SharkBite 2 trading. Values, ratings, and trade suggestions are estimates and may not always reflect the current market perfectly.</p><p>Always use your own judgment before making a trade.</p>"
+    }
   ],
   "es": [
     {
-      "question": "¿Qué es la Calculadora Inteligente?",
-      "answer": "Es una herramienta avanzada que analiza los tradeos no solo por el precio bruto, sino también considerando la demanda, la oferta (rareza) y la estabilidad de cada ítem, dándote una visión más realista de la equidad del intercambio."
+    "question": "¿Qué es la Calculadora de Valor de Intercambio?",
+    "answer": "<p>La Calculadora de Valor de Intercambio es una herramienta útil para comparar intercambios en SharkBite 2.</p><p>Suma el valor estimado de cada lado del intercambio y ofrece una sugerencia basada en el valor del objeto, la oferta, la demanda y la estabilidad.</p><p>Está diseñada para ayudar a los jugadores a tomar mejores decisiones al intercambiar, pero no debe tratarse como una respuesta garantizada.</p>"
     },
     {
-      "question": "¿Cómo funciona la Calculadora Inteligente?",
-      "answer": "Cada ítem tiene un precio base. Aplicamos multiplicadores según su demanda (de Muy Alta a Sin Demanda), su rareza (Mítico a Abundante) y su estabilidad (Sobrevalorado a Infrapagado). El valor efectivo te ayuda a ver más allá de la simple suma de precios."
+    "question": "¿Cómo funciona la calculadora?",
+    "answer": "<p>Cada objeto tiene un valor asignado. Cuando agregas objetos a <strong>Tu Oferta</strong> y a <strong>Su Oferta</strong>, la calculadora compara ambos lados y muestra la diferencia total de valor.</p><p>La calculadora también considera factores adicionales del mercado: <strong>Oferta</strong>, qué tan común o raro es el objeto; <strong>Demanda</strong>, cuánto lo quieren actualmente los jugadores; y <strong>Estabilidad</strong>, qué tan estable o arriesgado es su valor.</p>"
     },
     {
-      "question": "¿Es segura la calculadora?",
-      "answer": "Sí, funciona completamente en tu navegador. No se envía ningún dato a ningún servidor. Tus tradeos, ítems y preferencias se almacenan solo localmente en tu dispositivo."
+    "question": "¿Qué es el Análisis de Valor?",
+    "answer": "<p>El <strong>Análisis de Valor</strong> compara el valor total básico de ambas ofertas.</p><p>Si la oferta de la otra persona vale más que la tuya, la calculadora puede mostrar que ganas valor. Si tu oferta vale más, puede mostrar que estás pagando de más.</p><p>Esto se basa principalmente en los valores asignados a los objetos del intercambio.</p>"
     },
     {
-      "question": "¿Qué precisión tienen los valores?",
-      "answer": "Los valores son actualizados por el equipo de datos de la comunidad basándose en las tendencias del mercado y los tradeos. Son una referencia para ayudarte a tomar mejores decisiones, pero siempre usa tu propio criterio."
+    "question": "¿Qué es el Análisis de Mercado?",
+    "answer": "<p>El <strong>Análisis de Mercado</strong> mira más allá del valor total básico.</p><p>Considera la oferta, la demanda y la estabilidad para estimar si el intercambio es favorable, justo o desfavorable en el mercado actual.</p><p>Por eso, un intercambio con mayor valor total no siempre significa automáticamente que sea un buen intercambio.</p>"
     },
     {
-      "question": "¿Funciona la calculadora en móvil?",
-      "answer": "Sí, la interfaz es totalmente responsiva y está optimizada para dispositivos móviles. También puedes usar el modo Mini (ventana flotante) en navegadores compatibles."
+    "question": "¿Por qué un intercambio puede mostrar “Ganas” pero seguir siendo desfavorable?",
+    "answer": "<p>Porque el valor no es lo único que importa.</p><p>Algunos objetos pueden tener un valor alto, pero poca demanda, un valor inestable o poca facilidad para intercambiarse. Eso significa que pueden ser más difíciles de intercambiar después, incluso si parecen valiosos en números.</p><p>La calculadora intenta tomar esto en cuenta al mirar tanto la diferencia de valor como la calidad de los objetos intercambiados.</p>"
+    },
+    {
+    "question": "¿Qué tan precisos son los valores?",
+    "answer": "<p>Los valores son estimaciones basadas en datos de la comunidad, tendencias del mercado, demanda, oferta y comportamiento de intercambio.</p><p>Se actualizan cuando el mercado cambia, pero ninguna lista de valores puede ser perfecta. El intercambio en SharkBite 2 depende de los jugadores, así que diferentes personas pueden valorar los objetos de distintas maneras.</p><p>Usa la calculadora como una guía, no como una regla absoluta.</p>"
+    },
+    {
+    "question": "¿En qué dispositivos funciona la calculadora?",
+    "answer": "<p>La calculadora funciona tanto en computadora como en dispositivos móviles.</p><p>En computadora, puedes usar la calculadora normal de tamaño completo o cambiar a <strong>Modo Mini</strong> para usar una versión flotante más pequeña mientras intercambias.</p><p>En móvil, el diseño está adaptado para pantallas más pequeñas, para que puedas comparar intercambios con mayor facilidad.</p>"
+    },
+    {
+    "question": "¿Es segura la calculadora?",
+    "answer": "<p>Sí. La calculadora no requiere tu contraseña de Roblox, inicio de sesión ni información personal de tu cuenta.</p><p>Nunca ingreses tu contraseña de Roblox en ninguna calculadora de intercambios, lista de valores o sitio web de terceros.</p><p>También ten cuidado con jugadores que te presionen, pidan intercambios de confianza, prometan objetos futuros, ofrezcan pagos externos o envíen enlaces sospechosos.</p>"
+    },
+    {
+    "question": "¿Esta calculadora es oficial?",
+    "answer": "<p>No. Esta es una calculadora comunitaria de intercambios para SharkBite 2.</p><p>No está afiliada oficialmente con Roblox, Abracadabra ni con los desarrolladores de SharkBite 2.</p><p>Todos los valores, calificaciones y sugerencias de intercambio son estimaciones.</p>"
     },
     {
       "question": "¿Cuáles son los atajos de teclado?",
       "answer": "En ordenador, presiona Z para deshacer y X para rehacer tus últimas acciones. Esto funciona durante todo el proceso de construcción del tradeo."
+    }
+    {
+    "question": "Aviso Legal",
+    "answer": "<p>Esta calculadora es una herramienta comunitaria para intercambios de SharkBite 2. Los valores, calificaciones y sugerencias son estimaciones y puede que no siempre reflejen perfectamente el mercado actual.</p><p>Usa siempre tu propio criterio antes de hacer un intercambio.</p>"
     }
   ]
 }
