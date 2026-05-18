@@ -157,8 +157,8 @@
       },
       "price": 570000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
