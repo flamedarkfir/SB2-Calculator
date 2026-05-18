@@ -1487,20 +1487,20 @@
       },
       "price": 3000000,
       "demand": {
-        "es": "Sobre el promedio (C)",
-        "en": "Above Average (C)"
+        "es": "Media (C)",
+        "en": "Medium (C)"
       },
       "availability": {
         "es": "No limitado",
         "en": "Non Limited"
       },
       "rarity": {
-        "es": "Mítico",
-        "en": "Mythic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "Sobrepagado",
-        "en": "Overpaid for"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -4357,8 +4357,8 @@
       },
       "price": 600000,
       "demand": {
-        "es": "Sobre el promedio",
-        "en": "Above Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
@@ -4369,8 +4369,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Sobrepagado",
-        "en": "Overpaid for"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -4567,8 +4567,8 @@
       },
       "price": 35000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (C)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
@@ -4637,8 +4637,8 @@
       },
       "price": 25000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (C)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
@@ -4672,8 +4672,8 @@
       },
       "price": 10000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (C)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
@@ -4707,8 +4707,8 @@
       },
       "price": 10000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (C)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
@@ -9535,7 +9535,7 @@
         "es": "La demanda y el valor han sido inflados debido a intercambios significativos a precios altos por un grupo particular de personas.",
         "en": "Demand and value have been inflated due to significant trading at high prices by a particular group of individuals."
       },
-      "price": 400000,
+      "price": 325000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -9570,7 +9570,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 800000,
+      "price": 700000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -9640,7 +9640,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 100000,
+      "price": 90000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -9675,7 +9675,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 90000,
+      "price": 80000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -9712,8 +9712,8 @@
       },
       "price": 80000,
       "demand": {
-        "es": "Muy baja (C)",
-        "en": "Very Low (C)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
@@ -9745,7 +9745,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 55000,
+      "price": 45000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -9755,8 +9755,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
         "es": "Estable",
