@@ -136,7 +136,9 @@
     versionHistory: [],
     undoStack: [],
     redoStack: [],
-    maxUndoSteps: 50
+    maxUndoSteps: 50,
+    catalogRendered: false,
+    cachedFaqHtml: null
   };
 
   const numberFormatCache = new Map();
@@ -217,13 +219,9 @@
     card.className = 'undo-notification-card';
     card.textContent = msg;
     const existingCards = container.querySelectorAll('.undo-notification-card');
-    if (existingCards.length >= 3) {
-      existingCards[0].remove();
-    }
+    if (existingCards.length >= 3) existingCards[0].remove();
     container.appendChild(card);
-    setTimeout(() => {
-      if (card.parentNode) card.remove();
-    }, 2000);
+    setTimeout(() => { if (card.parentNode) card.remove(); }, 2000);
   }
 
   function pushUndoState() {
@@ -401,30 +399,16 @@
     } catch(e) { console.error(e); }
   }
 
-/*
   async function loadFaq() {
     try {
       const res = await fetch('json/faq.json');
+      if (!res.ok) throw new Error(`FAQ failed to load: ${res.status}`);
       state.faqData = await res.json();
-    } catch(e) { console.error(e); }
+      const faqDiv = document.getElementById('infoFaq');
+      if (faqDiv && faqDiv.style.display === 'block') showInfoSection('faq');
+    } catch(e) { console.error('FAQ loading error:', e); }
   }
-*/
-  async function loadFaq() {
-    try {
-      const res = await fetch('json/faq.json');
-    if (!res.ok) {
-      throw new Error(`FAQ failed to load: ${res.status}`);
-    }
-    state.faqData = await res.json();
-    const faqDiv = document.getElementById('infoFaq');
-    if (faqDiv && faqDiv.style.display === 'block') {
-      showInfoSection('faq');
-    }
-  } catch(e) {
-    console.error('FAQ loading error:', e);
-  }
-}
-  
+
   function loadChangelog(manual = false) {
     if (!manual && localStorage.getItem('hideChangelog') === 'true') return;
     if (!state.changelogData) return;
@@ -437,11 +421,8 @@
     }).join('\n');
     document.getElementById('changelogBody').innerHTML = `<div class="changelog-text">${processText(text)}</div>`;
     const hideBtn = document.getElementById('hideChangelogBtn');
-    if (localStorage.getItem('hideChangelog') === 'true') {
-      hideBtn.textContent = t.showAlways;
-    } else {
-      hideBtn.textContent = t.hideChangelog;
-    }
+    if (localStorage.getItem('hideChangelog') === 'true') hideBtn.textContent = t.showAlways;
+    else hideBtn.textContent = t.hideChangelog;
     document.getElementById('changelogModal').style.display = 'flex';
   }
 
@@ -462,19 +443,21 @@
 
     if (section === 'faq') {
       faqDiv.style.display = 'block';
-      if (state.faqData) {
+      if (!state.cachedFaqHtml && state.faqData) {
         const faqs = state.faqData[state.currentLang];
         let html = '';
         for (const faq of faqs) {
           html += `<div class="faq-item"><div class="faq-question">${faq.question}</div><div class="faq-answer">${faq.answer}</div></div>`;
         }
+        state.cachedFaqHtml = html;
         faqDiv.innerHTML = html;
+      } else if (state.cachedFaqHtml) {
+        faqDiv.innerHTML = state.cachedFaqHtml;
       } else {
         faqDiv.innerHTML = '<p>Loading...</p>';
       }
     } else if (section === 'version') {
       versionDiv.style.display = 'block';
-      const t = translations[state.currentLang];
       const version = state.calcVersion || 'v1.3';
       const lastUpdated = state.calcLastUpdated || null;
 
@@ -499,7 +482,6 @@
       }
 
       const daysText = getDaysText(lastUpdated);
-
       const historyHTML = state.versionHistory.length > 0 ? `
         <div class="version-history-section">
           <div class="version-history-title">${t.versionHistory}</div>
@@ -658,7 +640,17 @@
     document.getElementById('searchInput').value = '';
     document.getElementById('categoryFilter').value = state.lastCategoryFilter;
     document.getElementById('sortSelect').value = state.lastSortOption;
-    filterAndSortCatalog();
+    if (!state.catalogRendered) {
+      const grid = document.getElementById('catalogGrid');
+      grid.classList.add('loading');
+      requestIdleCallback(() => {
+        filterAndSortCatalog();
+        state.catalogRendered = true;
+        grid.classList.remove('loading');
+      });
+    } else {
+      filterAndSortCatalog();
+    }
   }
 
   function closeModal() { document.getElementById('modal').style.display = 'none'; }
