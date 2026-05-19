@@ -69,7 +69,6 @@ header {
   background: var(--bg-secondary);
   border-radius: 16px;
   border: 1px solid rgba(59, 130, 246, 0.1);
-  position: relative;
   flex-wrap: wrap;
   justify-content: center;
 }
