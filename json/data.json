@@ -134,8 +134,8 @@
         "en": "Moderate"
       },
       "stability": {
-        "es": "Declinante",
-        "en": "Declining"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -309,8 +309,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
