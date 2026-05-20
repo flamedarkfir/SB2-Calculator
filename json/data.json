@@ -9654,8 +9654,8 @@
         "en": "Mythic"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
