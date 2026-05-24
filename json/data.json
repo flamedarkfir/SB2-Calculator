@@ -4792,7 +4792,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -4862,7 +4862,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -4897,7 +4897,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -4932,7 +4932,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -4967,7 +4967,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5002,7 +5002,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5020,7 +5020,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 2500,
+      "price": 500,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -5072,7 +5072,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5107,7 +5107,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5142,7 +5142,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5177,7 +5177,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5212,7 +5212,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5247,7 +5247,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5282,7 +5282,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5317,7 +5317,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5352,7 +5352,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5387,7 +5387,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5422,7 +5422,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5457,7 +5457,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5492,7 +5492,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5527,7 +5527,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
@@ -5632,7 +5632,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": false,
+      "isCollector": true,
       "isValuePending": false
     },
     {
