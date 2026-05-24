@@ -1205,7 +1205,7 @@
         "es": "El Gift Launcher se obtuvo por 1,000 regalos en el Evento de Navidad 2025.",
         "en": "The Gift Launcher was obtained for 1,000 gifts in the Christmas Event 2025."
       },
-      "price": 65000,
+      "price": 70000,
       "demand": {
         "es": "Media",
         "en": "Medium"
@@ -1520,7 +1520,7 @@
         "es": "Se desbloquea en Cofres legendarios o míticos",
         "en": "Unlocked from Legendary or Mythic chests"
       },
-      "price": 750000,
+      "price": 600000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1555,7 +1555,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 750000,
+      "price": 525000,
       "demand": {
         "es": "Extremadamente baja (C)",
         "en": "Extremely Low (C)"
@@ -1569,8 +1569,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Mal pagado",
-        "en": "Underpaid for"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -4460,7 +4460,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 275000,
+      "price": 225000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -4530,10 +4530,10 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 40000,
+      "price": 25000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (C)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Disponible",
@@ -4544,8 +4544,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Mal pagado",
-        "en": "Underpaid for"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
