@@ -205,7 +205,7 @@
       },
       "stability": {
         "es": "Mal pagado",
-        "en": "Underpaid For"
+        "en": "Underpaid for"
       },
       "isCollector": false,
       "isValuePending": false
@@ -257,8 +257,8 @@
       },
       "image": "red_snowmobile.webp",
       "notes": {
-        "es": "Edición limitada",
-        "en": "Limited edition"
+        "es": "La red snowmobile se obtuvo por 2,000 regalos en el Evento de Navidad 2022.",
+        "en": "The red snowmobile was obtained for 2,000 gifts in the Christmas Event 2022."
       },
       "price": 350000,
       "demand": {
@@ -266,8 +266,8 @@
         "en": "Medium"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible solo en intercambios",
+        "en": "Available only in trades"
       },
       "rarity": {
         "es": "Épico",
@@ -1482,8 +1482,8 @@
       },
       "image": "mosasaurus_rgb_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres dorados o de diamante.",
+        "en": "Can be obtained from Golden or Diamond chests."
       },
       "price": 3100000,
       "demand": {
@@ -1491,8 +1491,8 @@
         "en": "Medium (C)"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Legendario",
@@ -1517,8 +1517,8 @@
       },
       "image": "skele_shark_rgb_skin.webp",
       "notes": {
-        "es": "Se desbloquea en Cofres legendarios o míticos",
-        "en": "Unlocked from Legendary or Mythic chests"
+        "es": "Se puede obtener en cofres dorados o de diamante.",
+        "en": "Can be obtained from Golden or Diamond chests."
       },
       "price": 600000,
       "demand": {
@@ -1552,8 +1552,8 @@
       },
       "image": "shortfin_mako_rgb_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres dorados o de diamante.",
+        "en": "Can be obtained from Golden or Diamond chests."
       },
       "price": 525000,
       "demand": {
@@ -1561,8 +1561,8 @@
         "en": "Extremely Low (C)"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Épico",
@@ -1587,8 +1587,8 @@
       },
       "image": "megalodon_rgb_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres dorados o de diamante.",
+        "en": "Can be obtained from Golden or Diamond chests."
       },
       "price": 575000,
       "demand": {
@@ -1596,8 +1596,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Legendario",
@@ -1622,8 +1622,8 @@
       },
       "image": "killer_whale_orca_rgb_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres dorados o de diamante.",
+        "en": "Can be obtained from Golden or Diamond chests."
       },
       "price": 300000,
       "demand": {
@@ -1631,8 +1631,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Legendario",
@@ -1657,8 +1657,8 @@
       },
       "image": "great_hammerhead_rgb_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres dorados o de diamante.",
+        "en": "Can be obtained from Golden or Diamond chests."
       },
       "price": 230000,
       "demand": {
@@ -1666,8 +1666,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Legendario",
@@ -1692,8 +1692,8 @@
       },
       "image": "goblin_shark_rgb_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres dorados o de diamante.",
+        "en": "Can be obtained from Golden or Diamond chests."
       },
       "price": 215000,
       "demand": {
@@ -1701,8 +1701,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Legendario",
@@ -1727,8 +1727,8 @@
       },
       "image": "great_white_rgb_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres dorados o de diamante.",
+        "en": "Can be obtained from Golden or Diamond chests."
       },
       "price": 175000,
       "demand": {
@@ -1736,8 +1736,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Legendario",
@@ -1762,8 +1762,8 @@
       },
       "image": "bull_shark_rgb_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres dorados o de diamante.",
+        "en": "Can be obtained from Golden or Diamond chests."
       },
       "price": 130000,
       "demand": {
@@ -1771,8 +1771,8 @@
         "en": "Very Low (C)"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Legendario",
@@ -1797,8 +1797,8 @@
       },
       "image": "mosasaurus_golden_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 50000,
       "demand": {
@@ -1806,8 +1806,8 @@
         "en": "Extremely Low"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Abundante",
@@ -1832,8 +1832,8 @@
       },
       "image": "megalodon_golden_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 30000,
       "demand": {
@@ -1841,8 +1841,8 @@
         "en": "Extremely Low"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Abundante",
@@ -1867,8 +1867,8 @@
       },
       "image": "skele_shark_gold_skin.webp",
       "notes": {
-        "es": "Se desbloquea en cualquier cofre",
-        "en": "Unlocked from any chest"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 27000,
       "demand": {
@@ -1902,8 +1902,8 @@
       },
       "image": "shortfin_mako_golden_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 25000,
       "demand": {
@@ -1911,8 +1911,8 @@
         "en": "Extremely Low"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Abundante",
@@ -1937,8 +1937,8 @@
       },
       "image": "killer_whale_orca_golden_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 20000,
       "demand": {
@@ -1946,8 +1946,8 @@
         "en": "Extremely Low"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Abundante",
@@ -1972,8 +1972,8 @@
       },
       "image": "goblin_shark_golden_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 17000,
       "demand": {
@@ -1981,8 +1981,8 @@
         "en": "Extremely Low"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Abundante",
@@ -2007,8 +2007,8 @@
       },
       "image": "great_hammerhead_golden_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 15000,
       "demand": {
@@ -2016,8 +2016,8 @@
         "en": "Extremely Low"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Abundante",
@@ -2042,8 +2042,8 @@
       },
       "image": "great_white_golden_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 12000,
       "demand": {
@@ -2051,8 +2051,8 @@
         "en": "Extremely Low"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Abundante",
@@ -2077,8 +2077,8 @@
       },
       "image": "bull_shark_golden_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 9000,
       "demand": {
@@ -2086,8 +2086,8 @@
         "en": "Extremely Low"
       },
       "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "Abundante",
@@ -2112,8 +2112,8 @@
       },
       "image": "skele_shark_pearl_skin.webp",
       "notes": {
-        "es": "Se desbloquea en cualquier cofre",
-        "en": "Unlocked from any chest"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2500,
       "demand": {
@@ -2147,8 +2147,8 @@
       },
       "image": "skele_shark_anodised_skin.webp",
       "notes": {
-        "es": "Se desbloquea en cualquier cofre",
-        "en": "Unlocked from any chest"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2500,
       "demand": {
@@ -2182,8 +2182,8 @@
       },
       "image": "mosasaurus_magma_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2500,
       "demand": {
@@ -2191,8 +2191,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2217,8 +2217,8 @@
       },
       "image": "mosasaurus_amethyst_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2500,
       "demand": {
@@ -2226,8 +2226,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2252,8 +2252,8 @@
       },
       "image": "mosasaurus_aquamarine_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2500,
       "demand": {
@@ -2261,8 +2261,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2287,8 +2287,8 @@
       },
       "image": "great_white_molten_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2000,
       "demand": {
@@ -2296,8 +2296,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2322,8 +2322,8 @@
       },
       "image": "great_white_amethyst_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2000,
       "demand": {
@@ -2331,8 +2331,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2357,8 +2357,8 @@
       },
       "image": "bull_shark_sapphire_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2000,
       "demand": {
@@ -2366,8 +2366,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2392,8 +2392,8 @@
       },
       "image": "bull_shark_magma_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2000,
       "demand": {
@@ -2401,8 +2401,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2427,8 +2427,8 @@
       },
       "image": "great_hammerhead_mecha_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2000,
       "demand": {
@@ -2436,8 +2436,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2462,8 +2462,8 @@
       },
       "image": "great_hammerhead_ruby_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2000,
       "demand": {
@@ -2471,8 +2471,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2497,8 +2497,8 @@
       },
       "image": "shortfin_mako_aquamarine_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2000,
       "demand": {
@@ -2506,8 +2506,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2532,8 +2532,8 @@
       },
       "image": "shortfin_mako_emerald_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2000,
       "demand": {
@@ -2541,8 +2541,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2567,8 +2567,8 @@
       },
       "image": "killer_whale_orca_pearl_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2000,
       "demand": {
@@ -2576,8 +2576,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2602,8 +2602,8 @@
       },
       "image": "killer_whale_orca_lapis_lazuli_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 2000,
       "demand": {
@@ -2611,8 +2611,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2637,8 +2637,8 @@
       },
       "image": "skele_shark_oxidized_skin.webp",
       "notes": {
-        "es": "Se desbloquea en cualquier cofre",
-        "en": "Unlocked from any chest"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2672,8 +2672,8 @@
       },
       "image": "skele_shark_goopy_skin.webp",
       "notes": {
-        "es": "Se desbloquea en cualquier cofre",
-        "en": "Unlocked from any chest"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2707,8 +2707,8 @@
       },
       "image": "mosasaurus_torus_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2716,8 +2716,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2742,8 +2742,8 @@
       },
       "image": "mosasaurus_salamander_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2751,8 +2751,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2777,8 +2777,8 @@
       },
       "image": "great_white_stonks_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2786,8 +2786,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2812,8 +2812,8 @@
       },
       "image": "great_white_donut_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2821,8 +2821,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2847,8 +2847,8 @@
       },
       "image": "bull_shark_chameleon_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2856,8 +2856,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2882,8 +2882,8 @@
       },
       "image": "bull_shark_python_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2891,8 +2891,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2917,8 +2917,8 @@
       },
       "image": "great_hammerhead_alien_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2926,8 +2926,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2952,8 +2952,8 @@
       },
       "image": "great_hammerhead_leopard_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2961,8 +2961,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -2987,8 +2987,8 @@
       },
       "image": "shortfin_mako_ice_cream_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -2996,8 +2996,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3022,8 +3022,8 @@
       },
       "image": "shortfin_mako_scaley_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -3031,8 +3031,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3057,8 +3057,8 @@
       },
       "image": "shortfin_mako_cheesey_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -3066,8 +3066,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3092,8 +3092,8 @@
       },
       "image": "killer_whale_orca_sequin_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -3101,8 +3101,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3127,8 +3127,8 @@
       },
       "image": "killer_whale_orca_crator_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 500,
       "demand": {
@@ -3136,8 +3136,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3162,8 +3162,8 @@
       },
       "image": "skele_shark_toxic_skin.webp",
       "notes": {
-        "es": "Se desbloquea en cualquier cofre",
-        "en": "Unlocked from any chest"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3197,8 +3197,8 @@
       },
       "image": "skele_shark_mecha_skin.webp",
       "notes": {
-        "es": "Se desbloquea en cualquier cofre",
-        "en": "Unlocked from any chest"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3232,8 +3232,8 @@
       },
       "image": "mosasaurus_camo_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3241,8 +3241,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3267,8 +3267,8 @@
       },
       "image": "mosasaurus_snake_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3276,8 +3276,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3302,8 +3302,8 @@
       },
       "image": "great_white_python_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3311,8 +3311,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3337,8 +3337,8 @@
       },
       "image": "great_white_cosmic_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3346,8 +3346,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3372,8 +3372,8 @@
       },
       "image": "bull_shark_shelled_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3381,8 +3381,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3407,8 +3407,8 @@
       },
       "image": "bull_shark_painted_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3416,8 +3416,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3442,8 +3442,8 @@
       },
       "image": "great_hammerhead_coral_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3451,8 +3451,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3477,8 +3477,8 @@
       },
       "image": "great_hammerhead_hypno_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3486,8 +3486,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3512,8 +3512,8 @@
       },
       "image": "shortfin_mako_bubblegum_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3521,8 +3521,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3547,8 +3547,8 @@
       },
       "image": "shortfin_mako_red_marble_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3556,8 +3556,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3582,8 +3582,8 @@
       },
       "image": "killer_whale_orca_starry_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3591,8 +3591,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3617,8 +3617,8 @@
       },
       "image": "killer_whale_orca_tank_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 200,
       "demand": {
@@ -3626,8 +3626,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3652,8 +3652,8 @@
       },
       "image": "mosasaurus_black_iron_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -3661,8 +3661,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3687,8 +3687,8 @@
       },
       "image": "mosasaurus_lizard_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -3696,8 +3696,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3722,8 +3722,8 @@
       },
       "image": "mosasaurus_mars_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -3731,8 +3731,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3757,8 +3757,8 @@
       },
       "image": "great_white_tiger_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -3766,8 +3766,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3792,8 +3792,8 @@
       },
       "image": "great_white_zebra_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -3801,8 +3801,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3827,8 +3827,8 @@
       },
       "image": "great_white_strawberry_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -3836,8 +3836,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3862,8 +3862,8 @@
       },
       "image": "bull_shark_cow_patched_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -3871,8 +3871,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3897,8 +3897,8 @@
       },
       "image": "bull_shark_seal_fur_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -3906,8 +3906,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3932,8 +3932,8 @@
       },
       "image": "bull_shark_watermelon_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -3941,8 +3941,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -3967,8 +3967,8 @@
       },
       "image": "great_hammerhead_glacier_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -3976,8 +3976,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -4002,8 +4002,8 @@
       },
       "image": "great_hammerhead_banana_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -4011,8 +4011,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -4037,8 +4037,8 @@
       },
       "image": "great_hammerhead_bacon_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -4046,8 +4046,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -4072,8 +4072,8 @@
       },
       "image": "shortfin_mako_blueberry_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -4081,8 +4081,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -4107,8 +4107,8 @@
       },
       "image": "shortfin_mako_carbon_fibre_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -4116,8 +4116,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -4142,8 +4142,8 @@
       },
       "image": "killer_whale_orca_potato_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -4151,8 +4151,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -4177,8 +4177,8 @@
       },
       "image": "killer_whale_orca_whale_blue_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -4186,8 +4186,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -4212,8 +4212,8 @@
       },
       "image": "killer_whale_orca_red_apple_skin.webp",
       "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -4221,8 +4221,8 @@
         "en": "No Demand"
       },
       "availability": {
-        "es": "Limitado",
-        "en": "Limited"
+        "es": "Disponible",
+        "en": "Available"
       },
       "rarity": {
         "es": "No disponible",
@@ -4247,8 +4247,8 @@
       },
       "image": "skele_shark_volcanic_skin.webp",
       "notes": {
-        "es": "Se desbloquea en cualquier cofre",
-        "en": "Unlocked from any chest"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -4282,8 +4282,8 @@
       },
       "image": "skele_shark_blue_marble_skin.webp",
       "notes": {
-        "es": "Se desbloquea en cualquier cofre",
-        "en": "Unlocked from any chest"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -4317,8 +4317,8 @@
       },
       "image": "skele_shark_Obsidian_skin.webp",
       "notes": {
-        "es": "Se desbloquea en cualquier cofre",
-        "en": "Unlocked from any chest"
+        "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
+        "en": "Can be obtained from Common, Golden or Diamond chests."
       },
       "price": 75,
       "demand": {
@@ -4792,7 +4792,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -4862,7 +4862,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -4897,7 +4897,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -4932,7 +4932,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -4967,7 +4967,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5002,7 +5002,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5072,7 +5072,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5107,7 +5107,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5142,7 +5142,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5177,7 +5177,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5212,7 +5212,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5247,7 +5247,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5282,7 +5282,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5317,7 +5317,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5352,7 +5352,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5387,7 +5387,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5422,7 +5422,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5457,7 +5457,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5492,7 +5492,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5527,7 +5527,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -5632,7 +5632,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9587,7 +9587,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9622,7 +9622,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9692,7 +9692,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9727,7 +9727,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9797,7 +9797,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9832,7 +9832,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9867,7 +9867,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9902,7 +9902,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9937,7 +9937,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -9972,7 +9972,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10007,7 +10007,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10042,7 +10042,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10077,7 +10077,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10112,7 +10112,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10182,7 +10182,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10322,7 +10322,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10357,7 +10357,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10392,7 +10392,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10427,7 +10427,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10462,7 +10462,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10497,7 +10497,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10532,7 +10532,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10567,7 +10567,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10602,7 +10602,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10637,7 +10637,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
@@ -10672,7 +10672,7 @@
         "es": "Estable",
         "en": "Stable"
       },
-      "isCollector": true,
+      "isCollector": false,
       "isValuePending": false
     },
     {
