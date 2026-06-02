@@ -190,10 +190,10 @@
         "es": "El Hydro Tank se obtiene mediante un Código de Juguete Nerf.",
         "en": "The Hydro Tank is obtained through a Nerf Toy Code."
       },
-      "price": 475000,
+      "price": 375000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Muy Baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Disponible",
@@ -330,7 +330,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 300000,
+      "price": 305000,
       "demand": {
         "es": "Sobre el promedio",
         "en": "Above Average"
@@ -445,8 +445,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Moderado",
+        "en": "Moderate"
       },
       "stability": {
         "es": "Cambio constante",
@@ -540,7 +540,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 30000,
+      "price": 35000,
       "demand": {
         "es": "Bajo el promedio",
         "en": "Below Average"
@@ -4355,7 +4355,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 675000,
+      "price": 650000,
       "demand": {
         "es": "Media",
         "en": "Medium"
@@ -4425,7 +4425,7 @@
         "es": "Cada barco personalizado está limitado a una sola torreta.",
         "en": "Each custom boat is limited to a single turret placement."
       },
-      "price": 575000,
+      "price": 550000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -4439,8 +4439,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -4460,7 +4460,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 225000,
+      "price": 200000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
