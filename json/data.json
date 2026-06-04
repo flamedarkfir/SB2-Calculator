@@ -192,8 +192,8 @@
       },
       "price": 375000,
       "demand": {
-        "es": "Muy Baja",
-        "en": "Very Low"
+        "es": "Baja",
+        "en": "Low"
       },
       "availability": {
         "es": "Disponible",
@@ -4439,8 +4439,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
