@@ -363,7 +363,7 @@
       "image": "magic_wand_boat.webp",
       "notes": {
         "es": "Edición limitada",
-        "en": "Limited edition"
+        "en": "Limited edition (Once hoarded by Shed)"
       },
       "price": 190000,
       "demand": {
@@ -1030,7 +1030,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 4000,
+      "price": 4000000000000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
