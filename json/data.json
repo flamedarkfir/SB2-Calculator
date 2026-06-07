@@ -120,7 +120,7 @@
         "es": "El Arctic Assault Boat se obtuvo por 5,000 regalos en el Evento de Navidad 2024.",
         "en": "The Arctic Assault Boat was obtained for 5,000 gifts in the 2024 Christmas Event."
       },
-      "price": 900000,
+      "price": 850000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -155,7 +155,7 @@
         "es": "El Christmas Hyper Speed Boat se obtuvo por 4,000 regalos en el Evento de Navidad 2025.",
         "en": "The Christmas Hyper Speed Boat was obtained for 4,000 presents in the 2025 Christmas Event."
       },
-      "price": 570000,
+      "price": 590000,
       "demand": {
         "es": "Media",
         "en": "Medium"
@@ -694,8 +694,8 @@
         "en": "Common"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -729,8 +729,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1100,7 +1100,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 825000,
+      "price": 875000,
       "demand": {
         "es": "Bajo el promedio",
         "en": "Below Average"
@@ -1114,8 +1114,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1530,8 +1530,8 @@
         "en": "Available"
       },
       "rarity": {
-        "es": "Legendario",
-        "en": "Legendary"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
         "es": "Declinante",
@@ -1565,8 +1565,8 @@
         "en": "Available"
       },
       "rarity": {
-        "es": "Épico",
-        "en": "Epic"
+        "es":"Mítico",
+        "en": "Mythic"
       },
       "stability": {
         "es": "Cambio constante",
@@ -1600,8 +1600,8 @@
         "en": "Available"
       },
       "rarity": {
-        "es": "Legendario",
-        "en": "Legendary"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
         "es": "Cambio constante",
@@ -1635,8 +1635,8 @@
         "en": "Available"
       },
       "rarity": {
-        "es": "Legendario",
-        "en": "Legendary"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
         "es": "Cambio constante",
@@ -4400,8 +4400,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Escaso",
-        "en": "Scarce"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
         "es": "Cambio constante",
@@ -9570,7 +9570,7 @@
         "es": "La demanda y el valor han sido inflados debido a intercambios significativos a precios altos por un grupo particular de personas.",
         "en": "Demand and value have been inflated due to significant trading at high prices by a particular group of individuals."
       },
-      "price": 325000,
+      "price": 200000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -9605,7 +9605,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 700000,
+      "price": 500000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -9640,7 +9640,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 210000,
+      "price": 200000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
