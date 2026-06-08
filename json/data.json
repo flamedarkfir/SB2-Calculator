@@ -974,8 +974,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
