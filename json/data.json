@@ -17,8 +17,8 @@
       },
       "price": 13000000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -50,7 +50,7 @@
         "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
         "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event."
       },
-      "price": 5250000,
+      "price": 5500000,
       "demand": {
         "es": "Alta",
         "en": "High"
@@ -85,7 +85,7 @@
         "es": "El RGB Turret Sleigh se obtuvo por 5,000 regalos en el Evento de Navidad 2023 y solo cuenta con 3,000 copias.",
         "en": "The RGB Turret Sleigh was obtained for 5,000 gifts in the 2023 Christmas Event and only has 3,000 copies."
       },
-      "price": 3750000,
+      "price": 3850000,
       "demand": {
         "es": "Sobre el promedio",
         "en": "Above Average"
@@ -155,7 +155,7 @@
         "es": "El Christmas Hyper Speed Boat se obtuvo por 4,000 regalos en el Evento de Navidad 2025.",
         "en": "The Christmas Hyper Speed Boat was obtained for 4,000 presents in the 2025 Christmas Event."
       },
-      "price": 590000,
+      "price": 625000,
       "demand": {
         "es": "Media",
         "en": "Medium"
@@ -190,7 +190,7 @@
         "es": "El Hydro Tank se obtiene mediante un Código de Juguete Nerf.",
         "en": "The Hydro Tank is obtained through a Nerf Toy Code."
       },
-      "price": 375000,
+      "price": 350000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -414,8 +414,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -449,8 +449,8 @@
         "en": "Moderate"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -507,16 +507,16 @@
       },
       "price": 75000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "Moderado",
-        "en": "Moderate"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
         "es": "Estable",
@@ -577,16 +577,16 @@
       },
       "price": 25000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Muy Baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "Común",
-        "en": "Common"
+        "es": "Poco Común",
+        "en": "Uncommon"
       },
       "stability": {
         "es": "Estable",
@@ -680,22 +680,22 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 25000,
+      "price": 20000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Muy Baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "Común",
-        "en": "Common"
+        "es": "Abundante",
+        "en": "Abundant"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -717,8 +717,8 @@
       },
       "price": 22000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Muy Baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Limitado",
@@ -822,16 +822,16 @@
       },
       "price": 15000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Muy Baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
         "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Poco común",
-        "en": "Uncommon"
+        "es": "Común",
+        "en": "Common"
       },
       "stability": {
         "es": "Estable",
@@ -892,8 +892,8 @@
       },
       "price": 13000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Muy Baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Limitado",
