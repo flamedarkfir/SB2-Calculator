@@ -1100,7 +1100,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 875000,
+      "price": 890000,
       "demand": {
         "es": "Bajo el promedio",
         "en": "Below Average"
@@ -1219,8 +1219,8 @@
         "en": "Moderate"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1242,8 +1242,8 @@
       },
       "price": 50000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Muy Baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Limitado",
@@ -1275,7 +1275,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 4000,
+      "price": 3000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -4355,7 +4355,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 650000,
+      "price": 575000,
       "demand": {
         "es": "Media",
         "en": "Medium"
@@ -4425,7 +4425,7 @@
         "es": "Cada barco personalizado está limitado a una sola torreta.",
         "en": "Each custom boat is limited to a single turret placement."
       },
-      "price": 550000,
+      "price": 500000,
       "demand": {
         "es": "Baja",
         "en": "Low"
