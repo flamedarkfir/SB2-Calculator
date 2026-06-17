@@ -1310,7 +1310,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 20000,
+      "price": 27000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -1324,8 +1324,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
