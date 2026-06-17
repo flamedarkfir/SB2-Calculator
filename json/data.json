@@ -1485,10 +1485,10 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 3100000,
+      "price": 3500000,
       "demand": {
-        "es": "Media (C)",
-        "en": "Medium (C)"
+        "es": "Debajo del promedio (C)",
+        "en": "Below Average (C)"
       },
       "availability": {
         "es": "Disponible",
@@ -4355,10 +4355,10 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 590000,
+      "price": 525000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Baja",
+        "en": "Low"
       },
       "availability": {
         "es": "Limitado",
@@ -4369,8 +4369,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Mal pagado",
+        "en": "Underpaid For"
       },
       "isCollector": false,
       "isValuePending": false
@@ -4400,8 +4400,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Épico",
-        "en": "Epic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Cambio constante",
@@ -4425,10 +4425,10 @@
         "es": "Cada barco personalizado está limitado a una sola torreta.",
         "en": "Each custom boat is limited to a single turret placement."
       },
-      "price": 500000,
+      "price": 350000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Muy Baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Limitado",
@@ -4439,8 +4439,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Mal pagado",
+        "en": "Underpaid For"
       },
       "isCollector": false,
       "isValuePending": false
@@ -4474,8 +4474,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Mal pagado",
-        "en": "Underpaid for"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -4614,8 +4614,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": true,
       "isValuePending": false
