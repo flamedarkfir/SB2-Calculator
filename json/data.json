@@ -15,7 +15,7 @@
         "es": "El HMHS Britannic costó 120,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2023.",
         "en": "The HMHS Britannic cost 120,000 shark teeth and was obtainable during the 2023 Christmas Event."
       },
-      "price": 13000000,
+      "price": 12500000,
       "demand": {
         "es": "Debajo del promedio",
         "en": "Below Average"
@@ -50,7 +50,7 @@
         "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
         "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event."
       },
-      "price": 5500000,
+      "price": 5750000,
       "demand": {
         "es": "Alta",
         "en": "High"
@@ -155,10 +155,10 @@
         "es": "El Christmas Hyper Speed Boat se obtuvo por 4,000 regalos en el Evento de Navidad 2025.",
         "en": "The Christmas Hyper Speed Boat was obtained for 4,000 presents in the 2025 Christmas Event."
       },
-      "price": 625000,
+      "price": 650000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Sobre el promedio",
+        "en": "Above Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -169,8 +169,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -190,7 +190,7 @@
         "es": "El Hydro Tank se obtiene mediante un Código de Juguete Nerf.",
         "en": "The Hydro Tank is obtained through a Nerf Toy Code."
       },
-      "price": 350000,
+      "price": 300000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -375,8 +375,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Escaso",
-        "en": "Scarce"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
         "es": "Cambio constante",
@@ -585,8 +585,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Poco Común",
-        "en": "Uncommon"
+        "es": "Moderado",
+        "en": "Moderate"
       },
       "stability": {
         "es": "Estable",
@@ -1100,10 +1100,10 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 890000,
+      "price": 900000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Sobre el promedio",
+        "en": "Above Average"
       },
       "availability": {
         "es": "Limitado",
