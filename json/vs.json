@@ -1,6 +1,11 @@
 {
-  "currentVersion": "v1.3",
+  "currentVersion": "v1.4",
   "versions": [
+    {
+      "version": "v1.3",
+      "date": "2026-05-05",
+      "label": { "en": "Current", "es": "Actual" }
+    },
     {
       "version": "v1.2",
       "date": "2026-05-03",
