@@ -825,13 +825,13 @@
     let yEff = 0, tEff = 0;
     your.forEach(i => {
       const cleanedDemand = cleanDemandKey(i.demandEn);
-      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1), r = (supplyMult[i.rarityEn] || 1);
-      yEff += i.price * i.quantity * s * d * r;
+      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1);
+      yEff += i.price * i.quantity * s * d;
     });
     their.forEach(i => {
       const cleanedDemand = cleanDemandKey(i.demandEn);
-      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1), r = (supplyMult[i.rarityEn] || 1);
-      tEff += i.price * i.quantity * s * d * r;
+      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1);
+      tEff += i.price * i.quantity * s * d;
     });
     const t = translations[state.currentLang];
     if (your.length === 0 && their.length === 0) return { score: 0, verdict: t.addItems, color: 'profit-even', factors: [], yourEff: 0, theirEff: 0 };
@@ -892,7 +892,7 @@
     else if (diff < 0) { vClass = 'profit-lose'; vLabel = t.youLose; vAmount = formatNumberWithCommas(Math.abs(diff)); }
     const intel = calculateIntelligentAnalysis();
     const valueTooltip = `${t.summaryYourLabel}: ${formatNumberWithCommas(yTot)}\n${t.summaryTheirLabel}: ${formatNumberWithCommas(tTot)}\n${t.valueAnalysis}: ${diff > 0 ? '+' : ''}${formatNumberWithCommas(diff)} ${vLabel}`;
-    const intelTooltip = `${t.tooltipEffValue} (${t.summaryYourLabel}): ${formatNumberWithCommas(intel.yourEff)}\n${t.tooltipEffValue} (${t.summaryTheirLabel}): ${formatNumberWithCommas(intel.theirEff)}\nScore: ${intel.score}/100 → ${intel.verdict}\n(${state.currentLang === 'es' ? 'Basado en estabilidad, demanda y rareza' : 'Based on stability, demand and rarity'})`;
+    const intelTooltip = `${t.tooltipEffValue} (${t.summaryYourLabel}): ${formatNumberWithCommas(intel.yourEff)}\n${t.tooltipEffValue} (${t.summaryTheirLabel}): ${formatNumberWithCommas(intel.theirEff)}\nScore: ${intel.score}/100 → ${intel.verdict}`;
     boxes.innerHTML = `
       <div class="analysis-box ${vClass}" title="${valueTooltip}"><h3>${t.valueAnalysis}</h3><div class="value">${vAmount}</div><div class="label">${vLabel}</div></div>
       <div class="analysis-box ${intel.color}" title="${intelTooltip}"><h3>${t.demandAnalysis}</h3><div class="value" style="font-size:${intel.verdict.length>15?'16px':'20px'}">${intel.verdict}</div><div class="label">${state.currentLang === 'es' ? 'Puntuación' : 'Score'}: ${intel.score}/100</div></div>
