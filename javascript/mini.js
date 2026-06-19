@@ -262,13 +262,13 @@
     let yEff=0,tEff=0;
     for(let item of your.values()){
       const cleanedDemand = cleanDemandKey(item.demandEn);
-      const s = (stabilityMult[item.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1), r = (supplyMult[item.rarityEn] || 1);
-      yEff += item.price * item.quantity * s * d * r;
+      const s = (stabilityMult[item.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1);
+      yEff += item.price * item.quantity * s * d;
     }
     for(let item of their.values()){
       const cleanedDemand = cleanDemandKey(item.demandEn);
-      const s = (stabilityMult[item.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1), r = (supplyMult[item.rarityEn] || 1);
-      tEff += item.price * item.quantity * s * d * r;
+      const s = (stabilityMult[item.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1);
+      tEff += item.price * item.quantity * s * d;
     }
     const tx=t[lang], box=document.getElementById('analysisMini');
     if(!your.size&&!their.size){
