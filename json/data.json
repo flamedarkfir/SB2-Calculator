@@ -822,8 +822,8 @@
       },
       "price": 10000,
       "demand": {
-        "es": "Muy Baja",
-        "en": "Very Low"
+        "es": "Extremadamente Baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -1312,8 +1312,8 @@
       },
       "price": 30000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
@@ -1520,7 +1520,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 500000,
+      "price": 400000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1534,8 +1534,8 @@
         "en": "Mythic"
       },
       "stability": {
-        "es": "Declinante",
-        "en": "Declining"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -4497,8 +4497,8 @@
       },
       "price": 90000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Baja",
+        "en": "Low"
       },
       "availability": {
         "es": "Limitado",
