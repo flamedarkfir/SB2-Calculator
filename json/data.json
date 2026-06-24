@@ -50,7 +50,7 @@
         "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
         "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event."
       },
-      "price": 5750000,
+      "price": 5800000,
       "demand": {
         "es": "Alta",
         "en": "High"
@@ -130,8 +130,8 @@
         "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Moderado",
-        "en": "Moderate"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
         "es": "Cambio constante",
@@ -155,7 +155,7 @@
         "es": "El Christmas Hyper Speed Boat se obtuvo por 4,000 regalos en el Evento de Navidad 2025.",
         "en": "The Christmas Hyper Speed Boat was obtained for 4,000 presents in the 2025 Christmas Event."
       },
-      "price": 650000,
+      "price": 660000,
       "demand": {
         "es": "Sobre el promedio",
         "en": "Above Average"
@@ -505,10 +505,10 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 75000,
+      "price": 85000,
       "demand": {
-        "es": "Debajo del promedio",
-        "en": "Below Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
@@ -519,8 +519,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -680,7 +680,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 20000,
+      "price": 12000,
       "demand": {
         "es": "Muy Baja",
         "en": "Very Low"
@@ -750,7 +750,7 @@
         "es": "Total de 405,770 existen",
         "en": "Total of 405,770 Exist"
       },
-      "price": 20000,
+      "price": 22000,
       "demand": {
         "es": "Bajo el promedio",
         "en": "Below Average"
@@ -820,7 +820,7 @@
         "es": "El Santa Duckling se obtuvo por 100 regalos en el Evento de Navidad 2025.",
         "en": "The Santa Duckling was obtained for 100 presents in the 2025 Christmas Event."
       },
-      "price": 15000,
+      "price": 10000,
       "demand": {
         "es": "Muy Baja",
         "en": "Very Low"
@@ -890,7 +890,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 13000,
+      "price": 15000,
       "demand": {
         "es": "Muy Baja",
         "en": "Very Low"
