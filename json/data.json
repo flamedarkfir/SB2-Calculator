@@ -50,10 +50,10 @@
         "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
         "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event."
       },
-      "price": 5800000,
+      "price": 6000000,
       "demand": {
-        "es": "Alta",
-        "en": "High"
+        "es": "Muy Alta",
+        "en": "Very High"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -120,7 +120,7 @@
         "es": "El Arctic Assault Boat se obtuvo por 5,000 regalos en el Evento de Navidad 2024.",
         "en": "The Arctic Assault Boat was obtained for 5,000 gifts in the 2024 Christmas Event."
       },
-      "price": 850000,
+      "price": 825000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -155,10 +155,10 @@
         "es": "El Christmas Hyper Speed Boat se obtuvo por 4,000 regalos en el Evento de Navidad 2025.",
         "en": "The Christmas Hyper Speed Boat was obtained for 4,000 presents in the 2025 Christmas Event."
       },
-      "price": 660000,
+      "price": 675000,
       "demand": {
-        "es": "Sobre el promedio",
-        "en": "Above Average"
+        "es": "Alta",
+        "en": "High"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -169,8 +169,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Sobrepagado",
+        "en": "Overpaid For"
       },
       "isCollector": false,
       "isValuePending": false
@@ -274,8 +274,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -330,7 +330,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 305000,
+      "price": 315000,
       "demand": {
         "es": "Sobre el promedio",
         "en": "Above Average"
@@ -367,8 +367,8 @@
       },
       "price": 190000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
@@ -400,10 +400,10 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 180000,
+      "price": 190000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Sobre el promedio",
+        "en": "Above Average"
       },
       "availability": {
         "es": "Limitado",
@@ -414,8 +414,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -472,8 +472,8 @@
       },
       "price": 90000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Baja",
+        "en": "Low"
       },
       "availability": {
         "es": "Limitado",
@@ -519,8 +519,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -610,7 +610,7 @@
         "es": "El Steam Train Boat se obtuvo por 350 regalos en el Evento de Navidad 2025.",
         "en": "The Steam Train Boat was obtained for 350 presents in the 2025 Christmas Event."
       },
-      "price": 25000,
+      "price": 30000,
       "demand": {
         "es": "Baja",
         "en": "Low"
