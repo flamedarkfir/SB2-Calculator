@@ -4355,7 +4355,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 525000,
+      "price": 475000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -4369,8 +4369,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Mal pagado",
-        "en": "Underpaid For"
+        "es": "Declinante",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -4425,7 +4425,7 @@
         "es": "Cada barco personalizado está limitado a una sola torreta.",
         "en": "Each custom boat is limited to a single turret placement."
       },
-      "price": 380000,
+      "price": 300000,
       "demand": {
         "es": "Muy Baja",
         "en": "Very Low"
@@ -4530,7 +4530,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 25000,
+      "price": 22000,
       "demand": {
         "es": "Sin Demanda",
         "en": "No Demand"
@@ -9640,7 +9640,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 200000,
+      "price": 180000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -9850,7 +9850,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 25000,
+      "price": 15000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
