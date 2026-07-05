@@ -50,7 +50,7 @@
         "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
         "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event."
       },
-      "price": 6000000,
+      "price": 6200000,
       "demand": {
         "es": "Muy Alta",
         "en": "Very High"
@@ -60,8 +60,8 @@
         "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Épico",
-        "en": "Epic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Hypeado",
@@ -87,16 +87,16 @@
       },
       "price": 3850000,
       "demand": {
-        "es": "Sobre el promedio",
-        "en": "Above Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
         "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Épico",
-        "en": "Epic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Subiendo",
@@ -155,7 +155,7 @@
         "es": "El Christmas Hyper Speed Boat se obtuvo por 4,000 regalos en el Evento de Navidad 2025.",
         "en": "The Christmas Hyper Speed Boat was obtained for 4,000 presents in the 2025 Christmas Event."
       },
-      "price": 675000,
+      "price": 700000,
       "demand": {
         "es": "Alta",
         "en": "High"
@@ -270,8 +270,8 @@
         "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Épico",
-        "en": "Epic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Subiendo",
@@ -305,8 +305,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Escaso",
-        "en": "Scarce"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
         "es": "Cambio constante",
@@ -330,7 +330,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 315000,
+      "price": 330000,
       "demand": {
         "es": "Sobre el promedio",
         "en": "Above Average"
@@ -340,12 +340,12 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Épico",
-        "en": "Epic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -410,8 +410,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Escaso",
+        "en": "Scarce"
       },
       "stability": {
         "es": "Subiendo",
@@ -445,8 +445,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Moderado",
-        "en": "Moderate"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
         "es": "Estable",
@@ -575,7 +575,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 25000,
+      "price": 30000,
       "demand": {
         "es": "Muy Baja",
         "en": "Very Low"
@@ -1100,7 +1100,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 900000,
+      "price": 925000,
       "demand": {
         "es": "Alta",
         "en": "High"
@@ -1110,8 +1110,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Escaso",
-        "en": "Scarce"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
         "es": "Sobrepagado",
@@ -1310,7 +1310,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 30000,
+      "price": 35000,
       "demand": {
         "es": "Debajo del promedio",
         "en": "Below Average"
