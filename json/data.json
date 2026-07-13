@@ -50,10 +50,10 @@
         "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
         "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event."
       },
-      "price": 6200000,
+      "price": 6400000,
       "demand": {
-        "es": "Muy Alta",
-        "en": "Very High"
+        "es": "Alta",
+        "en": "High"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -64,8 +64,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Hypeado",
-        "en": "Hyped"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -122,8 +122,8 @@
       },
       "price": 825000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -274,8 +274,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -960,7 +960,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 9000,
+      "price": 10000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -1030,7 +1030,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 4000,
+      "price": 5000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -1065,7 +1065,7 @@
         "es": "El Sleigh 2025 se obtuvo por 10 regalos en el Evento de Navidad 2025.",
         "en": "The Sleigh 2025 was obtained for 10 presents in the 2025 Christmas Event."
       },
-      "price": 4000,
+      "price": 5000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -1100,7 +1100,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 925000,
+      "price": 975000,
       "demand": {
         "es": "Alta",
         "en": "High"
@@ -1207,8 +1207,8 @@
       },
       "price": 70000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -1275,7 +1275,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 3000,
+      "price": 2500,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
