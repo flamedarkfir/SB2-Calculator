@@ -4460,10 +4460,10 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 200000,
+      "price": 210000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
@@ -4474,8 +4474,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -4532,16 +4532,16 @@
       },
       "price": 22000,
       "demand": {
-        "es": "Sin Demanda",
-        "en": "No Demand"
+        "es": "Extremadamente Baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Disponible",
         "en": "Available"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Escaso",
+        "en": "Scarce"
       },
       "stability": {
         "es": "Estable",
@@ -4602,16 +4602,16 @@
       },
       "price": 35000,
       "demand": {
-        "es": "Muy baja (C)",
-        "en": "Very Low (C)"
+        "es": "Extremadamente baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "Épico",
-        "en": "Epic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Estable",
@@ -9572,8 +9572,8 @@
       },
       "price": 200000,
       "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
+        "es": "Extremadamente Baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Limitado",
@@ -10620,7 +10620,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 75,
+      "price": 500,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -10655,7 +10655,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 50,
+      "price": 500,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -10690,7 +10690,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 50,
+      "price": 25,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
