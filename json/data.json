@@ -1534,8 +1534,8 @@
         "en": "Mythic"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1555,7 +1555,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 400000,
+      "price": 350000,
       "demand": {
         "es": "Extremadamente baja (C)",
         "en": "Extremely Low (C)"
@@ -1565,12 +1565,12 @@
         "en": "Available"
       },
       "rarity": {
-        "es":"Legendario",
-        "en": "Legendary"
+        "es":"Épico",
+        "en": "Epic"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1604,8 +1604,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1639,8 +1639,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1674,8 +1674,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1709,8 +1709,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1744,8 +1744,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1779,8 +1779,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1814,8 +1814,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1849,8 +1849,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1884,8 +1884,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1919,8 +1919,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1954,8 +1954,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1989,8 +1989,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -2024,8 +2024,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -2059,8 +2059,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
@@ -2094,8 +2094,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": false,
       "isValuePending": false
