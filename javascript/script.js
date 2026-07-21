@@ -622,8 +622,8 @@
           <div class="catalog-details-header">Details:</div>
           <div class="catalog-details">
             <div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailDemandHeader}</span><span class="catalog-detail-value">${item.demand}</span></div>
-            <div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailAvailabilityHeader}</span><span class="catalog-detail-value">${item.availability}</span></div>
-            ${item.notes !== t.notAvailable ? `<div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailNotesHeader}</span><span class="catalog-detail-value">${item.notes}</span></div>` : ''}
+            ${item.rarity && item.rarity !== 'None' && item.rarity !== t.notAvailable ? `<div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailRarityHeader}</span><span class="catalog-detail-value">${item.rarity}</span></div>` : ''}
+            ${item.stability && item.stability !== 'None' && item.stability !== t.notAvailable ? `<div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailStabilityHeader}</span><span class="catalog-detail-value">${item.stability}</span></div>` : ''}
           </div>
           ${priceDisplay}
         </div>
