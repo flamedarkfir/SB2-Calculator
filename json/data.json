@@ -50,10 +50,10 @@
         "es": "El RMS Olympic costó 130,000 dientes de tiburón y se consiguió durante el Evento de Navidad 2024.",
         "en": "The RMS Olympic cost 130,000 shark teeth and was obtainable during the 2024 Christmas Event."
       },
-      "price": 6400000,
+      "price": 6500000,
       "demand": {
-        "es": "Alta",
-        "en": "High"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -64,8 +64,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -122,8 +122,8 @@
       },
       "price": 825000,
       "demand": {
-        "es": "Debajo del promedio",
-        "en": "Below Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -155,10 +155,10 @@
         "es": "El Christmas Hyper Speed Boat se obtuvo por 4,000 regalos en el Evento de Navidad 2025.",
         "en": "The Christmas Hyper Speed Boat was obtained for 4,000 presents in the 2025 Christmas Event."
       },
-      "price": 700000,
+      "price": 725000,
       "demand": {
-        "es": "Alta",
-        "en": "High"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -169,8 +169,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Sobrepagado",
-        "en": "Overpaid For"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -332,8 +332,8 @@
       },
       "price": 330000,
       "demand": {
-        "es": "Sobre el promedio",
-        "en": "Above Average"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "availability": {
         "es": "Limitado",
@@ -402,8 +402,8 @@
       },
       "price": 190000,
       "demand": {
-        "es": "Sobre el promedio",
-        "en": "Above Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
@@ -414,8 +414,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -437,8 +437,8 @@
       },
       "price": 135000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Bajo el promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
@@ -507,8 +507,8 @@
       },
       "price": 85000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Bajo el promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
@@ -542,8 +542,8 @@
       },
       "price": 35000,
       "demand": {
-        "es": "Bajo el promedio",
-        "en": "Below Average"
+        "es": "Muy Baja",
+        "en": "Very Low"
       },
       "availability": {
         "es": "Limitado",
@@ -624,8 +624,8 @@
         "en": "Common"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -682,8 +682,8 @@
       },
       "price": 12000,
       "demand": {
-        "es": "Muy Baja",
-        "en": "Very Low"
+        "es": "Extremadamente Baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "Limitado",
@@ -694,8 +694,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1100,7 +1100,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 975000,
+      "price": 1000000,
       "demand": {
         "es": "Alta",
         "en": "High"
@@ -1312,8 +1312,8 @@
       },
       "price": 35000,
       "demand": {
-        "es": "Debajo del promedio",
-        "en": "Below Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
