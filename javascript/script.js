@@ -9,7 +9,7 @@
     'Fluctuating': 1.0, 'Declining': 0.9, 'Underpaid for': 0.75
   };
   const demandMult = {
-    'Extremely High': 1.5, 'Very High': 1.3, 'High': 1.15, 'Above Average': 1.05,
+    'Extremely High': 1.5, 'Very High': 1.2, 'High': 1.1, 'Above Average': 1.05,
     'Medium': 1.0, 'Below Average': 0.9, 'Low': 0.8, 'Very Low': 0.7,
     'Extremely Low': 0.6, 'No Demand': 0.5
   };
