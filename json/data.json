@@ -332,8 +332,8 @@
       },
       "price": 330000,
       "demand": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
@@ -344,8 +344,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
