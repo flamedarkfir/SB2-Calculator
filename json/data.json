@@ -340,8 +340,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Legendario",
-        "en": "Legendary"
+        "es": "Épico"
+        "en": "Epic"
       },
       "stability": {
         "es": "Cambio constante",
@@ -402,8 +402,8 @@
       },
       "price": 190000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Bajo el promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
@@ -925,7 +925,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 10000,
+      "price": 12000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -995,7 +995,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 6000,
+      "price": 8000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -1065,7 +1065,7 @@
         "es": "El Sleigh 2025 se obtuvo por 10 regalos en el Evento de Navidad 2025.",
         "en": "The Sleigh 2025 was obtained for 10 presents in the 2025 Christmas Event."
       },
-      "price": 5000,
+      "price": 6000,
       "demand": {
         "es": "Muy baja",
         "en": "Very Low"
@@ -1110,8 +1110,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Escaso",
-        "en": "Scarce"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
         "es": "Sobrepagado",
@@ -1135,7 +1135,7 @@
         "es": "Abierto del Huevo Dorado",
         "en": "Opened from the Golden Egg"
       },
-      "price": 125000,
+      "price": 110000,
       "demand": {
         "es": "Baja",
         "en": "Low"
