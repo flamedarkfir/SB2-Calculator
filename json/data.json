@@ -1485,22 +1485,22 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 3650000,
+      "price": 3500000,
       "demand": {
-        "es": "Media (C)",
-        "en": "Medium (C)"
+        "es": "Baja (C)",
+        "en": "Low (C)"
       },
       "availability": {
         "es": "Disponible",
         "en": "Available"
       },
       "rarity": {
-        "es": "Mítico",
-        "en": "Mythic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Bajando",
+        "en": "Declining"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1625,7 +1625,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 275000,
+      "price": 250000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1635,8 +1635,8 @@
         "en": "Available"
       },
       "rarity": {
-        "es": "Legendario",
-        "en": "Legendary"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
         "es": "Bajando",
@@ -1835,7 +1835,7 @@
         "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
         "en": "Can be obtained from Common, Golden or Diamond chests."
       },
-      "price": 25000,
+      "price": 22000,
       "demand": {
         "es": "Extremadamente baja",
         "en": "Extremely Low"
@@ -1870,7 +1870,7 @@
         "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
         "en": "Can be obtained from Common, Golden or Diamond chests."
       },
-      "price": 22000,
+      "price": 20000,
       "demand": {
         "es": "Extremadamente baja",
         "en": "Extremely Low"
@@ -1905,7 +1905,7 @@
         "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
         "en": "Can be obtained from Common, Golden or Diamond chests."
       },
-      "price": 20000,
+      "price": 17000,
       "demand": {
         "es": "Extremadamente baja",
         "en": "Extremely Low"
@@ -1940,7 +1940,7 @@
         "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
         "en": "Can be obtained from Common, Golden or Diamond chests."
       },
-      "price": 17000,
+      "price": 15000,
       "demand": {
         "es": "Extremadamente baja",
         "en": "Extremely Low"
@@ -1975,7 +1975,7 @@
         "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
         "en": "Can be obtained from Common, Golden or Diamond chests."
       },
-      "price": 15000,
+      "price": 12000,
       "demand": {
         "es": "Extremadamente baja",
         "en": "Extremely Low"
@@ -2010,7 +2010,7 @@
         "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
         "en": "Can be obtained from Common, Golden or Diamond chests."
       },
-      "price": 12000,
+      "price": 10000,
       "demand": {
         "es": "Extremadamente baja",
         "en": "Extremely Low"
@@ -4390,18 +4390,18 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 580000,
+      "price": 600000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "Legendario",
-        "en": "Legendary"
+        "es": "Mítico",
+        "en": "Mythic"
       },
       "stability": {
         "es": "Estable",
@@ -4427,8 +4427,8 @@
       },
       "price": 300000,
       "demand": {
-        "es": "Muy Baja",
-        "en": "Very Low"
+        "es": "Baja",
+        "en": "Low"
       },
       "availability": {
         "es": "Limitado",
@@ -9755,8 +9755,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Mítico",
-        "en": "Mythic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Estable",
@@ -9825,8 +9825,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Mítico",
-        "en": "Mythic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Estable",
