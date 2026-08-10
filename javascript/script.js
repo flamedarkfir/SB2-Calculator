@@ -23,7 +23,7 @@
       modalTitle: 'Select Item', searchPlaceholder: 'Search items...',
       allCategories: 'All Categories', totalItems: 'Total Items:', value: 'Value:',
       noItems: 'No items added yet', valueAnalysis: 'VALUE ANALYSIS',
-      demandAnalysis: 'MARKET ANALYSIS', youGain: 'You Gain', youLose: 'You Lose',
+      demandAnalysis: 'MARKET ANALYSIS', youGain: 'You Win', youLose: 'You Lose',
       breakEven: 'Break Even', betterDemand: 'Better market value', worseDemand: 'Worse market value',
       equalDemand: 'Equal Market', addItems: 'Add items to analyze the trade',
       clearBtn: 'Clear All', closeBtn: 'Close', hideChangelog: 'Do Not Show Again',
@@ -42,10 +42,10 @@
       tooltipTotalQty: 'Total quantity',
       tooltipAvgValue: 'Avg. value/item',
       tooltipTopItem: 'Top item',
-      excellentTrade: 'Great deal!', favorableTrade: 'Favorable trade',
-      slightlyFavorable: 'Slightly favorable', breakEvenTrade: 'Fair trade',
-      slightlyUnfavorable: 'Slightly unfavorable', unfavorableTrade: 'Unfavorable trade',
-      veryUnfavorableTrade: 'Not a good trade',
+      excellentTrade: 'Great Win!', favorableTrade: 'Win',
+      slightlyFavorable: 'Small Win', breakEvenTrade: 'Fair Trade',
+      slightlyUnfavorable: 'Small Lose', unfavorableTrade: 'Lose',
+      veryUnfavorableTrade: 'Big Lose',
       excellentGift: 'Incredible gift!', favorableGift: 'Nice gift!', smallGift: 'Small gift',
       costlyGift: 'Costly gift!', unfavorableGift: 'Not a good gift',
       tooltipEffValue: 'Effective Value',
@@ -74,7 +74,7 @@
       stabilityScore: 'Stability Score',
       marketAnalysis: 'Market Analysis',
       valueAnalysis: 'Value Analysis',
-      profitLoss: 'Profit/Loss'
+      profitLoss: 'Balance'
     },
     es: {
       mainTitle: 'SHARKBITE 2', mainSubtitle: 'CALCULADORA DE TRADEOS',
@@ -134,7 +134,7 @@
       stabilityScore: 'Puntaje Estabilidad',
       marketAnalysis: 'Análisis de Mercado',
       valueAnalysis: 'Análisis de Valor',
-      profitLoss: 'Ganancia/Pérdida'
+      profitLoss: 'Balance'
     }
   };
 
