@@ -8,14 +8,11 @@
     'Hyped': 1.5, 'Overpaid for': 1.25, 'Doing Well': 1.1, 'Stable': 1.0,
     'Fluctuating': 1.0, 'Declining': 0.9, 'Underpaid for': 0.75
   };
+  
   const demandMult = {
     'Extremely High': 1.5, 'Very High': 1.2, 'High': 1.05, 'Above Average': 1.02,
     'Medium': 1.0, 'Below Average': 0.97, 'Low': 0.92, 'Very Low': 0.85,
     'Extremely Low': 0.75, 'No Demand': 0.65
-  };
-  const supplyMult = {
-    'Mythic': 1.5, 'Legendary': 1.3, 'Epic': 1.2, 'Scarce': 1.1,
-    'Rare': 1.05, 'Moderate': 1.0, 'Uncommon': 0.95, 'Common': 0.9, 'Abundant': 0.85
   };
 
   const translations = {
@@ -65,7 +62,19 @@
       versionToday: 'Today',
       versionYesterday: 'Yesterday',
       versionHistory: 'Version History',
-      versionCurrentLabel: 'CURRENT'
+      versionCurrentLabel: 'CURRENT',
+      stabilityFilter: 'Stability',
+      stabilityAll: 'All',
+      stabilityStable: 'Stable',
+      stabilityFluctuating: 'Fluctuating',
+      stabilityRising: 'Rising',
+      stabilityDeclining: 'Declining',
+      stabilityLabel: 'Stability:',
+      demandScore: 'Demand Score',
+      stabilityScore: 'Stability Score',
+      marketAnalysis: 'Market Analysis',
+      valueAnalysis: 'Value Analysis',
+      profitLoss: 'Profit/Loss'
     },
     es: {
       mainTitle: 'SHARKBITE 2', mainSubtitle: 'CALCULADORA DE TRADEOS',
@@ -113,7 +122,19 @@
       versionToday: 'Hoy',
       versionYesterday: 'Ayer',
       versionHistory: 'Historial de Versiones',
-      versionCurrentLabel: 'ACTUAL'
+      versionCurrentLabel: 'ACTUAL',
+      stabilityFilter: 'Estabilidad',
+      stabilityAll: 'Todas',
+      stabilityStable: 'Estable',
+      stabilityFluctuating: 'Cambio constante',
+      stabilityRising: 'Subiendo',
+      stabilityDeclining: 'Bajando',
+      stabilityLabel: 'Estabilidad:',
+      demandScore: 'Puntaje Demanda',
+      stabilityScore: 'Puntaje Estabilidad',
+      marketAnalysis: 'Análisis de Mercado',
+      valueAnalysis: 'Análisis de Valor',
+      profitLoss: 'Ganancia/Pérdida'
     }
   };
 
@@ -128,6 +149,7 @@
     currentTarget: null,
     lastCategoryFilter: '',
     lastSortOption: 'price-high',
+    lastStabilityFilter: 'all',
     changelogData: null,
     calculatorChangelogData: null,
     faqData: null,
@@ -306,6 +328,7 @@
       menuBtns[2].textContent = t.infoChanges;
     }
     updateCategoryFilter();
+    updateStabilityFilter();
     updateUI();
     filterAndSortCatalog();
   }
@@ -324,6 +347,33 @@
     filter.appendChild(document.createElement('option')).textContent = t.valuePendingCategory;
     filter.value = '';
     state.lastCategoryFilter = '';
+  }
+
+  function updateStabilityFilter() {
+    const filter = document.getElementById('stabilityFilter');
+    if (!filter) return;
+    const t = translations[state.currentLang];
+    filter.innerHTML = `
+      <option value="all">${t.stabilityAll}</option>
+      <option value="stable">${t.stabilityStable}</option>
+      <option value="fluctuating">${t.stabilityFluctuating}</option>
+      <option value="rising">${t.stabilityRising}</option>
+      <option value="declining">${t.stabilityDeclining}</option>
+    `;
+    filter.value = state.lastStabilityFilter || 'all';
+  }
+
+  function getStabilityFilterKey(stabilityEn) {
+    const map = {
+      'Stable': 'stable',
+      'Fluctuating': 'fluctuating',
+      'Doing Well': 'rising',
+      'Hyped': 'rising',
+      'Overpaid for': 'rising',
+      'Declining': 'declining',
+      'Underpaid for': 'declining'
+    };
+    return map[stabilityEn] || 'other';
   }
 
   async function loadData() {
@@ -362,10 +412,11 @@
       [state.yourOffer, state.theirOffer].forEach(map => {
         for (let [id, item] of map) {
           const updated = state.catalogMap.get(id);
-          if (updated) { map.set(id, { ...updated, quantity: item.quantity }); }
+          if (updated) map.set(id, { ...updated, quantity: item.quantity });
         }
       });
       updateCategoryFilter();
+      updateStabilityFilter();
       filterAndSortCatalog();
       updateUI();
     } catch (e) {
@@ -458,7 +509,7 @@
       }
     } else if (section === 'version') {
       versionDiv.style.display = 'block';
-      const version = state.calcVersion || 'v1.3';
+      const version = state.calcVersion || 'v1.5';
       const lastUpdated = state.calcLastUpdated || null;
 
       function getDaysText(dateStr) {
@@ -543,8 +594,10 @@
     const searchTerm = normalizeString(document.getElementById('searchInput').value);
     const categoryFilter = document.getElementById('categoryFilter').value;
     const sortOption = document.getElementById('sortSelect').value;
+    const stabilityFilter = document.getElementById('stabilityFilter')?.value || 'all';
     state.lastCategoryFilter = categoryFilter;
     state.lastSortOption = sortOption;
+    state.lastStabilityFilter = stabilityFilter;
 
     state.filteredCatalog = state.catalog.filter(item => {
       const matchesSearch = !searchTerm ||
@@ -556,7 +609,14 @@
         item.categories.includes(categoryFilter) ||
         (item.isValuePending && categoryFilter === translations[state.currentLang].valuePendingCategory) ||
         (item.isCollector && categoryFilter === (state.currentLang === 'es' ? 'Coleccionista' : 'Collector'));
-      return matchesSearch && matchesCategory;
+      
+      let matchesStability = true;
+      if (stabilityFilter !== 'all') {
+        const key = getStabilityFilterKey(item.stabilityEn);
+        matchesStability = key === stabilityFilter;
+      }
+      
+      return matchesSearch && matchesCategory && matchesStability;
     });
 
     if (searchTerm) {
@@ -612,6 +672,7 @@
       card.dataset.itemId = item.id;
       const priceDisplay = item.isValuePending ? `<div class="catalog-price value-pending-text">${t.valuePending}</div>` : `<div class="catalog-price">${formatNumber(item.price)}</div>`;
       const catBadges = item.isCollector ? `<div class="catalog-category">${item.category}</div><div class="catalog-category collector-category">${state.currentLang==='es'?'Coleccionista':'Collector'}</div>` : `<div class="catalog-category">${item.category}</div>`;
+      
       card.innerHTML = `
         <div class="catalog-magnifier" data-action="magnify" data-item-id="${item.id}"><img src="images/lupa.webp" alt="Magnifier" class="magnifier-img"></div>
         ${item.isCollector ? '<div class="catalog-collector-badge">C</div>' : ''}
@@ -623,7 +684,7 @@
           <div class="catalog-details">
             <div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailDemandHeader}</span><span class="catalog-detail-value">${item.demand}</span></div>
             ${item.rarity && item.rarity !== 'None' && item.rarity !== t.notAvailable ? `<div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailRarityHeader}</span><span class="catalog-detail-value">${item.rarity}</span></div>` : ''}
-            ${item.stability && item.stability !== 'None' && item.stability !== t.notAvailable ? `<div class="catalog-detail-row"><span class="catalog-detail-label">${t.detailStabilityHeader}</span><span class="catalog-detail-value">${item.stability}</span></div>` : ''}
+            <div class="catalog-detail-row"><span class="catalog-detail-label">${t.stabilityLabel}</span><span class="catalog-detail-value">${item.stability}</span></div>
           </div>
           ${priceDisplay}
         </div>
@@ -640,6 +701,8 @@
     document.getElementById('searchInput').value = '';
     document.getElementById('categoryFilter').value = state.lastCategoryFilter;
     document.getElementById('sortSelect').value = state.lastSortOption;
+    const stabilityFilter = document.getElementById('stabilityFilter');
+    if (stabilityFilter) stabilityFilter.value = state.lastStabilityFilter || 'all';
     if (!state.catalogRendered) {
       const grid = document.getElementById('catalogGrid');
       grid.classList.add('loading');
@@ -700,6 +763,7 @@
     const card = document.createElement('div');
     card.className = 'item-card';
     card.dataset.itemId = item.id;
+    
     card.innerHTML = `
       <div class="item-img-container">
         <img class="item-img" src="${item.image}" alt="${item.name}">
@@ -798,6 +862,7 @@
       const card = document.createElement('div');
       card.className = 'item-card';
       card.dataset.itemId = item.id;
+      
       card.innerHTML = `
         <div class="item-img-container">
           <img class="item-img" src="${item.image}" alt="${item.name}">
@@ -823,34 +888,59 @@
   function calculateIntelligentAnalysis() {
     const your = Array.from(state.yourOffer.values()), their = Array.from(state.theirOffer.values());
     let yEff = 0, tEff = 0;
+    let yDemandScore = 0, tDemandScore = 0;
+    let yStabilityScore = 0, tStabilityScore = 0;
+    let yCount = 0, tCount = 0;
+    
     your.forEach(i => {
       const cleanedDemand = cleanDemandKey(i.demandEn);
-      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1);
+      const s = (stabilityMult[i.stabilityEn] || 1);
+      const d = (demandMult[cleanedDemand] || 1);
       yEff += i.price * i.quantity * s * d;
+      yDemandScore += d * i.quantity;
+      yStabilityScore += s * i.quantity;
+      yCount += i.quantity;
     });
     their.forEach(i => {
       const cleanedDemand = cleanDemandKey(i.demandEn);
-      const s = (stabilityMult[i.stabilityEn] || 1), d = (demandMult[cleanedDemand] || 1);
+      const s = (stabilityMult[i.stabilityEn] || 1);
+      const d = (demandMult[cleanedDemand] || 1);
       tEff += i.price * i.quantity * s * d;
+      tDemandScore += d * i.quantity;
+      tStabilityScore += s * i.quantity;
+      tCount += i.quantity;
     });
+
+    const avgYDemand = yCount > 0 ? yDemandScore / yCount : 1;
+    const avgTDemand = tCount > 0 ? tDemandScore / tCount : 1;
+    const avgYStability = yCount > 0 ? yStabilityScore / yCount : 1;
+    const avgTStability = tCount > 0 ? tStabilityScore / tCount : 1;
+
     const t = translations[state.currentLang];
-    if (your.length === 0 && their.length === 0) return { score: 0, verdict: t.addItems, color: 'profit-even', factors: [], yourEff: 0, theirEff: 0 };
-    let yCnt = 0, tCnt = 0;
-    your.forEach(i => yCnt += i.quantity);
-    their.forEach(i => tCnt += i.quantity);
-    const diff = tEff - yEff;
+    if (your.length === 0 && their.length === 0) { 
+      return { 
+        score: 0, verdict: t.addItems, color: 'profit-even', 
+        factors: [], yourEff: 0, theirEff: 0,
+        yourDemand: 1, theirDemand: 1,
+        yourStability: 1, theirStability: 1
+      };
+    }
+
     const freeYou = yEff === 0 && tEff > 0;
     const freeThem = tEff === 0 && yEff > 0;
-    let vScore = 0;
+    
+    let pct = 0;
     if (freeYou) {
-      vScore = tEff >= 10000000 ? 100 : tEff >= 1000000 ? 80 : tEff >= 100000 ? 60 : 40;
+      pct = 100;
     } else if (freeThem) {
-      vScore = yEff >= 10000000 ? -100 : yEff >= 1000000 ? -80 : yEff >= 100000 ? -60 : -40;
+      pct = -100;
+    } else if (yEff > 0) {
+      pct = ((tEff - yEff) / yEff) * 100;
     } else {
-      const pct = yEff > 0 ? (diff / yEff) * 100 : (tEff > 0 ? Infinity : 0);
-      const rawScore = Math.max(-100, Math.min(100, pct * 1.5));
-      vScore = Math.round(rawScore);
+      pct = 0;
     }
+    pct = Math.round(pct * 100) / 100;
+    
     let verdict, color;
     if (freeYou) {
       if (tEff >= 10000000) { verdict = t.excellentGift; }
@@ -863,15 +953,27 @@
       else { verdict = t.smallGift; }
       color = 'profit-lose';
     } else {
-      if (Math.abs(vScore) <= 5) { verdict = t.breakEvenTrade; color = 'profit-even'; }
-      else if (vScore >= 75) { verdict = t.excellentTrade; color = 'profit-win'; }
-      else if (vScore >= 35) { verdict = t.favorableTrade; color = 'profit-win'; }
-      else if (vScore > 5) { verdict = t.slightlyFavorable; color = 'profit-win'; }
-      else if (vScore >= -35) { verdict = t.slightlyUnfavorable; color = 'profit-lose'; }
-      else if (vScore >= -75) { verdict = t.unfavorableTrade; color = 'profit-lose'; }
+      if (Math.abs(pct) <= 0.5) { verdict = t.breakEvenTrade; color = 'profit-even'; }
+      else if (pct >= 50) { verdict = t.excellentTrade; color = 'profit-win'; }
+      else if (pct >= 20) { verdict = t.favorableTrade; color = 'profit-win'; }
+      else if (pct > 0) { verdict = t.slightlyFavorable; color = 'profit-win'; }
+      else if (pct >= -20) { verdict = t.slightlyUnfavorable; color = 'profit-lose'; }
+      else if (pct >= -50) { verdict = t.unfavorableTrade; color = 'profit-lose'; }
       else { verdict = t.veryUnfavorableTrade; color = 'profit-lose'; }
     }
-    return { score: vScore, verdict, color, factors: [`${yCnt} vs ${tCnt} items`], yourEff: yEff, theirEff: tEff };
+
+    const factors = [
+      `${t.demandScore}: ${(avgYDemand * 100).toFixed(0)} vs ${(avgTDemand * 100).toFixed(0)}`,
+      `${t.stabilityScore}: ${(avgYStability * 100).toFixed(0)} vs ${(avgTStability * 100).toFixed(0)}`
+    ];
+
+    return { 
+      score: pct,
+      verdict, color, factors, 
+      yourEff: yEff, theirEff: tEff,
+      yourDemand: avgYDemand, theirDemand: avgTDemand,
+      yourStability: avgYStability, theirStability: avgTStability
+    };
   }
 
   function calculateTrade() {
@@ -892,10 +994,10 @@
     else if (diff < 0) { vClass = 'profit-lose'; vLabel = t.youLose; vAmount = formatNumberWithCommas(Math.abs(diff)); }
     const intel = calculateIntelligentAnalysis();
     const valueTooltip = `${t.summaryYourLabel}: ${formatNumberWithCommas(yTot)}\n${t.summaryTheirLabel}: ${formatNumberWithCommas(tTot)}\n${t.valueAnalysis}: ${diff > 0 ? '+' : ''}${formatNumberWithCommas(diff)} ${vLabel}`;
-    const intelTooltip = `${t.tooltipEffValue} (${t.summaryYourLabel}): ${formatNumberWithCommas(intel.yourEff)}\n${t.tooltipEffValue} (${t.summaryTheirLabel}): ${formatNumberWithCommas(intel.theirEff)}\nScore: ${intel.score}/100 → ${intel.verdict}`;
+    const intelTooltip = `${t.tooltipEffValue} (${t.summaryYourLabel}): ${formatNumberWithCommas(intel.yourEff)}\n${t.tooltipEffValue} (${t.summaryTheirLabel}): ${formatNumberWithCommas(intel.theirEff)}\n\n${t.demandScore}: ${(intel.yourDemand * 100).toFixed(0)} vs ${(intel.theirDemand * 100).toFixed(0)}\n${t.stabilityScore}: ${(intel.yourStability * 100).toFixed(0)} vs ${(intel.theirStability * 100).toFixed(0)}\n${t.profitLoss}: ${intel.score > 0 ? '+' : ''}${intel.score.toFixed(2)}% → ${intel.verdict}`;
     boxes.innerHTML = `
       <div class="analysis-box ${vClass}" title="${valueTooltip}"><h3>${t.valueAnalysis}</h3><div class="value">${vAmount}</div><div class="label">${vLabel}</div></div>
-      <div class="analysis-box ${intel.color}" title="${intelTooltip}"><h3>${t.demandAnalysis}</h3><div class="value" style="font-size:${intel.verdict.length>15?'16px':'20px'}">${intel.verdict}</div><div class="label">${state.currentLang === 'es' ? 'Puntuación' : 'Score'}: ${intel.score}/100</div></div>
+      <div class="analysis-box ${intel.color}" title="${intelTooltip}"><h3>${t.marketAnalysis}</h3><div class="value" style="font-size:${intel.verdict.length>15?'16px':'20px'}">${intel.verdict}</div><div class="label">${t.profitLoss}: ${intel.score > 0 ? '+' : ''}${intel.score.toFixed(2)}%</div></div>
     `;
   }
 
@@ -1046,6 +1148,12 @@
     document.getElementById('searchInput').addEventListener('input', filterAndSortCatalog);
     document.getElementById('categoryFilter').addEventListener('change', filterAndSortCatalog);
     document.getElementById('sortSelect').addEventListener('change', filterAndSortCatalog);
+    
+    const stabilityFilter = document.getElementById('stabilityFilter');
+    if (stabilityFilter) {
+      stabilityFilter.addEventListener('change', filterAndSortCatalog);
+    }
+    
     document.getElementById('clearBtn').addEventListener('click', clearAll);
     document.getElementById('undoBtn').addEventListener('click', popUndoState);
     document.getElementById('redoBtn').addEventListener('click', popRedoState);
