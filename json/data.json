@@ -3599,8 +3599,8 @@
         "en": "Mythic"
       },
       "stability": {
-        "es": "Estable",
-        "en": "Stable"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -3620,7 +3620,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 500000,
+      "price": 250000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3655,7 +3655,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 180000,
+      "price": 125000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3690,7 +3690,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 90000,
+      "price": 40000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3725,7 +3725,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 80000,
+      "price": 30000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3760,7 +3760,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 80000,
+      "price": 40000,
       "demand": {
         "es": "Sin Demanda",
         "en": "No Demand"
@@ -3795,7 +3795,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 45000,
+      "price": 25000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3830,7 +3830,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 30000,
+      "price": 15000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3865,7 +3865,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 15000,
+      "price": 8000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3900,7 +3900,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 22500,
+      "price": 8000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3935,7 +3935,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 15000,
+      "price": 8000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3970,7 +3970,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 15000,
+      "price": 8000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -4005,7 +4005,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 10000,
+      "price": 5000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -4040,7 +4040,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 7500,
+      "price": 5000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -4075,7 +4075,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 6000,
+      "price": 3000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -4131,41 +4131,6 @@
       "isValuePending": false
     },
     {
-      "id": "ast",
-      "name": {
-        "es": "Astra",
-        "en": "Astra"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "astra.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1000,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
       "id": "ggc",
       "name": {
         "es": "Gold Guilded Christmas",
@@ -4201,111 +4166,6 @@
       "isValuePending": false
     },
     {
-      "id": "mag",
-      "name": {
-        "es": "Magma",
-        "en": "Magma"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "magma.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1000,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "war",
-      "name": {
-        "es": "Warpy",
-        "en": "Warpy"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "warpy.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1000,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "rad",
-      "name": {
-        "es": "Radioactive",
-        "en": "Radioactive"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "radioactive.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1000,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
       "id": "ee23",
       "name": {
         "es": "Easter Eggs 2023",
@@ -4320,7 +4180,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 2500,
+      "price": 2000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -4355,7 +4215,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 2500,
+      "price": 2000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -4390,7 +4250,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 2500,
+      "price": 2000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -4721,1126 +4581,6 @@
       "stability": {
         "es": "Estable",
         "en": "Stable"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "spr",
-      "name": {
-        "es": "Sprinkles",
-        "en": "Sprinkles"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "sprinkles.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 75,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "che",
-      "name": {
-        "es": "Cheesey",
-        "en": "Cheesey"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "cheesey.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 75,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "gro",
-      "name": {
-        "es": "Groovy",
-        "en": "Groovy"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "groovy.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 75,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "psw",
-      "name": {
-        "es": "Pink Swirl",
-        "en": "Pink Swirl"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "pink_swirl.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 75,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "blhexx",
-      "name": {
-        "es": "Black Hex",
-        "en": "Black Hex"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "black_hex.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 75,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "wtml",
-      "name": {
-        "es": "Watermelon",
-        "en": "Watermelon"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "watermelon.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 50,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "pzz",
-      "name": {
-        "es": "PIZZA",
-        "en": "PIZZA"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "pizza.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 50,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "cltr",
-      "name": {
-        "es": "Chocolateir",
-        "en": "Chocolateir"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "chocolateir.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 40,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "rmx",
-      "name": {
-        "es": "Red Matrix",
-        "en": "Red Matrix"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "red_matrix.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 50,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "bmx",
-      "name": {
-        "es": "Blue Matrix",
-        "en": "Blue Matrix"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "blue_matrix.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 50,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "rg",
-      "name": {
-        "es": "Red Grind",
-        "en": "Red Grind"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "red_grind.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 40,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "bcm",
-      "name": {
-        "es": "Black Camo",
-        "en": "Black Camo"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "black_camo.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 40,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "blcm",
-      "name": {
-        "es": "Blue Camo",
-        "en": "Blue Camo"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "blue_camo.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 40,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "pcm",
-      "name": {
-        "es": "Pink Camo",
-        "en": "Pink Camo"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "pink_camo.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 40,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "scm",
-      "name": {
-        "es": "Snow Camo",
-        "en": "Snow Camo"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "snow_camo.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 40,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "grft",
-      "name": {
-        "es": "Graffiti",
-        "en": "Graffiti"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "graffiti.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 30,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "gir",
-      "name": {
-        "es": "Giraffe",
-        "en": "Giraffe"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "giraffe.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 30,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "fp",
-      "name": {
-        "es": "Flower Power",
-        "en": "Flower Power"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "flower_power.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 30,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "tig",
-      "name": {
-        "es": "Tiger",
-        "en": "Tiger"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "tiger.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 20,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "zeb",
-      "name": {
-        "es": "Zebra",
-        "en": "Zebra"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "zebra.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 20,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "cp2",
-      "name": {
-        "es": "Cow Patches",
-        "en": "Cow Patches"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "cow_patches.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 20,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "rhx",
-      "name": {
-        "es": "Red Hex",
-        "en": "Red Hex"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "red_hex.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 10,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "ghx",
-      "name": {
-        "es": "Green Hex",
-        "en": "Green Hex"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "green_hex.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 10,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "blhx",
-      "name": {
-        "es": "Blue Hex",
-        "en": "Blue Hex"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "blue_hex.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 10,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "shx",
-      "name": {
-        "es": "Snow Hex",
-        "en": "Snow Hex"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "snow_hex.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 10,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "red",
-      "name": {
-        "es": "Red",
-        "en": "Red"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "red.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "ora",
-      "name": {
-        "es": "Orange",
-        "en": "Orange"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "orange.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "yel",
-      "name": {
-        "es": "Yellow",
-        "en": "Yellow"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "yellow.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "gre",
-      "name": {
-        "es": "Green",
-        "en": "Green"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "green.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "cya",
-      "name": {
-        "es": "Cyan",
-        "en": "Cyan"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "cyan.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "pin",
-      "name": {
-        "es": "Pink",
-        "en": "Pink"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "pink.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "bla",
-      "name": {
-        "es": "Black",
-        "en": "Black"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "black.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 1,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "Limitado",
-        "en": "Limited"
-      },
-      "rarity": {
-        "es": "No disponible",
-        "en": "None"
-      },
-      "stability": {
-        "es": "No disponible",
-        "en": "None"
       },
       "isCollector": false,
       "isValuePending": false
