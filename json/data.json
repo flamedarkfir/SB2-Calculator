@@ -122,8 +122,8 @@
       },
       "price": 825000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -155,7 +155,7 @@
         "es": "El Christmas Hyper Speed Boat se obtuvo por 4,000 regalos en el Evento de Navidad 2025.",
         "en": "The Christmas Hyper Speed Boat was obtained for 4,000 presents in the 2025 Christmas Event."
       },
-      "price": 725000,
+      "price": 750000,
       "demand": {
         "es": "Media",
         "en": "Medium"
@@ -190,7 +190,7 @@
         "es": "El Hydro Tank se obtiene mediante un Código de Juguete Nerf.",
         "en": "The Hydro Tank is obtained through a Nerf Toy Code."
       },
-      "price": 290000,
+      "price": 275000,
       "demand": {
         "es": "Baja",
         "en": "Low"
@@ -204,8 +204,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Cambio constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -400,7 +400,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 190000,
+      "price": 200000,
       "demand": {
         "es": "Bajo el promedio",
         "en": "Below Average"
@@ -505,7 +505,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 85000,
+      "price": 90000,
       "demand": {
         "es": "Bajo el promedio",
         "en": "Below Average"
@@ -1100,7 +1100,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 1000000,
+      "price": 1050000,
       "demand": {
         "es": "Alta",
         "en": "High"
@@ -1114,8 +1114,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Sobrepagado",
-        "en": "Overpaid For"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1324,8 +1324,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1347,8 +1347,8 @@
       },
       "price": 8000,
       "demand": {
-        "es": "Sin Demanda",
-        "en": "No Demand"
+        "es": "Extremadamente Baja",
+        "en": "Extremely Low"
       },
       "availability": {
         "es": "Limitado",
@@ -1485,7 +1485,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 3200000,
+      "price": 2600000,
       "demand": {
         "es": "Muy Baja (C)",
         "en": "Very Low (C)"
@@ -1499,8 +1499,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Mal pagado",
+        "en": "Underpaid For"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1520,7 +1520,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 420000,
+      "price": 380000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1555,7 +1555,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 350000,
+      "price": 310000,
       "demand": {
         "es": "Extremadamente baja (C)",
         "en": "Extremely Low (C)"
@@ -1590,7 +1590,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 500000,
+      "price": 450000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1625,7 +1625,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 250000,
+      "price": 230000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1660,7 +1660,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 200000,
+      "price": 180000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1695,7 +1695,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 180000,
+      "price": 150000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1730,7 +1730,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 150000,
+      "price": 120000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1765,7 +1765,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 100000,
+      "price": 90000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -2117,20 +2117,20 @@
       },
       "price": 450000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "Escaso",
-        "en": "Scarce"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
-        "es": "Cambio Constante",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -2220,7 +2220,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 225000,
+      "price": 250000,
       "demand": {
         "es": "Media",
         "en": "Medium"
@@ -2234,8 +2234,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Cambio constante",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -4538,41 +4538,6 @@
       "availability": {
         "es": "Limitado",
         "en": "Limited"
-      },
-      "rarity": {
-        "es": "Abundante",
-        "en": "Abundant"
-      },
-      "stability": {
-        "es": "Estable",
-        "en": "Stable"
-      },
-      "isCollector": false,
-      "isValuePending": false
-    },
-    {
-      "id": "ssk",
-      "name": {
-        "es": "Strawberry Skin",
-        "en": "Strawberry Skin"
-      },
-      "category": {
-        "es": "Pinturas",
-        "en": "Boat Builder Paint"
-      },
-      "image": "strawberry_skin.webp",
-      "notes": {
-        "es": "Sin notas",
-        "en": "No notes"
-      },
-      "price": 25,
-      "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
-      },
-      "availability": {
-        "es": "No limitado",
-        "en": "Non Limited"
       },
       "rarity": {
         "es": "Abundante",
