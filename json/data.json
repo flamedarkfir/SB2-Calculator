@@ -2362,7 +2362,7 @@
       },
       "price": 35000,
       "demand": {
-        "es" "Sin Demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
