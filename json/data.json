@@ -192,8 +192,8 @@
       },
       "price": 275000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Disponible",
@@ -225,7 +225,7 @@
         "es": "El Bunny Tank se obtuvo por 4,000 huevos en el Evento de Pascua 2024.",
         "en": "The Bunny Tank was obtained for 4,000 eggs during the 2024 Easter Event."
       },
-      "price": 400000,
+      "price": 425000,
       "demand": {
         "es": "Media",
         "en": "Medium"
@@ -235,8 +235,8 @@
         "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Épico",
-        "en": "Epic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Cambio constante",
@@ -270,8 +270,8 @@
         "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Legendario",
-        "en": "Legendary"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
         "es": "Cambio constante",
@@ -340,8 +340,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Épico",
-        "en": "Epic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Cambio constante",
@@ -680,7 +680,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 12000,
+      "price": 9000,
       "demand": {
         "es": "Extremadamente Baja",
         "en": "Extremely Low"
@@ -1100,22 +1100,22 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 1050000,
+      "price": 1150000,
       "demand": {
-        "es": "Alta",
-        "en": "High"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
         "en": "Limited"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Escaso",
+        "en": "Scarce"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1485,7 +1485,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 2600000,
+      "price": 2400000,
       "demand": {
         "es": "Muy Baja (C)",
         "en": "Very Low (C)"
@@ -2010,7 +2010,7 @@
         "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
         "en": "Can be obtained from Common, Golden or Diamond chests."
       },
-      "price": 10000,
+      "price": 9000,
       "demand": {
         "es": "Extremadamente baja",
         "en": "Extremely Low"
@@ -2045,7 +2045,7 @@
         "es": "Se puede obtener en cofres comunes, dorados o de diamante.",
         "en": "Can be obtained from Common, Golden or Diamond chests."
       },
-      "price": 8000,
+      "price": 7000,
       "demand": {
         "es": "Extremadamente baja",
         "en": "Extremely Low"
@@ -2187,8 +2187,8 @@
       },
       "price": 300000,
       "demand": {
-        "es": "Baja",
-        "en": "Low"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
@@ -2199,7 +2199,7 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Cambio constante",
+        "es": "Fluctuando",
         "en": "Fluctuating"
       },
       "isCollector": false,
@@ -2292,8 +2292,8 @@
       },
       "price": 22000,
       "demand": {
-        "es": "Extremadamente Baja (C)",
-        "en": "Extremely Low (C)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Disponible",
@@ -2362,8 +2362,8 @@
       },
       "price": 35000,
       "demand": {
-        "es": "Extremadamente baja (C)",
-        "en": "Extremely Low (C)"
+        "es" "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
