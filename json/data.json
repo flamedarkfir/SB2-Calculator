@@ -1499,7 +1499,7 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Mal pagado",
+        "es": "Infrapagado",
         "en": "Underpaid For"
       },
       "isCollector": true,
@@ -2234,7 +2234,7 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Cambio constante",
+        "es": "Fluctuando",
         "en": "Fluctuating"
       },
       "isCollector": false,
