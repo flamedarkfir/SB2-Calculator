@@ -1205,7 +1205,7 @@
         "es": "El Gift Launcher se obtuvo por 1,000 regalos en el Evento de Navidad 2025.",
         "en": "The Gift Launcher was obtained for 1,000 gifts in the Christmas Event 2025."
       },
-      "price": 75000,
+      "price": 80000,
       "demand": {
         "es": "Debajo del promedio",
         "en": "Below Average"
@@ -1485,7 +1485,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 2400000,
+      "price": 2000000,
       "demand": {
         "es": "Muy Baja (C)",
         "en": "Very Low (C)"
@@ -1520,7 +1520,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 380000,
+      "price": 350000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1555,7 +1555,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 310000,
+      "price": 300000,
       "demand": {
         "es": "Extremadamente baja (C)",
         "en": "Extremely Low (C)"
@@ -1590,7 +1590,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 450000,
+      "price": 425000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1625,7 +1625,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 230000,
+      "price": 210000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1660,7 +1660,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 180000,
+      "price": 160000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1695,7 +1695,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 150000,
+      "price": 135000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -1730,7 +1730,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 120000,
+      "price": 105000,
       "demand": {
         "es": "Muy baja (C)",
         "en": "Very Low (C)"
@@ -2160,8 +2160,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Mítico",
-        "en": "Mythic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Estable",
