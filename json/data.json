@@ -52,8 +52,8 @@
       },
       "price": 6500000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -130,8 +130,8 @@
         "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Escaso",
+        "en": "Scarce"
       },
       "stability": {
         "es": "Fluctuando",
@@ -165,8 +165,8 @@
         "en": "Available only in trades"
       },
       "rarity": {
-        "es": "Raro",
-        "en": "Rare"
+        "es": "Escaso",
+        "en": "Scarce"
       },
       "stability": {
         "es": "Fluctuando",
@@ -239,8 +239,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -295,7 +295,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 315000,
+      "price": 325000,
       "demand": {
         "es": "Media",
         "en": "Medium"
@@ -309,8 +309,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -330,7 +330,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 330000,
+      "price": 340000,
       "demand": {
         "es": "Debajo del promedio",
         "en": "Below Average"
@@ -344,8 +344,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Subiendo",
+        "en": "Doing Well"
       },
       "isCollector": false,
       "isValuePending": false
@@ -682,8 +682,8 @@
       },
       "price": 9000,
       "demand": {
-        "es": "Extremadamente Baja",
-        "en": "Extremely Low"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
@@ -822,8 +822,8 @@
       },
       "price": 10000,
       "demand": {
-        "es": "Extremadamente Baja",
-        "en": "Extremely Low"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -1032,8 +1032,8 @@
       },
       "price": 5000,
       "demand": {
-        "es": "Muy baja",
-        "en": "Very Low"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
