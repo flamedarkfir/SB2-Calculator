@@ -1053,9 +1053,11 @@
     document.getElementById('mainContent').style.display = 'block';
     updateLanguage();
     Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq(), loadVersionHistory()]).then(() => {
+      /*
       if (localStorage.getItem('hideChangelog') !== 'true') {
         loadChangelog();
       }
+      */
     });
   }
 
@@ -1067,9 +1069,11 @@
     document.getElementById('langSelect').value = state.currentLang;
     updateLanguage();
     Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq(), loadVersionHistory()]).then(() => {
+      /*
       if (localStorage.getItem('hideChangelog') !== 'true') {
         loadChangelog();
       }
+      */
     });
   }
 
@@ -1084,18 +1088,22 @@
       localStorage.setItem('sharkbite_lang', state.currentLang);
       updateLanguage();
       Promise.all([loadData(), loadChangelogData(), loadCalcInfo(), loadFaq(), loadVersionHistory()]).then(() => {
+        /*
         if (localStorage.getItem('hideChangelog') !== 'true') {
           loadChangelog();
         }
+        */
       });
     });
     document.getElementById('langPromptBtn').addEventListener('click', confirmLanguage);
     document.getElementById('creditsBtn').addEventListener('click', () => { document.getElementById('creditsModal').style.display = 'flex'; loadCredits(); });
     document.getElementById('creditsCloseBtn').addEventListener('click', () => document.getElementById('creditsModal').style.display = 'none');
+    /*
     document.getElementById('changelogBtn').addEventListener('click', () => {
       if (state.changelogData) loadChangelog(true);
       else loadChangelogData().then(() => loadChangelog(true));
     });
+    */
     document.getElementById('infoBtn').addEventListener('click', () => {
       showInfoModal();
     });
