@@ -1,25 +1,30 @@
 {
-  "currentVersion": "v1.5",
+  "currentVersion": "v1.6",
   "versions": [
+    {
+      "version": "v1.5",
+      "date": "2026-08-12",
+      "label": { "en": "Previous", "es": "Anterior" }
+    },
     {
       "version": "v1.4",
       "date": "2026-06-19",
-      "label": { "en": "Ancient", "es": "Antigua" }
+      "label": { "en": "Previous", "es": "Anterior" }
     },
     {
       "version": "v1.3",
       "date": "2026-05-05",
-      "label": { "en": "Ancient", "es": "Antigua" }
+      "label": { "en": "Previous", "es": "Anterior" }
     },
     {
       "version": "v1.2",
       "date": "2026-05-03",
-      "label": { "en": "Ancient", "es": "Antigua" }
+      "label": { "en": "Previous", "es": "Anterior" }
     },
     {
       "version": "v1.1",
       "date": "2026-04-20",
-      "label": { "en": "Ancient", "es": "Antigua" }
+      "label": { "en": "Previous", "es": "Anterior" }
     }
   ]
 }
