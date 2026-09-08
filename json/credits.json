@@ -6,7 +6,7 @@
     { "userId": "1296852056", "username": "Meow", "avatar": "images/meow.webp", "role": "Value Calculator Lead" }
   ],
   "contributors": [
-    { "userId": "497585873", "username": "Lord Nooby", "avatar": "images/bumi.webp", "role": "Data Publisher & Analyst" }
+    { "userId": "", "username": "Lord Nooby", "avatar": "images/bumi.webp", "role": "Data Publisher & Analyst" }
   ],
   "qaTesters": [
     { "userId": "882402465", "username": "JesusGames", "avatar": "images/jesusGamesxD0625.webp", "role": "QA Tester" },
