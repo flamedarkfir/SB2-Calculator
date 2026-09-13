@@ -157,8 +157,8 @@
       },
       "price": 750000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -225,10 +225,10 @@
         "es": "El Bunny Tank se obtuvo por 4,000 huevos en el Evento de Pascua 2024.",
         "en": "The Bunny Tank was obtained for 4,000 eggs during the 2024 Easter Event."
       },
-      "price": 425000,
+      "price": 450000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Alta",
+        "en": "High"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -330,10 +330,10 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 340000,
+      "price": 355000,
       "demand": {
-        "es": "Debajo del promedio",
-        "en": "Below Average"
+        "es": "Alta",
+        "en": "High"
       },
       "availability": {
         "es": "Limitado",
@@ -344,8 +344,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Sobrepagado",
+        "en": "Overpaid for"
       },
       "isCollector": false,
       "isValuePending": false
@@ -367,8 +367,8 @@
       },
       "price": 200000,
       "demand": {
-        "es": "Debajo del promedio",
-        "en": "Below Average"
+        "es": "Media",
+        "en": "Medium"
       },
       "availability": {
         "es": "Limitado",
@@ -1110,8 +1110,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Escaso",
-        "en": "Scarce"
+        "es": "Épico",
+        "en": "Epic"
       },
       "stability": {
         "es": "Fluctuando",
@@ -1324,8 +1324,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1359,8 +1359,8 @@
         "en": "Uncommon"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1417,8 +1417,8 @@
       },
       "price": 0,
       "demand": {
-        "es": "Sin demanda",
-        "en": "No Demand"
+        "es": "Valor Pendiente",
+        "en": "Value Pending"
       },
       "availability": {
         "es": "Limitado",
@@ -1485,7 +1485,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 2000000,
+      "price": 1800000,
       "demand": {
         "es": "Muy Baja (C)",
         "en": "Very Low (C)"
@@ -1530,8 +1530,8 @@
         "en": "Available"
       },
       "rarity": {
-        "es": "Mítico",
-        "en": "Mythic"
+        "es": "Legendario",
+        "en": "Legendary"
       },
       "stability": {
         "es": "Bajando",
@@ -1565,7 +1565,7 @@
         "en": "Available"
       },
       "rarity": {
-        "es":"Épico",
+        "es": "Épico",
         "en": "Epic"
       },
       "stability": {
@@ -2710,7 +2710,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 1000,
+      "price": 500,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -2745,7 +2745,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 1000,
+      "price": 500,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -2815,7 +2815,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 1000,
+      "price": 500,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -2850,7 +2850,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 1000,
+      "price": 500,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3289,7 +3289,7 @@
       },
       "isCollector": false,
       "isValuePending": true
-    },   
+    },
     {
       "id": "lhl",
       "name": {
@@ -3300,8 +3300,8 @@
         "es": "Assets",
         "en": "Boat Builder Assets"
       },
-        "image": "large_hallowed_lights.webp",
-        "notes": {
+      "image": "large_hallowed_lights.webp",
+      "notes": {
         "es": "Sin notas",
         "en": "No notes"
       },
@@ -3725,7 +3725,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 30000,
+      "price": 40000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3830,7 +3830,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 15000,
+      "price": 20000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3970,7 +3970,7 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 8000,
+      "price": 10000,
       "demand": {
         "es": "Sin demanda",
         "en": "No Demand"
@@ -3980,8 +3980,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Moderado",
-        "en": "Moderate"
+        "es": "Raro",
+        "en": "Rare"
       },
       "stability": {
         "es": "Estable",
