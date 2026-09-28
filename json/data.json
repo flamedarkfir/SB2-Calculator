@@ -29,8 +29,8 @@
         "en": "Mythic"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -64,8 +64,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -87,8 +87,8 @@
       },
       "price": 3850000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -99,8 +99,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -134,8 +134,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -169,8 +169,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -225,10 +225,10 @@
         "es": "El Bunny Tank se obtuvo por 4,000 huevos en el Evento de Pascua 2024.",
         "en": "The Bunny Tank was obtained for 4,000 eggs during the 2024 Easter Event."
       },
-      "price": 450000,
+      "price": 475000,
       "demand": {
-        "es": "Alta",
-        "en": "High"
+        "es": "Por encima del promedio",
+        "en": "Above Average"
       },
       "availability": {
         "es": "Disponible solo en intercambios",
@@ -239,8 +239,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Subiendo",
-        "en": "Doing Well"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -274,8 +274,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -330,10 +330,10 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 355000,
+      "price": 425000,
       "demand": {
-        "es": "Alta",
-        "en": "High"
+        "es": "Por encima del promedio",
+        "en": "Above Average"
       },
       "availability": {
         "es": "Limitado",
@@ -344,8 +344,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Sobrepagado",
-        "en": "Overpaid for"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -367,8 +367,8 @@
       },
       "price": 200000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
@@ -379,8 +379,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -402,7 +402,7 @@
       },
       "price": 200000,
       "demand": {
-        "es": "Bajo el promedio",
+        "es": "Debajo del promedio",
         "en": "Below Average"
       },
       "availability": {
@@ -414,8 +414,8 @@
         "en": "Scarce"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -437,7 +437,7 @@
       },
       "price": 135000,
       "demand": {
-        "es": "Bajo el promedio",
+        "es": "Debajo del promedio",
         "en": "Below Average"
       },
       "availability": {
@@ -507,7 +507,7 @@
       },
       "price": 90000,
       "demand": {
-        "es": "Bajo el promedio",
+        "es": "Debajo del promedio",
         "en": "Below Average"
       },
       "availability": {
@@ -647,7 +647,7 @@
       },
       "price": 25000,
       "demand": {
-        "es": "Muy baja",
+        "es": "Muy Baja",
         "en": "Very Low"
       },
       "availability": {
@@ -680,7 +680,7 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 9000,
+      "price": 7000,
       "demand": {
         "es": "Sin Demanda",
         "en": "No Demand"
@@ -752,7 +752,7 @@
       },
       "price": 22000,
       "demand": {
-        "es": "Bajo el promedio",
+        "es": "Debajo del promedio",
         "en": "Below Average"
       },
       "availability": {
@@ -787,7 +787,7 @@
       },
       "price": 18000,
       "demand": {
-        "es": "Muy baja",
+        "es": "Muy Baja",
         "en": "Very Low"
       },
       "availability": {
@@ -795,8 +795,8 @@
         "en": "Limited"
       },
       "rarity": {
-        "es": "Abundante",
-        "en": "Abundant"
+        "es": "Común",
+        "en": "Common"
       },
       "stability": {
         "es": "Estable",
@@ -820,7 +820,7 @@
         "es": "El Santa Duckling se obtuvo por 100 regalos en el Evento de Navidad 2025.",
         "en": "The Santa Duckling was obtained for 100 presents in the 2025 Christmas Event."
       },
-      "price": 10000,
+      "price": 8000,
       "demand": {
         "es": "Sin Demanda",
         "en": "No Demand"
@@ -857,7 +857,7 @@
       },
       "price": 15000,
       "demand": {
-        "es": "Muy baja",
+        "es": "Muy Baja",
         "en": "Very Low"
       },
       "availability": {
@@ -927,7 +927,7 @@
       },
       "price": 12000,
       "demand": {
-        "es": "Muy baja",
+        "es": "Muy Baja",
         "en": "Very Low"
       },
       "availability": {
@@ -995,9 +995,9 @@
         "es": "Edición limitada",
         "en": "Limited edition"
       },
-      "price": 8000,
+      "price": 9000,
       "demand": {
-        "es": "Muy baja",
+        "es": "Muy Baja",
         "en": "Very Low"
       },
       "availability": {
@@ -1065,9 +1065,9 @@
         "es": "El Sleigh 2025 se obtuvo por 10 regalos en el Evento de Navidad 2025.",
         "en": "The Sleigh 2025 was obtained for 10 presents in the 2025 Christmas Event."
       },
-      "price": 6000,
+      "price": 8000,
       "demand": {
-        "es": "Muy baja",
+        "es": "Muy Baja",
         "en": "Very Low"
       },
       "availability": {
@@ -1102,8 +1102,8 @@
       },
       "price": 1150000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Por encima del promedio",
+        "en": "Above Average"
       },
       "availability": {
         "es": "Limitado",
@@ -1114,8 +1114,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1172,7 +1172,7 @@
       },
       "price": 100000,
       "demand": {
-        "es": "Bajo el promedio",
+        "es": "Debajo del promedio",
         "en": "Below Average"
       },
       "availability": {
@@ -1277,7 +1277,7 @@
       },
       "price": 2500,
       "demand": {
-        "es": "Muy baja",
+        "es": "Muy Baja",
         "en": "Very Low"
       },
       "availability": {
@@ -1347,7 +1347,7 @@
       },
       "price": 8000,
       "demand": {
-        "es": "Extremadamente Baja",
+        "es": "Extremadamente baja",
         "en": "Extremely Low"
       },
       "availability": {
@@ -1452,7 +1452,7 @@
       },
       "price": 3000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -1485,7 +1485,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 1800000,
+      "price": 1000000,
       "demand": {
         "es": "Muy Baja (C)",
         "en": "Very Low (C)"
@@ -1499,8 +1499,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Infrapagado",
-        "en": "Underpaid For"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1520,10 +1520,10 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 350000,
+      "price": 320000,
       "demand": {
-        "es": "Muy baja (C)",
-        "en": "Very Low (C)"
+        "es": "Extremadamente baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Disponible",
@@ -1534,8 +1534,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1555,7 +1555,7 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 300000,
+      "price": 280000,
       "demand": {
         "es": "Extremadamente baja (C)",
         "en": "Extremely Low (C)"
@@ -1569,8 +1569,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1590,10 +1590,10 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 425000,
+      "price": 390000,
       "demand": {
-        "es": "Muy baja (C)",
-        "en": "Very Low (C)"
+        "es": "Extremadamente baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Disponible",
@@ -1604,8 +1604,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1625,10 +1625,10 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 210000,
+      "price": 190000,
       "demand": {
-        "es": "Muy baja (C)",
-        "en": "Very Low (C)"
+        "es": "Extremadamente baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Disponible",
@@ -1639,8 +1639,8 @@
         "en": "Epic"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1660,10 +1660,10 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 160000,
+      "price": 140000,
       "demand": {
-        "es": "Muy baja (C)",
-        "en": "Very Low (C)"
+        "es": "Extremadamente baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Disponible",
@@ -1674,8 +1674,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1695,10 +1695,10 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 135000,
+      "price": 115000,
       "demand": {
-        "es": "Muy baja (C)",
-        "en": "Very Low (C)"
+        "es": "Extremadamente baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Disponible",
@@ -1709,8 +1709,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1730,10 +1730,10 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 105000,
+      "price": 90000,
       "demand": {
-        "es": "Muy baja (C)",
-        "en": "Very Low (C)"
+        "es": "Extremadamente baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Disponible",
@@ -1744,8 +1744,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1765,10 +1765,10 @@
         "es": "Se puede obtener en cofres dorados o de diamante.",
         "en": "Can be obtained from Golden or Diamond chests."
       },
-      "price": 90000,
+      "price": 80000,
       "demand": {
-        "es": "Muy baja (C)",
-        "en": "Very Low (C)"
+        "es": "Extremadamente baja (C)",
+        "en": "Extremely Low (C)"
       },
       "availability": {
         "es": "Disponible",
@@ -1779,8 +1779,8 @@
         "en": "Legendary"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": true,
       "isValuePending": false
@@ -1814,8 +1814,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1849,8 +1849,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1884,8 +1884,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1919,8 +1919,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1954,8 +1954,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -1989,8 +1989,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -2024,8 +2024,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -2059,8 +2059,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -2094,8 +2094,8 @@
         "en": "Abundant"
       },
       "stability": {
-        "es": "Bajando",
-        "en": "Declining"
+        "es": "Fluctuando",
+        "en": "Fluctuating"
       },
       "isCollector": false,
       "isValuePending": false
@@ -2199,8 +2199,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -2220,10 +2220,10 @@
         "es": "Sin notas",
         "en": "No notes"
       },
-      "price": 250000,
+      "price": 275000,
       "demand": {
-        "es": "Media",
-        "en": "Medium"
+        "es": "Debajo del promedio",
+        "en": "Below Average"
       },
       "availability": {
         "es": "Limitado",
@@ -2234,8 +2234,8 @@
         "en": "Rare"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -2502,7 +2502,7 @@
       },
       "price": 4000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2537,7 +2537,7 @@
       },
       "price": 2000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2572,7 +2572,7 @@
       },
       "price": 2000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2607,7 +2607,7 @@
       },
       "price": 2000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2642,7 +2642,7 @@
       },
       "price": 2000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2677,7 +2677,7 @@
       },
       "price": 2000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2712,7 +2712,7 @@
       },
       "price": 500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2747,7 +2747,7 @@
       },
       "price": 500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2782,7 +2782,7 @@
       },
       "price": 1500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2817,7 +2817,7 @@
       },
       "price": 500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2852,7 +2852,7 @@
       },
       "price": 500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2887,7 +2887,7 @@
       },
       "price": 500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2922,7 +2922,7 @@
       },
       "price": 500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2957,7 +2957,7 @@
       },
       "price": 500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -2992,7 +2992,7 @@
       },
       "price": 500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3027,7 +3027,7 @@
       },
       "price": 1500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3062,7 +3062,7 @@
       },
       "price": 200,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3097,7 +3097,7 @@
       },
       "price": 200,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3132,7 +3132,7 @@
       },
       "price": 200,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3167,7 +3167,7 @@
       },
       "price": 200,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3202,7 +3202,7 @@
       },
       "price": 75,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3249,8 +3249,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
@@ -3284,8 +3284,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
@@ -3319,8 +3319,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
@@ -3354,8 +3354,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
@@ -3389,8 +3389,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
@@ -3424,8 +3424,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
@@ -3459,8 +3459,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
@@ -3494,8 +3494,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
@@ -3529,8 +3529,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
@@ -3564,8 +3564,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
@@ -3587,8 +3587,8 @@
       },
       "price": 200000,
       "demand": {
-        "es": "Extremadamente Baja (C)",
-        "en": "Extremely Low (C)"
+        "es": "Sin Demanda",
+        "en": "No Demand"
       },
       "availability": {
         "es": "Limitado",
@@ -3599,8 +3599,8 @@
         "en": "Mythic"
       },
       "stability": {
-        "es": "Fluctuando",
-        "en": "Fluctuating"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": false
@@ -3622,7 +3622,7 @@
       },
       "price": 250000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3657,7 +3657,7 @@
       },
       "price": 125000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3692,7 +3692,7 @@
       },
       "price": 40000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3727,7 +3727,7 @@
       },
       "price": 40000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3797,7 +3797,7 @@
       },
       "price": 25000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3832,7 +3832,7 @@
       },
       "price": 20000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3867,7 +3867,7 @@
       },
       "price": 8000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3902,7 +3902,7 @@
       },
       "price": 8000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3937,7 +3937,7 @@
       },
       "price": 8000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -3972,7 +3972,7 @@
       },
       "price": 10000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4007,7 +4007,7 @@
       },
       "price": 5000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4042,7 +4042,7 @@
       },
       "price": 5000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4077,7 +4077,7 @@
       },
       "price": 3000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4112,7 +4112,7 @@
       },
       "price": 1000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4147,7 +4147,7 @@
       },
       "price": 1000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4182,7 +4182,7 @@
       },
       "price": 2000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4217,7 +4217,7 @@
       },
       "price": 2000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4252,7 +4252,7 @@
       },
       "price": 2000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4287,7 +4287,7 @@
       },
       "price": 2000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4322,7 +4322,7 @@
       },
       "price": 1000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4357,7 +4357,7 @@
       },
       "price": 1000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4392,7 +4392,7 @@
       },
       "price": 1000,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4427,7 +4427,7 @@
       },
       "price": 750,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4462,7 +4462,7 @@
       },
       "price": 750,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4497,7 +4497,7 @@
       },
       "price": 500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4532,7 +4532,7 @@
       },
       "price": 500,
       "demand": {
-        "es": "Sin demanda",
+        "es": "Sin Demanda",
         "en": "No Demand"
       },
       "availability": {
@@ -4579,8 +4579,8 @@
         "en": "None"
       },
       "stability": {
-        "es": "No disponible",
-        "en": "None"
+        "es": "Estable",
+        "en": "Stable"
       },
       "isCollector": false,
       "isValuePending": true
